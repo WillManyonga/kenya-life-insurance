@@ -31,6 +31,8 @@ period,business,unit,check,result,detail
 2026Q1,long_term,,reasons_table,empty,title quarter 2026Q1; 0 of 25 insurers with figures
 2026Q2,general,,reasons_table,empty,title quarter 2026Q2; 0 of 36 insurers with figures
 2026Q2,long_term,,reasons_table,empty,title quarter 2026Q2; 0 of 25 insurers with figures
+2026Q3,general,,reasons_table,empty,title quarter 2026Q3; 0 of 36 insurers with figures
+2026Q3,long_term,,reasons_table,empty,title quarter 2026Q3; 0 of 25 insurers with figures
 2017Q1,general_liability,number,movement,pass,Madison: in 1235 vs out 1235
 2017Q1,general_liability,number,movement,pass,Intra Africa: in 1426 vs out 1426
 2017Q1,general_liability,number,movement,pass,Invesco: in 7890 vs out 7890
@@ -3219,6 +3221,98 @@ period,business,unit,check,result,detail
 2026Q2,long_term,number,movement,pass,STAR DISCOVER LIFE INSURANCE LIMITED: in 718 vs out 718
 2026Q2,long_term,number,movement,pass,THE KENYAN ALLIANCE INSURANCE COMPANY LIMITED-LIFE: in 1063 vs out 1063
 2026Q2,long_term,number,movement,pass,THE MONARCH INSURANCE COMPANY LIMITED-LIFE: in 216 vs out 216
+2026Q3,general_liability,number,movement,pass,AAR INSURANCE KENYA LIMITED: in 341 vs out 341
+2026Q3,general_liability,number,movement,pass,AFRICA MERCHANT ASSURANCE COMPANY LIMITED: in 3721 vs out 3721
+2026Q3,general_liability,number,movement,pass,APA INSURANCE LIMITED: in 18035 vs out 18035
+2026Q3,general_liability,number,movement,pass,BRITAM GENERAL INSURANCE COMPANY (K) LTD: in 10642 vs out 10642
+2026Q3,general_liability,number,movement,pass,BUPA GLOBAL INSURANCE LIMITED: in 0 vs out 0
+2026Q3,general_liability,number,movement,pass,CANNON GENERAL INSURANCE (K) LIMITED: in 6176 vs out 6176
+2026Q3,general_liability,number,movement,pass,CIC GENERAL INSURANCE LIMITED: in 5810 vs out 5810
+2026Q3,general_liability,number,movement,pass,DEFINITE ASSURANCE COMPANY LIMITED: in 1529 vs out 1529
+2026Q3,general_liability,number,movement,pass,DIRECTLINE ASSURANCE COMPANY LTD: in 17376 vs out 17376
+2026Q3,general_liability,number,movement,pass,EQUITY GENERAL INSURANCE (KENYA) LIMITED: in 16 vs out 16
+2026Q3,general_liability,number,movement,pass,EQUITY HEALTH INSURANCE KENYA LIMITED: in 0 vs out 0
+2026Q3,general_liability,number,movement,pass,FIDELITY SHIELD INSURANCE COMPANY LIMITED: in 3001 vs out 3001
+2026Q3,general_liability,number,movement,pass,FIRST ASSURANCE COMPANY LIMITED: in 2040 vs out 2040
+2026Q3,general_liability,number,movement,pass,GA INSURANCE LIMITED: in 8324 vs out 8324
+2026Q3,general_liability,number,movement,pass,GEMINIA INSURANCE COMPANY LIMITED: in 8311 vs out 8311
+2026Q3,general_liability,number,movement,pass,ICEA LION GENERAL INSURANCE COMPANY LTD: in 2306 vs out 2306
+2026Q3,general_liability,number,movement,pass,INTRA AFRICA ASSURANCE COMPANY LIMITED: in 2418 vs out 2418
+2026Q3,general_liability,number,movement,pass,JUBILEE HEALTH INSURANCE LTD: in 0 vs out 0
+2026Q3,general_liability,number,movement,pass,KENINDIA ASSURANCE COMPANY LIMITED-GENERAL: in 5940 vs out 5940
+2026Q3,general_liability,number,movement,pass,KENYA ORIENT INSURANCE COMPANY LIMITED: in 3456 vs out 3456
+2026Q3,general_liability,number,movement,pass,MADISON GENERAL INSURANCE COMPANY LIMITED: in 2187 vs out 2187
+2026Q3,general_liability,number,movement,pass,MAYFAIR INSURANCE COMPANY LIMITED: in 5237 vs out 5237
+2026Q3,general_liability,number,movement,pass,MUA INSURANCE (KENYA) LIMITED: in 4775 vs out 4775
+2026Q3,general_liability,number,movement,pass,NCBA INSURANCE COMPANY LIMITED: in 500 vs out 500
+2026Q3,general_liability,number,movement,pass,OCCIDENTAL INSURANCE COMPANY LIMITED: in 2220 vs out 2220
+2026Q3,general_liability,number,movement,pass,OLD MUTUAL GENERAL INSURANCE KENYA LIMITED: in 12298 vs out 12298
+2026Q3,general_liability,number,movement,pass,PACIS INSURANCE COMPANY LIMITED: in 2637 vs out 2637
+2026Q3,general_liability,number,movement,pass,PIONEER GENERAL INSURANCE LIMITED: in 2077 vs out 2077
+2026Q3,general_liability,number,movement,pass,SANLAM ALLIANZ GENERAL INSURANCE KENYA LIMITED: in 9984 vs out 9984
+2026Q3,general_liability,number,movement,pass,STAR DISCOVER INSURANCE LIMITED: in 67 vs out 67
+2026Q3,general_liability,number,movement,pass,TAKAFUL INSURANCE OF AFRICA LIMITED: in 1895 vs out 1895
+2026Q3,general_liability,number,movement,pass,TAUSI ASSURANCE COMPANY LIMITED: in 1477 vs out 1477
+2026Q3,general_liability,number,movement,pass,THE HERITAGE INSURANCE COMPANY LIMITED: in 8979 vs out 8979
+2026Q3,general_liability,number,movement,pass,THE KENYAN ALLIANCE INSURANCE COMPANY LIMITED-GENERAL: in 6060 vs out 6060
+2026Q3,general_liability,number,movement,pass,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: in 7446 vs out 7446
+2026Q3,general_non_liability,number,movement,pass,AAR INSURANCE KENYA LIMITED: in 3492078 vs out 3492078
+2026Q3,general_non_liability,number,movement,pass,AFRICA MERCHANT ASSURANCE COMPANY LIMITED: in 2638 vs out 2638
+2026Q3,general_non_liability,number,movement,pass,APA INSURANCE LIMITED: in 17266 vs out 17266
+2026Q3,general_non_liability,number,movement,pass,BRITAM GENERAL INSURANCE COMPANY (K) LTD: in 529421 vs out 529421
+2026Q3,general_non_liability,number,movement,pass,BUPA GLOBAL INSURANCE LIMITED: in 23493 vs out 23493
+2026Q3,general_non_liability,number,movement,pass,CANNON GENERAL INSURANCE (K) LIMITED: in 3887 vs out 3887
+2026Q3,general_non_liability,number,movement,pass,CIC GENERAL INSURANCE LIMITED: in 8479 vs out 8479
+2026Q3,general_non_liability,number,movement,pass,DEFINITE ASSURANCE COMPANY LIMITED: in 2974 vs out 2974
+2026Q3,general_non_liability,number,movement,pass,DIRECTLINE ASSURANCE COMPANY LTD: in 786 vs out 786
+2026Q3,general_non_liability,number,movement,pass,EQUITY GENERAL INSURANCE (KENYA) LIMITED: in 4251 vs out 4251
+2026Q3,general_non_liability,number,movement,pass,EQUITY HEALTH INSURANCE KENYA LIMITED: in 30936 vs out 30936
+2026Q3,general_non_liability,number,movement,pass,FIDELITY SHIELD INSURANCE COMPANY LIMITED: in 131560 vs out 131560
+2026Q3,general_non_liability,number,movement,pass,FIRST ASSURANCE COMPANY LIMITED: in 108203 vs out 108203
+2026Q3,general_non_liability,number,movement,pass,GA INSURANCE LIMITED: in 7445 vs out 7445
+2026Q3,general_non_liability,number,movement,pass,GEMINIA INSURANCE COMPANY LIMITED: in 4776 vs out 4776
+2026Q3,general_non_liability,number,movement,pass,ICEA LION GENERAL INSURANCE COMPANY LTD: in 19033 vs out 19033
+2026Q3,general_non_liability,number,movement,pass,INTRA AFRICA ASSURANCE COMPANY LIMITED: in 2849 vs out 2849
+2026Q3,general_non_liability,number,movement,pass,JUBILEE HEALTH INSURANCE LTD: in 425163 vs out 425162
+2026Q3,general_non_liability,number,movement,pass,KENINDIA ASSURANCE COMPANY LIMITED-GENERAL: in 7311 vs out 7311
+2026Q3,general_non_liability,number,movement,pass,KENYA ORIENT INSURANCE COMPANY LIMITED: in 5282 vs out 5282
+2026Q3,general_non_liability,number,movement,pass,MADISON GENERAL INSURANCE COMPANY LIMITED: in 151483 vs out 151483
+2026Q3,general_non_liability,number,movement,pass,MAYFAIR INSURANCE COMPANY LIMITED: in 1429 vs out 1429
+2026Q3,general_non_liability,number,movement,pass,MUA INSURANCE (KENYA) LIMITED: in 21261 vs out 21261
+2026Q3,general_non_liability,number,movement,pass,NCBA INSURANCE COMPANY LIMITED: in 3313 vs out 3313
+2026Q3,general_non_liability,number,movement,pass,OCCIDENTAL INSURANCE COMPANY LIMITED: in 5141 vs out 5141
+2026Q3,general_non_liability,number,movement,pass,OLD MUTUAL GENERAL INSURANCE KENYA LIMITED: in 7077 vs out 7077
+2026Q3,general_non_liability,number,movement,pass,PACIS INSURANCE COMPANY LIMITED: in 43362 vs out 43362
+2026Q3,general_non_liability,number,movement,pass,PIONEER GENERAL INSURANCE LIMITED: in 3252 vs out 3252
+2026Q3,general_non_liability,number,movement,pass,SANLAM ALLIANZ GENERAL INSURANCE KENYA LIMITED: in 6697 vs out 6697
+2026Q3,general_non_liability,number,movement,pass,STAR DISCOVER INSURANCE LIMITED: in 42001 vs out 42000
+2026Q3,general_non_liability,number,movement,pass,TAKAFUL INSURANCE OF AFRICA LIMITED: in 1714 vs out 1714
+2026Q3,general_non_liability,number,movement,pass,TAUSI ASSURANCE COMPANY LIMITED: in 1521 vs out 1521
+2026Q3,general_non_liability,number,movement,pass,THE HERITAGE INSURANCE COMPANY LIMITED: in 71037 vs out 71037
+2026Q3,general_non_liability,number,movement,pass,THE KENYAN ALLIANCE INSURANCE COMPANY LIMITED-GENERAL: in 40297 vs out 40297
+2026Q3,general_non_liability,number,movement,pass,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: in 12114 vs out 12114
+2026Q3,long_term,number,movement,pass,ABSA LIFE ASSURANCE KENYA LIMITED: in 5155 vs out 5155
+2026Q3,long_term,number,movement,pass,APA LIFE ASSURANCE LIMITED: in 3901 vs out 3901
+2026Q3,long_term,number,movement,pass,BRITAM LIFE INSURANCE COMPANY K LIMITED: in 155399 vs out 155399
+2026Q3,long_term,number,movement,pass,CANNON LIFE ASSURANCE (K) LIMITED: in 1083 vs out 1083
+2026Q3,long_term,number,movement,pass,CAPEX LIFE ASSURANCE COMPANY LIMITED: in 2546 vs out 2546
+2026Q3,long_term,number,movement,pass,CIC LIFE ASSURANCE LIMITED: in 3892 vs out 3892
+2026Q3,long_term,number,movement,pass,EQUITY LIFE ASSURANCE (KENYA) LIMITED: in 1163 vs out 1163
+2026Q3,long_term,number,movement,pass,GA LIFE ASSURANCE LIMITED: in 2150 vs out 2150
+2026Q3,long_term,number,movement,pass,GEMINIA LIFE INSURANCE COMPANY LIMITED: in 394 vs out 394
+2026Q3,long_term,number,movement,pass,ICEA LION LIFE ASSURANCE COMPANY LTD: in 33887 vs out 33887
+2026Q3,long_term,number,movement,pass,JUBILEE LIFE INSURANCE LIMITED: in 19376 vs out 19376
+2026Q3,long_term,number,movement,pass,KENINDIA ASSURANCE COMPANY LIMITED-LIFE: in 4236 vs out 4236
+2026Q3,long_term,number,movement,pass,KENYA ORIENT LIFE ASSURANCE COMPANY LIMITED: in 118 vs out 118
+2026Q3,long_term,number,movement,pass,LIBERTY LIFE ASSURANCE KENYA LIMITED: in 2335 vs out 2335
+2026Q3,long_term,number,movement,pass,MADISON LIFE ASSURANCE KENYA LIMITED: in 13749 vs out 13749
+2026Q3,long_term,number,movement,pass,OLD MUTUAL LIFE ASSURANCE KENYA LIMITED: in 8147 vs out 8147
+2026Q3,long_term,number,movement,pass,PIONEER ASSURANCE COMPANY LIMITED: in 12062 vs out 12062
+2026Q3,long_term,number,movement,pass,PRUDENTIAL LIFE ASSURANCE KENYA LIMITED: in 1280 vs out 1280
+2026Q3,long_term,number,movement,pass,SANLAM LIFE INSURANCE LIMITED: in 6376 vs out 6376
+2026Q3,long_term,number,movement,pass,STAR DISCOVER LIFE INSURANCE LIMITED: in 726 vs out 726
+2026Q3,long_term,number,movement,pass,THE KENYAN ALLIANCE INSURANCE COMPANY LIMITED-LIFE: in 1305 vs out 1305
+2026Q3,long_term,number,movement,pass,THE MONARCH INSURANCE COMPANY LIMITED-LIFE: in 229 vs out 229
 2017Q1,general_liability,number,total_paid,pass,rows 9750 vs printed 9751
 2017Q1,general_liability,number,total_closing,pass,rows 121288 vs printed 121288
 2017Q1,general_non_liability,number,total_paid,pass,rows 1697739 vs printed 1697739
@@ -3503,40 +3597,56 @@ period,business,unit,check,result,detail
 2026Q2,long_term,number,total_closing,pass,rows 40974 vs printed 40974
 2026Q2,long_term,amount,total_paid,pass,rows 34572480 vs printed 34572480
 2026Q2,long_term,amount,total_closing,pass,rows 11466836 vs printed 11466836
-2026Q2,long_term,number,spike,flagged,GA LIFE ASSURANCE LIMITED: paid 13032 against a usual 1118
-2026Q2,long_term,number,spike,flagged,GA LIFE ASSURANCE LIMITED: intimated 13029 against a usual 1118
-2023Q1,long_term,number,spike,flagged,THE KENYAN ALLIANCE INSURANCE: paid 774075 against a usual 1136
-2023Q1,long_term,number,spike,flagged,THE KENYAN ALLIANCE INSURANCE: intimated 774123 against a usual 1138
-2025Q4,long_term,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-LIFE: paid 47636 against a usual 62
-2025Q4,long_term,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-LIFE: intimated 48063 against a usual 60
-2017Q4,long_term,number,spike,flagged,PRUDENTIAL LIFE ASSURANCE: closing 3850 against a usual 456
+2026Q3,general_liability,number,total_paid,pass,rows 22757 vs printed 22757
+2026Q3,general_liability,number,total_closing,pass,rows 137316 vs printed 137316
+2026Q3,general_liability,amount,total_paid,pass,rows 7314961 vs printed 7314961
+2026Q3,general_liability,amount,total_closing,pass,rows 38628296 vs printed 38628296
+2026Q3,general_non_liability,number,total_paid,pass,rows 2689800 vs printed 2689800
+2026Q3,general_non_liability,number,total_closing,pass,rows 2525759 vs printed 2525759
+2026Q3,general_non_liability,amount,total_paid,pass,rows 27687996 vs printed 27687996
+2026Q3,general_non_liability,amount,total_closing,pass,rows 52988993 vs printed 52988993
+2026Q3,long_term,number,total_paid,pass,rows 176677 vs printed 176677
+2026Q3,long_term,number,total_closing,pass,rows 101534 vs printed 101534
+2026Q3,long_term,amount,total_paid,pass,rows 32778254 vs printed 32778254
+2026Q3,long_term,amount,total_closing,pass,rows 11541332 vs printed 11541332
+2026Q2,long_term,number,spike,flagged,GA LIFE ASSURANCE LIMITED: paid 13032 against a usual 1136
+2026Q2,long_term,number,spike,flagged,GA LIFE ASSURANCE LIMITED: intimated 13029 against a usual 1137
+2023Q1,long_term,number,spike,flagged,THE KENYAN ALLIANCE INSURANCE: paid 774075 against a usual 1144
+2023Q1,long_term,number,spike,flagged,THE KENYAN ALLIANCE INSURANCE: intimated 774123 against a usual 1141
+2026Q3,long_term,number,spike,flagged,BRITAM LIFE INSURANCE COMPANY K LIMITED: closing 70589 against a usual 4395
+2025Q4,long_term,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-LIFE: paid 47636 against a usual 61
+2025Q4,long_term,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-LIFE: intimated 48063 against a usual 65
+2017Q4,long_term,number,spike,flagged,PRUDENTIAL LIFE ASSURANCE: closing 3850 against a usual 313
 2018Q3,long_term,number,spike,flagged,METROPOLITAN CANNON INSURANCE: paid 2246 against a usual 204
-2018Q3,long_term,number,spike,flagged,METROPOLITAN CANNON INSURANCE: intimated 2645 against a usual 330
-2025Q4,long_term,number,spike,flagged,APA LIFE ASSURANCE LIMITED: paid 21274 against a usual 1043
-2025Q4,long_term,number,spike,flagged,APA LIFE ASSURANCE LIMITED: intimated 20331 against a usual 1073
-2025Q4,long_term,number,spike,flagged,GEMINIA LIFE INSURANCE COMPANY LIMITED: paid 9917 against a usual 62
-2025Q4,long_term,number,spike,flagged,GEMINIA LIFE INSURANCE COMPANY LIMITED: intimated 9991 against a usual 52
+2018Q3,long_term,number,spike,flagged,METROPOLITAN CANNON INSURANCE: intimated 2645 against a usual 329
+2025Q4,long_term,number,spike,flagged,APA LIFE ASSURANCE LIMITED: paid 21274 against a usual 1045
+2025Q4,long_term,number,spike,flagged,APA LIFE ASSURANCE LIMITED: intimated 20331 against a usual 1081
+2025Q4,long_term,number,spike,flagged,GEMINIA LIFE INSURANCE COMPANY LIMITED: paid 9917 against a usual 61
+2025Q4,long_term,number,spike,flagged,GEMINIA LIFE INSURANCE COMPANY LIMITED: intimated 9991 against a usual 54
 2017Q3,general_liability,number,spike,flagged,UAP INSURANCE COMPANY LIMITED: paid 3932 against a usual 278
 2017Q3,general_liability,number,spike,flagged,UAP INSURANCE COMPANY LIMITED: intimated 2240 against a usual 234
 2020Q2,general_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY: intimated 2452 against a usual 284
 2023Q2,general_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY: intimated 5896 against a usual 284
-2025Q2,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: paid 1267563 against a usual 126238
-2025Q3,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: paid 1824105 against a usual 126238
-2025Q4,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: paid 1640217 against a usual 126238
-2026Q1,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: paid 1269765 against a usual 126238
-2026Q2,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: paid 2263606 against a usual 126238
-2025Q1,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 1671117 against a usual 130604
-2025Q2,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 1686469 against a usual 130604
-2025Q3,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 1813217 against a usual 130604
-2025Q4,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 1549188 against a usual 130604
-2026Q1,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 1682000 against a usual 130604
-2026Q2,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 2146690 against a usual 130604
-2025Q1,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1083479 against a usual 38478
-2025Q2,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1501915 against a usual 38478
-2025Q3,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1490681 against a usual 38478
-2025Q4,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1399120 against a usual 38478
-2026Q1,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1810942 against a usual 38478
-2026Q2,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1693539 against a usual 38478
+2025Q2,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: paid 1267563 against a usual 128530
+2025Q3,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: paid 1824105 against a usual 128530
+2025Q4,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: paid 1640217 against a usual 128530
+2026Q1,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: paid 1269765 against a usual 128530
+2026Q2,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: paid 2263606 against a usual 128530
+2026Q3,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: paid 1766276 against a usual 128530
+2025Q1,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 1671117 against a usual 131793
+2025Q2,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 1686469 against a usual 131793
+2025Q3,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 1813217 against a usual 131793
+2025Q4,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 1549188 against a usual 131793
+2026Q1,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 1682000 against a usual 131793
+2026Q2,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 2146690 against a usual 131793
+2026Q3,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: intimated 1798539 against a usual 131793
+2025Q1,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1083479 against a usual 45019
+2025Q2,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1501915 against a usual 45019
+2025Q3,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1490681 against a usual 45019
+2025Q4,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1399120 against a usual 45019
+2026Q1,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1810942 against a usual 45019
+2026Q2,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1693539 against a usual 45019
+2026Q3,general_non_liability,number,spike,flagged,AAR INSURANCE KENYA LIMITED: closing 1725239 against a usual 45019
 2021Q4,general_non_liability,number,spike,flagged,THE KENYAN ALLIANCE INSURANCE: closing 65974 against a usual 4034
 2022Q3,general_non_liability,number,spike,flagged,THE KENYAN ALLIANCE INSURANCE: closing 76988 against a usual 4034
 2022Q4,general_non_liability,number,spike,flagged,THE KENYAN ALLIANCE INSURANCE: closing 60715 against a usual 4034
@@ -3585,25 +3695,28 @@ period,business,unit,check,result,detail
 2023Q2,general_non_liability,number,spike,flagged,MUA INSURANCE COMPANY: closing 10072 against a usual 870
 2023Q2,general_liability,number,spike,flagged,XPLICO INSURANCE COMPANY*: closing 4795 against a usual 0
 2023Q2,general_non_liability,number,spike,flagged,XPLICO INSURANCE COMPANY*: closing 2582 against a usual 0
-2026Q1,general_liability,number,spike,flagged,BRITAM GENERAL INSURANCE COMPANY (K) LTD: intimated 8070 against a usual 581
-2023Q3,general_liability,number,spike,flagged,THE KENYAN ALLIANCE INSURANCE COMPANY LIMITED-GENERAL: intimated 6480 against a usual 22
-2025Q4,general_liability,number,spike,flagged,THE KENYAN ALLIANCE INSURANCE COMPANY LIMITED-GENERAL: intimated 3124 against a usual 22
-2025Q2,general_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: paid 3036 against a usual 100
-2026Q2,general_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: paid 3201 against a usual 100
+2026Q1,general_liability,number,spike,flagged,BRITAM GENERAL INSURANCE COMPANY (K) LTD: intimated 8070 against a usual 648
+2025Q3,general_liability,number,spike,flagged,MUA INSURANCE (KENYA) LIMITED: intimated 2192 against a usual 188
+2023Q3,general_liability,number,spike,flagged,THE KENYAN ALLIANCE INSURANCE COMPANY LIMITED-GENERAL: intimated 6480 against a usual 18
+2025Q4,general_liability,number,spike,flagged,THE KENYAN ALLIANCE INSURANCE COMPANY LIMITED-GENERAL: intimated 3124 against a usual 18
+2025Q2,general_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: paid 3036 against a usual 104
+2026Q2,general_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: paid 3201 against a usual 104
+2026Q3,general_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: paid 5561 against a usual 104
 2025Q4,general_liability,number,spike,flagged,TRIDENT INSURANCE COMPANY LIMITED: paid 7296 against a usual 0
 2025Q4,general_liability,number,spike,flagged,TRIDENT INSURANCE COMPANY LIMITED: intimated 7413 against a usual 0
 2025Q4,general_liability,number,spike,flagged,TRIDENT INSURANCE COMPANY LIMITED: closing 3162 against a usual 0
-2026Q2,general_non_liability,number,spike,flagged,FIDELITY SHIELD INSURANCE COMPANY LIMITED: paid 78700 against a usual 3494
-2026Q2,general_non_liability,number,spike,flagged,FIDELITY SHIELD INSURANCE COMPANY LIMITED: intimated 84275 against a usual 5492
+2026Q2,general_non_liability,number,spike,flagged,FIDELITY SHIELD INSURANCE COMPANY LIMITED: paid 78700 against a usual 4036
+2026Q3,general_non_liability,number,spike,flagged,FIDELITY SHIELD INSURANCE COMPANY LIMITED: paid 113001 against a usual 4036
+2026Q2,general_non_liability,number,spike,flagged,FIDELITY SHIELD INSURANCE COMPANY LIMITED: intimated 84275 against a usual 6310
+2026Q3,general_non_liability,number,spike,flagged,FIDELITY SHIELD INSURANCE COMPANY LIMITED: intimated 115285 against a usual 6310
 2023Q4,general_non_liability,number,spike,flagged,STAR DISCOVER MICRO INSURANCE LIMITED: paid 24689 against a usual 1064
 2024Q2,general_non_liability,number,spike,flagged,STAR DISCOVER MICRO INSURANCE LIMITED: paid 24251 against a usual 1064
 2023Q4,general_non_liability,number,spike,flagged,STAR DISCOVER MICRO INSURANCE LIMITED: intimated 25045 against a usual 1014
 2024Q2,general_non_liability,number,spike,flagged,STAR DISCOVER MICRO INSURANCE LIMITED: intimated 24434 against a usual 1014
-2025Q2,general_non_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: paid 9642 against a usual 351
-2025Q4,general_non_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: paid 32431 against a usual 351
-2026Q2,general_non_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: paid 5422 against a usual 351
-2025Q2,general_non_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: intimated 9625 against a usual 1008
-2025Q4,general_non_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: intimated 9600 against a usual 1008
+2025Q2,general_non_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: paid 9642 against a usual 498
+2025Q4,general_non_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: paid 32431 against a usual 498
+2026Q2,general_non_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: paid 5422 against a usual 498
+2026Q3,general_non_liability,number,spike,flagged,THE MONARCH INSURANCE COMPANY LIMITED-GENERAL: paid 8374 against a usual 498
 2024Q3,general_non_liability,number,spike,flagged,TRIDENT INSURANCE COMPANY LIMITED: paid 17158 against a usual 0
 2024Q4,general_non_liability,number,spike,flagged,TRIDENT INSURANCE COMPANY LIMITED: paid 47297 against a usual 0
 2025Q1,general_non_liability,number,spike,flagged,TRIDENT INSURANCE COMPANY LIMITED: paid 29766 against a usual 0
@@ -3616,11 +3729,6 @@ period,business,unit,check,result,detail
 2024Q4,general_non_liability,number,spike,flagged,TRIDENT INSURANCE COMPANY LIMITED: closing 29466 against a usual 0
 2025Q1,general_non_liability,number,spike,flagged,TRIDENT INSURANCE COMPANY LIMITED: closing 24469 against a usual 0
 2025Q4,general_non_liability,number,spike,flagged,TRIDENT INSURANCE COMPANY LIMITED: closing 6935 against a usual 0
-2025Q4,general_non_liability,number,spike,flagged,TAKAFUL INSURANCE OF AFRICA LIMITED: paid 53323 against a usual 569
-2025Q4,general_non_liability,number,spike,flagged,TAKAFUL INSURANCE OF AFRICA LIMITED: intimated 47092 against a usual 383
-2026Q1,general_non_liability,number,spike,flagged,EQUITY HEALTH INSURANCE KENYA LIMITED: paid 14884 against a usual 212
-2026Q2,general_non_liability,number,spike,flagged,EQUITY HEALTH INSURANCE KENYA LIMITED: paid 37232 against a usual 212
-2026Q1,general_non_liability,number,spike,flagged,EQUITY HEALTH INSURANCE KENYA LIMITED: intimated 25085 against a usual 292
-2026Q2,general_non_liability,number,spike,flagged,EQUITY HEALTH INSURANCE KENYA LIMITED: intimated 33688 against a usual 292
-2026Q1,general_non_liability,number,spike,flagged,EQUITY HEALTH INSURANCE KENYA LIMITED: closing 10231 against a usual 80
-2026Q2,general_non_liability,number,spike,flagged,EQUITY HEALTH INSURANCE KENYA LIMITED: closing 6406 against a usual 80
+2026Q3,general_non_liability,number,spike,flagged,DEFINITE ASSURANCE COMPANY LIMITED: intimated 2443 against a usual 0
+2025Q4,general_non_liability,number,spike,flagged,TAKAFUL INSURANCE OF AFRICA LIMITED: paid 53323 against a usual 486
+2025Q4,general_non_liability,number,spike,flagged,TAKAFUL INSURANCE OF AFRICA LIMITED: intimated 47092 against a usual 426
