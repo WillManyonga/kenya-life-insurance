@@ -48,6 +48,12 @@
         [pct(dec), 'Share of open claims declined or closed as no claim'],
       ].map(([v, t]) => `<div class="tile"><b>${v}</b><span>${t}</span></div>`).join('');
 
+      // insurers in the previous quarter's market total but not in this one (no return, or flagged as suspect)
+      const missing = k > 0 ? Object.keys(C.streams).filter(s => sv(s, b, 'number', 'a', k - 1) != null && sv(s, b, 'number', 'a', k) == null) : [];
+      // for the count and delay charts, leave the latest quarter's missing insurers out of every quarter, so the line compares like with like
+      const E = P.length - 1, off = Object.keys(C.streams).filter(s => sv(s, b, 'number', 'a', E - 1) != null && sv(s, b, 'number', 'a', E) == null);
+      const mkl = (bb, u, f, i) => { const v = mk(bb, u, f, i); return v == null ? null : v - off.reduce((t, s) => t + (sv(s, bb, u, f, i) || 0), 0); };
+      const offT = off.length ? `, excluding ${off.map(s => H.short(nm(s))).join(', ')}` : '';
       // 1. payment ratio over time
       const c1 = card(g, 'wide', `<h2>How much of what is claimed gets paid each quarter</h2>
         ${legend([[H.css('--series-1'), 'Market'], [H.css('--text-muted'), 'Median insurer'], [H.css('--series-2'), nm(co)]])}`);
@@ -57,24 +63,24 @@
         { name: 'Median insurer', values: P.map((_, i) => { const m = medianRatio(b, i); return m == null ? null : m * 100; }), color: H.css('--text-muted'), dash: '4 3', label: 'Median' },
         { name: nm(co), values: P.map((_, i) => { const r = ratio(sv(co, b, 'number', 'p', i), sv(co, b, 'number', 'a', i)); return r == null ? null : r * 100; }), color: H.css('--series-2'), label: H.short(nm(co)) },
       ], { w: 1150, h: 260, fmt: v => v == null || !isFinite(v) ? 'n/a' : v.toFixed(0) + '%', r: 120 });
-      c1.insertAdjacentHTML('beforeend', `<p class="note">IRA's payment ratio: claims paid in the quarter ÷ claims open in the quarter (paid + declined + closed as no claim + still open at the end). Gaps are quarters IRA did not publish as a claims workbook (Q1–Q3 2021, Q1–Q2 2022).</p>`);
+      c1.insertAdjacentHTML('beforeend', `<p class="note">IRA's payment ratio: claims paid in the quarter ÷ claims open in the quarter (paid + declined + closed as no claim + still open at the end). Gaps are quarters IRA did not publish as a claims workbook (Q1–Q3 2021, Q1–Q2 2022).${missing.length ? ` <b>${qlab(P[k])} market figures leave out ${missing.map(nm).join(', ')}</b>, whose figures for the quarter are missing or look wrong, so the tiles leave them out. The charts below leave the same insurers out of every quarter, to compare like with like.` : ''}</p>`);
 
       // 2. the queue: new claims and claims still open (two charts, one scale each)
-      const c2 = card(g, '', `<h2>Claims reported in the quarter</h2>`);
+      const c2 = card(g, '', `<h2>Claims reported in the quarter${offT}</h2>`);
       const s2 = document.createElementNS(H.NS, 'svg'); c2.appendChild(s2);
-      lineChart(s2, xs, [{ name: 'Reported', values: P.map((_, i) => mk(b, 'number', 'i', i)), color: H.css('--series-1'), label: '' }], { h: 200, fmt: fmtK, r: 20 });
-      const c3 = card(g, '', `<h2>Claims still open at the end of the quarter</h2>`);
+      lineChart(s2, xs, [{ name: 'Reported', values: P.map((_, i) => mkl(b, 'number', 'i', i)), color: H.css('--series-1'), label: '' }], { h: 200, fmt: fmtK, r: 20 });
+      const c3 = card(g, '', `<h2>Claims still open at the end of the quarter${offT}</h2>`);
       const s3 = document.createElementNS(H.NS, 'svg'); c3.appendChild(s3);
-      lineChart(s3, xs, [{ name: 'Open', values: P.map((_, i) => mk(b, 'number', 'cl', i)), color: H.css('--series-2'), label: '' }], { h: 200, fmt: fmtK, r: 20 });
+      lineChart(s3, xs, [{ name: 'Open', values: P.map((_, i) => mkl(b, 'number', 'cl', i)), color: H.css('--series-2'), label: '' }], { h: 200, fmt: fmtK, r: 20 });
 
       // 3. delays: the queue in quarters of payments
       const c4 = card(g, '', `<h2>Delays: quarters needed to clear the open claims</h2>${legend([[H.css('--series-1'), 'Market'], [H.css('--series-2'), nm(co)]])}`);
       const s4 = document.createElementNS(H.NS, 'svg'); c4.appendChild(s4);
       lineChart(s4, xs, [
-        { name: 'Market', values: P.map((_, i) => { const p = mk(b, 'number', 'p', i); return p ? mk(b, 'number', 'cl', i) / p : null; }), color: H.css('--series-1'), label: 'Market' },
+        { name: 'Market', values: P.map((_, i) => { const p = mkl(b, 'number', 'p', i); return p ? mkl(b, 'number', 'cl', i) / p : null; }), color: H.css('--series-1'), label: 'Market' },
         { name: nm(co), values: P.map((_, i) => { const p = sv(co, b, 'number', 'p', i); return p ? sv(co, b, 'number', 'cl', i) / p : null; }), color: H.css('--series-2'), label: H.short(nm(co)) },
       ], { h: 200, fmt: v => v == null || !isFinite(v) ? 'n/a' : v.toFixed(2), r: 90 });
-      c4.insertAdjacentHTML('beforeend', '<p class="note">Claims open at the quarter end ÷ claims paid in the quarter. IRA does not publish how long each claim has been open, so this is the best measure of delay its tables allow.</p>');
+      c4.insertAdjacentHTML('beforeend', '<p class="note">Claims open at the quarter end ÷ claims paid in the quarter. IRA does not publish how long each claim has been open, so this is the best measure of delay its tables allow.' + (offT ? ` Market${offT}.` : '') + '</p>');
 
       // 4. amounts, from Q4 2022
       const hasAmt = P.some((_, i) => mk(b, 'amount', 'p', i) != null);
@@ -82,10 +88,10 @@
       if (hasAmt) {
         const s5 = document.createElementNS(H.NS, 'svg'); c5.appendChild(s5);
         lineChart(s5, xs, [
-          { name: 'Market', values: P.map((_, i) => { const a = mk(b, 'amount', 'p', i), n = mk(b, 'number', 'p', i); return a != null && n ? a * 1000 / n : null; }), color: H.css('--series-1'), label: 'Market' },
+          { name: 'Market', values: P.map((_, i) => { const a = mkl(b, 'amount', 'p', i), n = mkl(b, 'number', 'p', i); return a != null && n ? a * 1000 / n : null; }), color: H.css('--series-1'), label: 'Market' },
           { name: nm(co), values: P.map((_, i) => { const a = sv(co, b, 'amount', 'p', i), n = sv(co, b, 'number', 'p', i); return a != null && n ? a * 1000 / n : null; }), color: H.css('--series-2'), label: H.short(nm(co)) },
         ], { h: 200, fmt: v => v == null || !isFinite(v) ? 'n/a' : (v >= 1e6 ? (v / 1e6).toFixed(1) + 'm' : Math.round(v / 1e3) + 'k'), r: 90 });
-        c5.insertAdjacentHTML('beforeend', '<p class="note">Amount paid ÷ number of claims paid. IRA prints amounts from Q4 2022.</p>');
+        c5.insertAdjacentHTML('beforeend', '<p class="note">Amount paid ÷ number of claims paid. IRA prints amounts from Q4 2022.' + (offT ? ` Market${offT}.` : '') + '</p>');
       } else c5.insertAdjacentHTML('beforeend', '<p class="note">IRA prints claim amounts from Q4 2022 only.</p>');
 
       // 5. every insurer's year, against the median (pooled over the year's quarters)
@@ -223,8 +229,7 @@
       $('cq').innerHTML = P.map((p, i) => pub.has(p) ? `<option value="${i}">${qlab(p)}</option>` : '').reverse().join('');
       const yrs = [...new Set(P.filter(p => pub.has(p)).map(p => +p.slice(0, 4)))];
       $('cy').innerHTML = yrs.map(y => `<option>${y}</option>`).reverse().join('');
-      const full = yrs.filter(y => yearKs(y).filter(k => pub.has(P[k])).length === 4);
-      cState.k = P.length - 1; cState.y = full.length ? full.at(-1) : yrs.at(-1);
+      cState.k = P.length - 1; cState.y = yrs.at(-1);
       const ins = Object.keys(C.streams).sort((a, b) => nm(a).localeCompare(nm(b)));
       $('cco').innerHTML = ins.map(s => `<option value="${s}">${nm(s)}</option>`).join('');
       if (!C.streams[cState.co]) cState.co = ins[0];
@@ -308,6 +313,8 @@
                  fetch('data/registry.json').then(r => r.ok ? r.json() : null).catch(() => null)]).then(([c, r]) => {
       C = c; R = r;
       if (C) initClaims();
+      if (C && $('upto')) fetch('data/lines.json').then(r => r.json()).then(l => {
+        $('upto').textContent = `Latest IRA data: premium, claims by line and profit to ${qlab(l.periods.at(-1))}; claims settlement to ${qlab(C.periods.at(-1))}.`; }).catch(() => {});
       if (R) initRegistry();
       KLI.addTab('settlement', drawClaims);
       KLI.addTab('registry', drawRegistry);
