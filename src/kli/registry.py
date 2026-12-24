@@ -313,7 +313,8 @@ def manual():
     return [dict(r, year=int(r["year"]), serial=int(r["serial"] or 0)) for r in read_csv(p)] if os.path.exists(p) else []
 
 
-def main():
+def collect():
+    """Every insurer, reinsurer and microinsurer on IRA's lists, by year, with its standard type and company id."""
     companies, names, _, _, _ = load_refs()
     rows = annual_directories()
     done = {r["year"] for r in rows}
@@ -342,6 +343,11 @@ def main():
         r["company_id"] = cid
         r["stream_id"] = companies.get(cid, {}).get("stream_id", cid) if cid else ""
         r["classes"] = ", ".join(c for c in re.split(r"[,&\s]+", r.get("classes") or "") if c)
+    return rows
+
+
+def main():
+    rows = collect()
     keep = scope("registry")
     cols = ["year", "source", "serial", "name", "type", "segment", "classes", "company_id", "stream_id"]
     pub = sorted([r for r in rows if r["segment"] in keep], key=lambda r: (r["year"], r["name"].lower()))

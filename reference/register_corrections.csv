@@ -1,0 +1,14 @@
+year,serial,type,name,note
+2015,3,general,AIG Kenya Insurance Company Ltd,type printed against the name; row missed by the reader
+2015,4,general,Allianz Insurance Company of Kenya Limited,first line of the name lost
+2015,14,contact_office,CICA Re,run into the next row
+2015,15,reinsurer,Continental Reinsurance Ltd (Kenya),first line of the name lost
+2015,18,reinsurer,East Africa Reinsurance Company Limited,first line of the name lost
+2015,19,general,Fidelity Shield Insurance Company Ltd,first line of the name lost
+2015,33,reinsurer,Kenya Reinsurance Corporation Ltd,first line of the name lost
+2015,36,general,Mayfair Insurance Company Limited,first line of the name lost
+2015,42,general,Phoenix of East Africa Assurance Co. Limited,first line of the name lost
+2016,18,general,Fidelity Shield Insurance Company Limited,first line of the name lost
+2017,18,general,Fidelity Shield Insurance Company Ltd,first line of the name lost
+2025,m1,microinsurer,Birdview Micro Insurance Limited,microinsurer table on a page the reader stops before
+2026,m5,microinsurer,Turaco Microinsurance Limited,last row of the table missed by the reader

@@ -14,3 +14,4 @@ python -m kli.dashboard
 python -m kli.claims || echo "::warning::claims settlement step failed; see the log"
 python -m kli.registry || echo "::warning::registry step failed; see the log"
 python -m kli.sitedata || echo "::warning::site data for claims/registry failed"
+python -m kli.register && python tools/register.py || echo "::warning::register of companies step failed; see the log"

@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name "ira-refresh-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/raw data/processed validation site/data config/sources.csv
+          git add data/raw data/processed validation site/data config/sources.csv reference/register.csv
           if git diff --cached --quiet; then
             echo "No changes"
           else

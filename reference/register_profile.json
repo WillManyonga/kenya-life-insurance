@@ -1,0 +1,18 @@
+{
+ "country": "Kenya",
+ "regulator": "Insurance Regulatory Authority, Kenya",
+ "regulator_url": "https://www.ira.go.ke/",
+ "source": "IRA Kenya's quarterly statistics",
+ "years": {},
+ "classes_note": "Classes of business: 01 aviation, 02 engineering, 03 fire domestic, 04 fire industrial, 05 liability, 06 marine, 07 motor private, 08 motor commercial, 09 personal accident, 10 theft, 11 workmen's compensation, 12 medical, 13 microinsurance, 14 miscellaneous; 31 life assurance, 32 annuities, 33a personal pension, 33b deposit administration, 34 group life, 35 group credit, 36 permanent health, 37a unit-linked and 37b non-linked investments.",
+ "generic_words": [
+  "kenya",
+  "k",
+  "ea",
+  "investigator",
+  "investigators",
+  "investigation",
+  "investigations",
+  "investigating"
+ ]
+}

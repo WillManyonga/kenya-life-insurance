@@ -40,6 +40,7 @@ section[hidden],.bar[hidden]{display:none}.wide{grid-column:1/-1}
 .axis{position:relative;height:16px;font-size:10px;color:var(--text-muted)}.axis span{position:absolute;transform:translateX(-50%)}
   .tl td:first-child,.tl th:first-child,.tl td,.tl th{text-align:left}
 details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin-top:8px}
+#tab-register a{color:var(--series-1)}#tab-register .txt td,#tab-register .txt th{text-align:left}#tab-register .dots td:not(:first-child),#tab-register .dots th:not(:first-child){text-align:center}#tab-register .rl .tw{overflow-x:auto}#tab-register .rgscroll{max-height:560px;overflow:auto}#tab-register .rgscroll thead th{position:sticky;top:0;background:var(--surface-1)}#tab-register .wrap td{white-space:normal;vertical-align:top}#tab-register .wrap td:first-child{white-space:nowrap}#tab-register .mut{color:var(--text-muted)}#tab-register .good{color:var(--good-ink)}#tab-register .bad{color:var(--bad-ink)}#tab-register input[type=search]{font:inherit;padding:5px 8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary)}
 </style>
 </head>
 <body>
@@ -54,7 +55,7 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
   <button role="tab" data-tab="mix" aria-selected="false">Business mix</button>
   <button role="tab" data-tab="profile" aria-selected="false">Insurer profile</button>
   <button role="tab" data-tab="settlement" aria-selected="false">Claims settlement</button>
-  <button role="tab" data-tab="registry" aria-selected="false">Registered insurers</button>
+  <button role="tab" data-tab="register" aria-selected="false">Registered companies</button>
 </nav>
 <div class="bar" id="lbar" hidden>
   <label>Snapshot period<select id="lp"></select></label>
@@ -117,13 +118,7 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
 </div>
 <p class="note" style="margin:-8px 0 14px">IRA's quarterly claims settlement statistics: each insurer's claims reported, paid, declined, closed and still open. Counts are claims; amounts are printed from Q4 2022. Unaudited returns.</p>
 <div id="settleTiles" class="tiles"></div><div class="grid" id="settleGrid"></div></section>
-<section id="tab-registry" hidden>
-<div class="bar">
-  <label>Year<select id="ry"></select></label>
-  <label>Type<select id="rt"><option value="all">All life companies</option><option value="long_term">Long-term insurers</option><option value="composite">Composite insurers</option></select></label>
-  <label>Search<input id="rq" type="search" placeholder="Company name" style="font:inherit;padding:5px 8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary)"></label>
-</div>
-<div id="regTiles" class="tiles"></div><div class="grid" id="regGrid"></div></section>
+<section id="tab-register" hidden></section>
 <section id="tab-profile" hidden><div id="profileTiles" class="tiles"></div><div class="grid" id="profileGrid"></div></section>
 <div class="tip" id="tip"></div>
 </div>
@@ -265,6 +260,7 @@ fetch('data/life.json').then(r=>r.json()).then(d=>{D=d;
 }).catch(e=>{document.querySelector('.sub').textContent='Could not load data/life.json: '+e});
 </script>
 <script src="lines.js"></script>
+<script src="register.js"></script>
 <script src="extra.js"></script>
 </body>
 </html>

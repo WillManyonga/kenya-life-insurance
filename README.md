@@ -21,7 +21,8 @@ none of its code is copied here; the pipeline is written fresh for the life tabl
 | `data/processed/life_long.csv.gz` | The raw extraction, exactly as printed, with source file, sheet and row |
 | `data/processed/claims_settlement.csv` | IRA's quarterly claims settlement statistics for long-term business: each insurer's claims open at the start, reported, paid, declined, closed as no claim and still open, in numbers and (from Q4 2022) amounts |
 | `data/processed/claims_declined_reasons.csv` | IRA's reasons for declined long-term claims by insurer (not covered, lapsed, unpaid premiums, non-disclosure, time barred, missing documents, other), number and amount in KSh. IRA filled the table only for Q1 2022 and Q2 2023; the empty quarters are listed in `validation/claims_checks.csv` |
-| `data/processed/registered_insurers.csv` | Every life company IRA registered, by year (2015–2026, no 2019 list), with its type and, from 2026, its authorised classes |
+| `data/processed/registered_insurers.csv` | Every insurer, reinsurer and microinsurer IRA registered, by year (2015–2026), with its type and, for 2019, 2025 and 2026, its authorised classes |
+| `data/processed/register.csv` | The full register of companies by year: insurers, reinsurers, brokers, medical insurance providers, adjusters, assessors, surveyors, investigators and others, with the source of each name |
 | `validation/SUMMARY.md` | What was checked, what passed, and which tables were found each quarter |
 | `site/index.html` | The explorer page, published to GitHub Pages |
 
@@ -51,11 +52,15 @@ The explorer has five tabs:
 | Insurer profile | A one-page card for any insurer and quarter: premium, rank, share, growth, ratios against the market, life fund, profit, profit bridges for the snapshot quarter or the cumulative years, what it writes by line, and a peer table |
 
 | Claims settlement | IRA's claims settlement statistics: the market's and the median insurer's payment ratio each quarter, claims reported and still open, delays (quarters needed to clear the open claims), average claim paid, every insurer's payment ratio for a chosen year against the median, and where each insurer's open claims went in a chosen quarter; then a declined-claims section: declines each quarter (the highlighted insurer against the rest of the market), the share of open claims declined, who declines most in a chosen year (count, share of the market's declines, rate, amount), and why claims are declined |
-| Registered insurers | The life companies IRA registered each year, with a year and type filter and a search; the count by year against IRA's printed count; entries and exits between years; and each company's authorised classes where the licence list gives them |
+| Registered companies | Every kind of licensed company by year, with a year and type filter and a search: names and numbers against IRA's published counts, who was listed when, entries and exits, and the classes of business where the licence list gives them |
 
 **Claims settlement.** IRA publishes each insurer's claims movement every quarter in a separate workbook: claims open at the start, plus claims reported and revived, equals claims paid, declined, closed as no claim and still open at the end. The payment ratio is IRA's: claims paid in the quarter ÷ claims open in the quarter. Over a year it is pooled quarter by quarter. Insurers are compared only where they had at least 50 claims open. IRA did not publish claims workbooks for Q1–Q3 2021 or Q1–Q2 2022, so those quarters are gaps. A count far above the same insurer's usual quarters (for example Kenyan Alliance's 774,075 claims paid in Q1 2023, against about 1,100) is kept in the CSV but flagged and left off the site; `validation/claims_checks.csv` lists every flag and check. The reading of IRA's column headings follows Maiden Peter's [ira-kenya-data](https://github.com/maidenpeter/ira-kenya-data).
 
-**Registered insurers.** From the "Directory of insurance and reinsurance companies" appendix in each IRA annual report (2015–2024; there is no 2019 report, and the 2023 directory is printed as a picture, so it was read by eye and is kept in `reference/registry_manual.csv`), and from IRA's section 184 licence lists for 2025 and 2026. IRA's own count of licensed insurers each year is kept as a check (`validation/registry_counts.csv`). Composite insurers (long-term and general) count as life companies.
+**Registered companies.** Insurers and reinsurers come from the directory in each IRA annual report (2015–2018 and 2020–2024; the 2023 directory is printed as a picture, so it was read by eye) and from IRA's licence lists for 2019, 2025 and 2026. The 2019 and 2023 lists are kept in `reference/registry_manual.csv`. Rows the reader could not read whole are corrected in `reference/register_corrections.csv`. IRA's own count each year is kept as a check (`validation/registry_counts.csv`).
+
+Brokers and the other licensed firms are in `reference/register_firms.csv`, from IRA's published lists and the Kenya Gazette: brokers for 2016–2018, 2020, 2021 and 2023–2026; every type for 2018, 2025 and 2026; most types for 2020 (February 2020, no surveyors) and 2024 (February 2024, no reinsurance brokers or bancassurance). 2021 and 2023 have brokers, bancassurance and claims agents only. Several lists were issued early in the year, before all renewals, so they are shorter than the year-end count; the page does not compare a year whose list holds less than 85% of the published count. For 2019 and 2022 only the counts are available for these firms. Counts are in `reference/register_counts.csv`. Agents are counted, not named.
+
+Renames are joined through `reference/register_aliases.csv`; correct it there if a link is wrong. To add a year, add rows to `register_firms.csv` and run `python -m kli.register && python tools/register.py`.
 
 **Profit bridges.** Two waterfalls, built insurer by insurer and then summed. The revenue-account bridge works for any business line: net premium and fees, less benefits, net commission and management expenses, gives the underwriting result; add net investment income; the increase in the life fund is the balancing step to the surplus IRA prints as transferred to profit and loss. The profit-and-loss bridge is company level and follows IRA's layout: before 2024 it starts from the revenue-account surplus; from 2024 it follows IFRS 17 (insurance revenue, service expense, reinsurance, investment income less insurance finance expense). An "other items" step closes each bridge to the printed profit, and years either side of 2024 are not added together. Where IRA printed no investment income on a large life fund (e.g. SanlamAllianz Life, H1 2026), the page says so.
 
@@ -99,7 +104,7 @@ python -m pytest -q tests
 Every source is read in full: the claims workbooks' general (liability and non-liability) tables as
 well as long-term, and the register's general insurers, reinsurers and microinsurers as well as
 life companies. What is written to `data/processed/` and the site is limited by `config/scope.csv`,
-which publishes the `life` segment only. To add general business or reinsurers later, set `publish`
+which publishes the `life` segment only, apart from the register of companies, which covers every segment. To add general business or reinsurers later, set `publish`
 to `yes` on that row; the extractors, checks and file layout already carry a `segment` column.
 
 ## Following a company through its name changes
@@ -137,7 +142,7 @@ Insurers' gross premium by year (KSh bn): 2016 73.1 · 2017 82.8 · 2018 87.3 ·
 
 Claims settlement: 33 IRA workbooks, Q1 2017 to Q2 2026 (none were published for Q1–Q3 2021 or Q1–Q2 2022). Long-term tables: 47 of 48 printed industry totals reconcile; 772 of 822 insurer movements balance (the rest are kept as printed and listed); every printed name is mapped.
 
-Register: 2015–2026 except 2019. Life companies found against IRA's printed count of long-term insurers: equal in 2016, 2021–2024; within one elsewhere.
+Register: 2015–2026. Names found against IRA's printed counts are in `validation/registry_counts.csv` (insurers) and on the page (all types).
 
 Still open:
 - 2015–2016 from the annual report PDFs.

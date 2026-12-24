@@ -1,0 +1,23 @@
+iso3,segment,pattern,entity
+KEN,insurers,^(uap insurance|old mutual general),Old Mutual General Insurance (formerly UAP Insurance)
+KEN,insurers,^(gateway insurance|sanlam general|sanlam allianz general),Sanlam Allianz General Insurance (formerly Gateway and Sanlam General)
+KEN,insurers,^(phoenix of east africa|mua insurance),MUA Insurance (formerly Phoenix of East Africa)
+KEN,insurers,^(aig kenya|ncba insurance),NCBA Insurance (formerly AIG Kenya)
+KEN,brokers,^(aon kenya insurance|minet kenya insurance),Minet Kenya Insurance Brokers (formerly Aon Kenya)
+KEN,brokers,^(alexander forbes|zamara),Zamara Risk and Insurance Brokers (formerly Alexander Forbes)
+KEN,insurers,^(metropolitan cannon (general|insurance)|cannon (assurance|general)),Cannon General Insurance (formerly Cannon Assurance and Metropolitan Cannon)
+KEN,insurers,^madi(s|)on general,Madison General Insurance
+KEN,insurers,^(the jubilee insurance company|jubilee allianz general),Jubilee Allianz General Insurance (formerly Jubilee Insurance)
+KEN,insurers,^bupa global,Bupa Global Insurance
+KEN,reinsurers,^ghana re,Ghana Reinsurance Company (Kenya)
+KEN,reinsurers,^continental re,Continental Reinsurance (Kenya)
+KEN,reinsurers,^east africa re,East Africa Reinsurance
+KEN,reinsurers,^kenya re,Kenya Reinsurance Corporation
+KEN,brokers,^steg(r|)ap ,Stegrap Insurance Brokers
+KEN,brokers,^sob(b|h)ag ,Sobhag Insurance Brokers
+KEN,brokers,^j\W*w\W*seagon,J.W. Seagon Insurance Brokers
+KEN,brokers,^northland'?s,Northlands Insurance Brokers
+KEN,brokers,^clarkson,Clarkson Insurance Brokers
+KEN,adjusters,^safety loss adjust,Safety Loss Adjustors
+KEN,insurers,^(uap life|old mutual life assurance kenya),Old Mutual Life Kenya formerly UAP Life
+KEN,insurers,^old mutual ((assurance|life assurance) company|life limited),OMLAC

@@ -1,268 +1,725 @@
 year,source,serial,name,type,segment,classes,company_id,stream_id
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",1,AAR Insurance Company Ltd,general,general,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",42,Africa Assurance Co. Limited,general,general,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",2,Africa Merchant Assurance Company Ltd,general,general,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",5,APA Insurance Limited,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",6,APA Life Assurance Company Limited,long_term,life,,apa_life,apa_life
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",7,Barclays Life Assurance Kenya Limited,long_term,life,,absa_life,absa_life
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",8,Britam General Insurance Company (K) Ltd,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",9,Britam Life Assurance Company (K) Limited,long_term,life,,britam_life,britam_life
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",10,Cannon Assurance Limited,composite,life,,cannon_assurance_life,cannon_life
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",11,Capex Life Assurance Company Limited,long_term,life,,capex_life,capex_life
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",12,CIC General Insurance Company Ltd,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",13,CIC Life Assurance Company Ltd,long_term,life,,cic_life,cic_life
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",14,CICA Re Continental,liaison_office,reinsurer,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",36,Company Limited,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",16,Corporate Insurance Company Limited,composite,life,,corporate_insurance,corporate_insurance
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",33,Corporation Ltd,reinsurer,reinsurer,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",17,Directline Assurance Company Ltd,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",20,First Assurance Company Limited,composite,life,,first_assurance,absa_life
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",21,GA Insurance Limited,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",22,GA Life Assurance Limited,long_term,life,,ga_life,ga_life
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",23,Gateway Insurance Company Ltd,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",24,Geminia Insurance Co. Ltd,composite,life,,geminia_life,geminia_life
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",25,Ghana Re,reinsurer,reinsurer,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",26,ICEA Lion General Insurance Company Ltd,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",27,ICEA LION Life Assurance Company Limited,long_term,life,,icea_lion_life,icea_lion_life
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",19,Insurance Company Ltd,general,general,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",28,Intra Africa Assurance Company Limited,general,general,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",29,Invesco Assurance Company Ltd,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",30,Kenindia Assurance Company Limited,composite,life,,kenindia,kenindia
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",4,Kenya Limited,general,general,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",31,Kenya Orient Insurance Limited,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",32,Kenya Orient Life Assurance Limited,long_term,life,,kenya_orient_life,kenya_orient_life
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",34,Liberty Life Assurance Kenya Ltd,long_term,life,,liberty_life,liberty_life
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",35,Madison Insurance Company Kenya Limited,composite,life,,madison_life,madison_life
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",37,Metropolitan Cannon Life Assurance Limited,long_term,life,,cannon_life,cannon_life
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",38,Occidental Insurance Company Ltd,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",39,Old Mutual Assurance Company Limited,long_term,life,,old_mutual_life_company,old_mutual_life
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",40,Pacis Insurance Company Ltd,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",41,Pan Africa Life Assurance Company Limited,long_term,life,,sanlam_life,sanlam_life
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",43,Pioneer Assurance Company Limited,long_term,life,,pioneer,pioneer
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",44,Prudential Life Assurance Company Limited,long_term,life,,prudential_life,prudential_life
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",18,Reinsurance Company Limited,reinsurer,reinsurer,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",15,Reinsurance Ltd (Kenya),reinsurer,reinsurer,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",45,Resolution Insurance Company Limited,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",46,Saham Assurance Company Kenya Limited,composite,life,,saham_life,saham_life
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",47,SCOR Re Global,liaison_office,reinsurer,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",48,Takaful Insurance of Africa Ltd,composite,life,,takaful,takaful
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",49,Tausi Assurance Company Limited,general,general,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",50,The Heritage Insurance Company Limited,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",51,The Jubilee Insurance Company of Kenya Limited,composite,life,,jubilee_life,jubilee_life
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",52,The Kenyan Alliance Insurance Company Limited,composite,life,,kenyan_alliance,kenyan_alliance
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",53,The Monarch Insurance Company Limited,composite,life,,monarch,monarch
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",54,Trident Insurance Company Limited,general,general,,,
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",55,UAP Insurance Company Ltd,general,general,,,
 2015,"IRA annual report 2015, directory of insurance and reinsurance companies",56,UAP Life Assurance Company Limited,long_term,life,,old_mutual_life_kenya,old_mutual_life
+2015,"IRA annual report 2015, directory of insurance and reinsurance companies",57,Xplico Insurance Company Ltd,general,general,,,
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",1,AAR Insurance Company Limited,general,general,,,
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",2,Africa Merchant Assurance Company Limited,general,general,,,
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",3,AIG Kenya Insurance Company Limited,general,general,,,
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",4,Allianz Insurance Company of Kenya Limited,general,general,,,
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",5,APA Insurance Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",6,APA Life Assurance Company Limited,long_term,life,,apa_life,apa_life
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",7,Barclays Life Assurance Kenya Limited,long_term,life,,absa_life,absa_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",8,Britam General Insurance Company (K) Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",9,Britam Life Assurance Company (K) Limited,long_term,life,,britam_life,britam_life
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",10,Cannon Assurance Limited,composite,life,,cannon_assurance_life,cannon_life
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",11,Capex Life Assurance Company Limited,long_term,life,,capex_life,capex_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",12,CIC General Insurance Company Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",13,CIC Life Assurance Company Limited,long_term,life,,cic_life,cic_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",14,Continental Reinsurance Limited (Kenya),reinsurer,reinsurer,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",15,Corporate Insurance Company Limited,composite,life,,corporate_insurance,corporate_insurance
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",16,Directline Assurance Company Limited,general,general,,,
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",17,East Africa Reinsurance Company Limited,reinsurer,reinsurer,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",19,First Assurance Company Limited,composite,life,,first_assurance,absa_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",20,GA Insurance Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",21,GA Life Assurance Limited,long_term,life,,ga_life,ga_life
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",22,Geminia Insurance Co. Limited,composite,life,,geminia_life,geminia_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",23,Ghana Re,reinsurer,reinsurer,,,
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",24,ICEA Lion General Insurance Company Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",25,ICEA LION Life Assurance Company Limited,long_term,life,,icea_lion_life,icea_lion_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",18,Insurance Company Limited,general,general,,,
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",26,Intra Africa Assurance Company Limited,general,general,,,
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",27,Invesco Assurance Company Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",28,Kenindia Assurance Company Limited,composite,life,,kenindia,kenindia
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",29,Kenya Orient Insurance Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",30,Kenya Orient Life Assurance Limited,long_term,life,,kenya_orient_life,kenya_orient_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",31,Kenya Reinsurance Corporation Limited,reinsurer,reinsurer,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",32,Liberty Life Assurance Kenya Limited,long_term,life,,liberty_life,liberty_life
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",33,Madison Insurance Company Kenya Limited,composite,life,,madison_life,madison_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",34,Mayfair Insurance Company Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",35,Metropolitan Cannon Life Assurance Limited,long_term,life,,cannon_life,cannon_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",36,Occidental Insurance Company Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",37,Old Mutual Assurance Company Limited,long_term,life,,old_mutual_life_company,old_mutual_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",38,Pacis Insurance Company Limited,general,general,,,
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",39,Phoenix of East Africa Assurance Co. Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",40,Pioneer Assurance Company Limited,long_term,life,,pioneer,pioneer
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",41,Pioneer General Insurance Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",42,Prudential Life Assurance Company Limited,long_term,life,,prudential_life,prudential_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",43,Resolution Insurance Company Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",44,Saham Assurance Company Kenya Limited,composite,life,,saham_life,saham_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",46,Sanlam General Insurance Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",45,Sanlam Life Insurance Limited,long_term,life,,sanlam_life,sanlam_life
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",47,Takaful Insurance of Africa Limited,composite,life,,takaful,takaful
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",48,Tausi Assurance Company Limited,general,general,,,
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",49,The Heritage Insurance Company Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",50,The Jubilee Insurance Company of Kenya Limited,composite,life,,jubilee_life,jubilee_life
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",51,The Kenyan Alliance Insurance Company Limited,composite,life,,kenyan_alliance,kenyan_alliance
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",52,The Monarch Insurance Company Limited,composite,life,,monarch,monarch
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",53,Trident Insurance Company Limited,general,general,,,
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",54,UAP Insurance Company Limited,general,general,,,
 2016,"IRA annual report 2016, directory of insurance and reinsurance companies",55,UAP Life Assurance Company Limited,long_term,life,,old_mutual_life_kenya,old_mutual_life
+2016,"IRA annual report 2016, directory of insurance and reinsurance companies",56,Xplico Insurance Company Limited,general,general,,,
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",1,AAR Insurance Company Ltd,general,general,,,
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",2,Africa Merchant Assurance Company Ltd,general,general,,,
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",3,AIG Kenya Insurance Company Ltd,general,general,,,
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",4,Allianz Insurance Company of Kenya Limited,general,general,,,
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",5,APA Insurance Limited,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",6,APA Life Assurance Company Limited,long_term,life,,apa_life,apa_life
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",7,Barclays Life Assurance Kenya Limited,long_term,life,,absa_life,absa_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",8,Britam General Insurance Company (K) Ltd,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",9,Britam Life Assurance Company (K) Limited,long_term,life,,britam_life,britam_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",10,Cannon Assurance Limited,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",11,Capex Life Assurance Company Limited,long_term,life,,capex_life,capex_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",12,CIC General Insurance Company Ltd,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",13,CIC Life Assurance Company Ltd,long_term,life,,cic_life,cic_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",14,Continental Reinsurance Ltd (Kenya),reinsurer,reinsurer,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",15,Corporate Insurance Company Limited,composite,life,,corporate_insurance,corporate_insurance
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",16,Directline Assurance Company Ltd,general,general,,,
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",17,East Africa Reinsurance Company Limited,reinsurer,reinsurer,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",19,First Assurance Company Limited,composite,life,,first_assurance,absa_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",20,GA Insurance Limited,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",21,GA Life Assurance Limited,long_term,life,,ga_life,ga_life
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",23,Geminia Insurance Co. Ltd,composite,life,,geminia_life,geminia_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",24,Ghana Re,reinsurer,reinsurer,,,
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",25,ICEA Lion General Insurance Company Ltd,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",26,ICEA LION Life Assurance Company Limited,long_term,life,,icea_lion_life,icea_lion_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",18,Insurance Company Ltd,general,general,,,
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",27,Intra Africa Assurance Company Limited,general,general,,,
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",28,Invesco Assurance Company Ltd,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",29,Kenindia Assurance Company Limited,composite,life,,kenindia,kenindia
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",30,Kenya Orient Insurance Limited,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",31,Kenya Orient Life Assurance Limited,long_term,life,,kenya_orient_life,kenya_orient_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",32,Kenya Reinsurance Corporation Ltd,reinsurer,reinsurer,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",33,Liberty Life Assurance Kenya Ltd,long_term,life,,liberty_life,liberty_life
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",34,Madison Life Insurance Company Kenya Limited,long_term,life,,madison_life,madison_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",35,Mayfair Insurance Company Limited,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",36,Metropolitan Cannon Life Assurance Limited,long_term,life,,cannon_life,cannon_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",37,Occidental Insurance Company Ltd,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",38,Old Mutual Assurance Company Limited,long_term,life,,old_mutual_life_company,old_mutual_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",39,Pacis Insurance Company Ltd,general,general,,,
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",41,Phoenix of East Africa Assurance Co. Limited,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",42,Pioneer Assurance Company Limited,long_term,life,,pioneer,pioneer
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",43,Prudential Life Assurance Company Limited,long_term,life,,prudential_life,prudential_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",44,Resolution Insurance Company Limited,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",45,Saham Assurance Company Kenya Limited,composite,life,,saham_life,saham_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",22,Sanlam General Insurance Company,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",40,Sanlam Life Assurance Company Limited,long_term,life,,sanlam_life,sanlam_life
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",46,Takaful Insurance of Africa Ltd,composite,life,,takaful,takaful
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",47,Tausi Assurance Company Limited,general,general,,,
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",48,The Heritage Insurance Company Limited,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",49,The Jubilee Insurance Company of Kenya Limited,composite,life,,jubilee_life,jubilee_life
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",50,The Kenyan Alliance Insurance Company Limited,composite,life,,kenyan_alliance,kenyan_alliance
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",51,The Monarch Insurance Company Limited,composite,life,,monarch,monarch
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",52,Trident Insurance Company Limited,general,general,,,
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",53,UAP Insurance Company Ltd,general,general,,,
 2017,"IRA annual report 2017, directory of insurance and reinsurance companies",54,UAP Life Assurance Company Limited,long_term,life,,old_mutual_life_kenya,old_mutual_life
+2017,"IRA annual report 2017, directory of insurance and reinsurance companies",55,Xplico Insurance Company Ltd,general,general,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",1,AAR Insurance Company Ltd,general,general,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",2,Africa Merchant Assurance,general,general,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",3,AIG Kenya Insurance Company,general,general,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",4,Allianz Insurance Company of Limited,general,general,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",5,APA Insurance Limited,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",6,APA Life Assurance Company,long_term,life,,apa_life,apa_life
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",7,Barclays Life Assurance Kenya,long_term,life,,absa_life,absa_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",8,Britam General Insurance Company,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",9,Britam Life Assurance Company Limited,long_term,life,,britam_life,britam_life
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",11,Capex Life Assurance Company,long_term,life,,capex_life,capex_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",12,CIC General Insurance Company Ltd,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",13,CIC Life Assurance Company Ltd,long_term,life,,cic_life,cic_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",14,Continental Reinsurance Ltd (Kenya),reinsurer,reinsurer,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",15,Corporate Insurance Company Limited,composite,life,,corporate_insurance,corporate_insurance
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",16,Directline Assurance Company Ltd,general,general,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",17,East Africa Reinsurance Company Limited,reinsurer,reinsurer,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",18,Fidelity Shield Insurance Company Ltd,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",19,First Assurance Company Limited,composite,life,,first_assurance,absa_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",20,GA Insurance Limited,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",21,GA Life Assurance Limited,long_term,life,,ga_life,ga_life
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",23,Geminia Insurance Co. Ltd,composite,life,,geminia_life,geminia_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",24,Ghana Re,reinsurer,reinsurer,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",25,ICEA Lion General Insurance Company Ltd,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",26,ICEA LION Life Assurance Company Limited,long_term,life,,icea_lion_life,icea_lion_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",27,Intra Africa Assurance Company Limited,general,general,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",28,Invesco Assurance Company Ltd,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",29,Kenindia Assurance Company Limited,composite,life,,kenindia,kenindia
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",30,Kenya Orient Insurance Limited,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",31,Kenya Orient Life Assurance Limited,long_term,life,,kenya_orient_life,kenya_orient_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",32,Kenya Reinsurance Corporation Ltd,reinsurer,reinsurer,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",58,KUSCCO Mutual Assurance Limited,long_term,life,,kuscco_mutual,kuscco_mutual
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",33,Liberty Life Assurance Kenya Ltd,long_term,life,,liberty_life,liberty_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",34,Madion General Insurance Company Limited,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",35,Madison Life Insurance Company Kenya Limited,long_term,life,,madison_life,madison_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",36,Mayfair Insurance Company Limited,general,general,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",10,Metropolitan Cannon General Limited,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",37,Metropolitan Cannon Life Assurance Limited,long_term,life,,cannon_life,cannon_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",42,MUA Insurance(Kenya) Limited,general,general,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",38,Occidental Insurance Company Ltd,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",39,Old Mutual Assurance Company Limited,long_term,life,,old_mutual_life_company,old_mutual_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",40,Pacis Insurance Company Ltd,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",44,Pioneer Assurance Company Limited,long_term,life,,pioneer,pioneer
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",43,Pioneer General Insurance Company,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",45,Prudential Life Assurance Company Limited,long_term,life,,prudential_life,prudential_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",46,Resolution Insurance Company Limited,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",47,Saham Assurance Company Kenya Limited,composite,life,,saham_life,saham_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",22,Sanlam General Insurance Company,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",41,Sanlam Life Assurance Company Limited,long_term,life,,sanlam_life,sanlam_life
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",48,Takaful Insurance of Africa Ltd,composite,life,,takaful,takaful
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",49,Tausi Assurance Company Limited,general,general,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",50,The Heritage Insurance Company Limited,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",51,The Jubilee Insurance Company of Kenya Limited,composite,life,,jubilee_life,jubilee_life
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",52,The Kenyan Alliance Insurance Company Limited,composite,life,,kenyan_alliance,kenyan_alliance
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",53,The Monarch Insurance Company Limited,composite,life,,monarch,monarch
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",54,Trident Insurance Company Limited,general,general,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",55,UAP Insurance Company Ltd,general,general,,,
 2018,"IRA annual report 2018, directory of insurance and reinsurance companies",56,UAP Life Assurance Company Limited,long_term,life,,old_mutual_life_kenya,old_mutual_life
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",59,WAICA Reinsurance (Kenya) Limited,reinsurer,reinsurer,,,
+2018,"IRA annual report 2018, directory of insurance and reinsurance companies",57,Xplico Insurance Company Ltd,general,general,,,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",1,AAR Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",2,Africa Merchant Assurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",3,AIG Kenya Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",4,Allianz Insurance Company of Kenya Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",5,APA Insurance Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",6,APA Life Assurance Company Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",apa_life,apa_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",7,Barclays Life Assurance Kenya Limited,long_term,life,"31, 34, 35",absa_life,absa_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",8,Britam General Insurance Company (K) Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",9,Britam Life Assurance Company (K) Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 36, 37a, 37b",britam_life,britam_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",11,Capex Life Assurance Company Limited,long_term,life,"31, 32, 33a, 33b, 34, 35",capex_life,capex_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",12,CIC General Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",13,CIC Life Assurance Company Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",cic_life,cic_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",1,Continental Reinsurance Limited (Kenya),reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 31, 32, 34, 35",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",14,Corporate Insurance Company Limited,composite,life,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14, 31, 34",corporate_insurance,corporate_insurance
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",15,Directline Assurance Company Limited,general,general,"07, 08",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",2,East Africa Reinsurance Company Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 31, 34, 35",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",16,Fidelity Shield Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",17,First Assurance Company Limited,composite,life,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14, 34, 35",first_assurance,absa_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",18,GA Insurance Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",19,GA Life Assurance Limited,long_term,life,"31, 32, 33a, 33b, 34, 35",ga_life,ga_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",20,Geminia Insurance Company Limited,composite,life,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14, 31, 34, 35, 36, 37b",geminia_life,geminia_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",4,Ghana Reinsurance Company (Kenya) Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",21,ICEA LION General Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",22,ICEA LION Life Assurance Company Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",icea_lion_life,icea_lion_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",23,Intra Africa Assurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",24,Invesco Assurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",25,Kenindia Assurance Company Limited,composite,life,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14, 31, 32, 33a, 33b, 34, 35, 37b",kenindia,kenindia
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",26,Kenya Orient Insurance Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",27,Kenya Orient Life Assurance Limited,long_term,life,"31, 32, 33a, 33b, 34, 35",kenya_orient_life,kenya_orient_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",3,Kenya Reinsurance Corporation Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 31, 34, 35",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",28,KUSCCO Mutual Assurance Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",kuscco_mutual,kuscco_mutual
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",29,Liberty Life Assurance Kenya Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",liberty_life,liberty_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",31,Madison General Insurance Kenya Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",30,Madison Insurance Company Kenya Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",madison_life,madison_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",32,Mayfair Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",10,Metropolitan Cannon General Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",33,Metropolitan Cannon Life Assurance Limited,long_term,life,"31, 34, 35, 37a, 37b",cannon_life,cannon_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",37,MUA Insurance (Kenya) Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",34,Occidental Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",35,Old Mutual Assurance Company Limited,long_term,life,"31, 33a, 33b, 34, 35, 37a, 37b",old_mutual_life_company,old_mutual_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",36,Pacis Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",39,Pioneer Assurance Company Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",pioneer,pioneer
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",38,Pioneer General Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",40,Prudential Life Assurance Company Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",prudential_life,prudential_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",41,Resolution Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",42,Saham Assurance Company Kenya Limited,composite,life,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14, 31, 32, 33a, 33b, 34, 35",saham_life,saham_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",43,Sanlam General Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",44,Sanlam Life Insurance Company Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",sanlam_life,sanlam_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",45,Takaful Insurance of Africa Limited,composite,life,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 31, 34, 35",takaful,takaful
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",46,Tausi Assurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",47,The Heritage Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",48,The Jubilee Insurance Company of Kenya Limited,composite,life,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14, 31, 32, 33a",jubilee_life,jubilee_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",49,The Kenyan Alliance Insurance Company Limited,composite,life,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14, 31, 32, 33a, 33b, 34, 35, 37a",kenyan_alliance,kenyan_alliance
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",50,The Monarch Insurance Company Limited,composite,life,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 31, 34, 35",monarch,monarch
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",51,Trident Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",52,UAP Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",53,UAP Life Assurance Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",old_mutual_life_kenya,old_mutual_life
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",5,WAICA Reinsurance (Kenya) Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2019,"IRA, licensed insurance companies 2019 (as at 15 February 2019)",54,Xplico Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",1,AAR Insurance Company Ltd,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",2,ABSA Life Assurance Kenya Limited,long_term,life,,absa_life,absa_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",3,Africa Merchant Assurance Company Ltd,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",4,AIG Kenya Insurance Company Ltd,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",5,Allianz Insurance Company of Kenya Limited,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",6,APA Insurance Limited,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",7,APA Life Assurance Limited,long_term,life,,apa_life,apa_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",8,Britam General Insurance Company (K) Limited,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",9,Britam Life Assurance Company (K) Limited,long_term,life,,britam_life,britam_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",40,Cannon General Insurance Compnay Limited,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",10,Capex Life Assurance Company Limited,long_term,life,,capex_life,capex_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",11,CIC General Insurance Limited,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",12,CIC Life Assurance Company Ltd,long_term,life,,cic_life,cic_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",13,Continental Reinsurance Limited (Kenya),reinsurer,reinsurer,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",14,Corporate Insurance Company Limited,composite,life,,corporate_insurance,corporate_insurance
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",15,Directline Assurance Company Ltd,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",16,East Africa Reinsurance Company Limited,reinsurer,reinsurer,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",17,Fidelity Shield Insurance Company Ltd,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",18,First Assurance Company Limited,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",19,GA Insurance Limited,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",20,GA Life Assurance Limited,long_term,life,,ga_life,ga_life
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",21,Geminia Insurance Co. Ltd,composite,life,,geminia_life,geminia_life
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",22,Geminia Life Insurance Company Limited,long_term,life,,geminia_life,geminia_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",23,Ghana Re,reinsurer,reinsurer,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",24,ICEA Lion General Insurance Company Ltd,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",25,ICEA LION Life Assurance Company Limited,long_term,life,,icea_lion_life,icea_lion_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",26,Intra Africa Assurance Company Limited,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",27,Invesco Assurance Company Ltd,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",28,Jubilee Allianz General Insurance (K) Limited,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",29,Jubilee Health Insurance Ltd,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",30,Jubilee Life Insurance Limited,long_term,life,,jubilee_life,jubilee_life
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",31,Kenindia Assurance Company Limited,composite,life,,kenindia,kenindia
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",32,Kenya Orient Insurance Limited,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",33,Kenya Orient Life Assurance Limited,long_term,life,,kenya_orient_life,kenya_orient_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",34,Kenya Reinsurance Corporation Ltd,reinsurer,reinsurer,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",35,KUSCCO Mutual Assurance Limited,long_term,life,,kuscco_mutual,kuscco_mutual
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",36,Liberty Life Assurance Kenya Ltd,long_term,life,,liberty_life,liberty_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",37,Madion General Insurance Company Limited,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",38,Madison Life Assurance Kenya Limited,long_term,life,,madison_life,madison_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",39,Mayfair Insurance Company Limited,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",41,Metropolitan Cannon Life Assurance Limited,long_term,life,,cannon_life,cannon_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",42,MUA Insurance(Kenya) Limited,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",43,Occidental Insurance Company Ltd,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",44,Old Mutual Life Assurance Company Limited,long_term,life,,old_mutual_life_company,old_mutual_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",45,Pacis Insurance Company Ltd,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",47,Pioneer Assurance Company Limited,long_term,life,,pioneer,pioneer
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",46,Pioneer General Insurance Company,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",48,Prudential Life Assurance Kenya Limited,long_term,life,,prudential_life,prudential_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",49,Resolution Insurance Company Limited,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",51,Sanlam General Insurance Company,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",51,Sanlam Life Insurance Limited,long_term,life,,sanlam_life,sanlam_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",52,Takaful Insurance of Africa Ltd,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",53,Tausi Assurance Company Limited,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",54,The Heritage Insurance Company Limited,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",55,The Kenyan Alliance Insurance Company Limited,composite,life,,kenyan_alliance,kenyan_alliance
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",56,The Monarch Insurance Company Limited,composite,life,,monarch,monarch
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",57,Trident Insurance Company Limited,general,general,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",58,UAP Insurance Company Ltd,general,general,,,
 2020,"IRA annual report 2020, directory of insurance and reinsurance companies",59,UAP Life Assurance Company Limited,long_term,life,,old_mutual_life_kenya,old_mutual_life
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",61,WAICA Reinsurance (Kenya) Limited,reinsurer,reinsurer,,,
+2020,"IRA annual report 2020, directory of insurance and reinsurance companies",60,Xplico Insurance Company Ltd,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",1,AAR Insurance Company Ltd,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",2,ABSA Life Assurance Kenya Limited,long_term,life,,absa_life,absa_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",3,Africa Merchant Assurance Company Ltd,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",4,AIG Kenya Insurance Company Ltd,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",5,Allianz Insurance Company of Kenya Limited,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",6,APA Insurance Limited,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",7,APA Life Assurance Company Limited,long_term,life,,apa_life,apa_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",8,Britam General Insurance Company (K) Ltd,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",9,Britam Life Assurance Company (K) Limited,long_term,life,,britam_life,britam_life
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",10,Capex Life Assurance Company Limited,long_term,life,,capex_life,capex_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",11,CIC General Insurance Company Ltd,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",12,CIC Life Assurance Company Ltd,long_term,life,,cic_life,cic_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",13,Continental Reinsurance Ltd (Kenya),reinsurer,reinsurer,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",14,Corporate Insurance Company Limited,composite,life,,corporate_insurance,corporate_insurance
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",15,Directline Assurance Company Ltd,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",16,East Africa Reinsurance Company Limited,reinsurer,reinsurer,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",17,Equity Life Assurance (Kenya) Limited,long_term,life,,equity_life,equity_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",18,Fidelity Shield Insurance Company Ltd,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",19,First Assurance Company Limited,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",20,GA Insurance Limited,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",21,GA Life Assurance Limited,long_term,life,,ga_life,ga_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",22,Geminia Insurance Co. Ltd,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",23,Geminia Life Insurance Company Limited,long_term,life,,geminia_life,geminia_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",24,Ghana Re,reinsurer,reinsurer,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",25,ICEA Lion General Insurance Company Ltd,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",26,ICEA LION Life Assurance Company Limited,long_term,life,,icea_lion_life,icea_lion_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",27,Intra Africa Assurance Company Limited,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",28,Invesco Assurance Company Ltd,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",29,Jubilee Allianz General Insurance Limited,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",30,Jubilee Health Insurance Limited,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",31,Jubilee Life Insurance Limited,long_term,life,,jubilee_life,jubilee_life
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",32,Kenindia Assurance Company Limited,composite,life,,kenindia,kenindia
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",33,Kenya Orient Insurance Limited,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",34,Kenya Orient Life Assurance Limited,long_term,life,,kenya_orient_life,kenya_orient_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",35,Kenya Reinsurance Corporation Ltd,reinsurer,reinsurer,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",36,Kuscco Mutual Assurance Limited,long_term,life,,kuscco_mutual,kuscco_mutual
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",37,Liberty Life Assurance Kenya Ltd,long_term,life,,liberty_life,liberty_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",38,Madison General Insurance Company Limited,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",39,Madison Life Insurance Company Kenya Limited,long_term,life,,madison_life,madison_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",40,Mayfair Insurance Company Limited,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",42,Metropolitan Cannon Assurance,long_term,life,,cannon_life,cannon_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",41,Metropolitan Cannon Insurance,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",47,MUA Insurance (Kenya),general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",43,Occidental Insurance,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",44,Old Mutual General Kenya Limited,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",45,Old Mutual Life Limited,long_term,life,,old_mutual_life_company,old_mutual_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",46,Pacis Insurance,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",49,Pioneer Assurance Limited,long_term,life,,pioneer,pioneer
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",48,Pioneer General Company,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",50,Prudential Life Company,long_term,life,,prudential_life,prudential_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",51,Resolution Insurance Company Limited ( now under statutory management),general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",52,Sanlam General Insurance Company,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",53,Sanlam Life Assurance Company Limited,long_term,life,,sanlam_life,sanlam_life
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",54,Takaful Insurance of Africa Ltd,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",55,Tausi Assurance Company Limited,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",56,The Heritage Insurance Company Limited,general,general,,,
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",57,The Kenyan Alliance Insurance Company Limited,composite,life,,kenyan_alliance,kenyan_alliance
 2021,"IRA annual report 2021, directory of insurance and reinsurance companies",58,The Monarch Insurance Company Limited,composite,life,,monarch,monarch
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",59,Trident Insurance Company Limited,general,general,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",61,WAICA Reinsurance (Kenya) Limited,reinsurer,reinsurer,,,
+2021,"IRA annual report 2021, directory of insurance and reinsurance companies",60,Xplico Insurance Company Ltd,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",1,AAR Insurance Company Ltd,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",2,ABSA Life Assurance Kenya Limited,long_term,life,,absa_life,absa_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",3,Africa Merchant Assurance Company Ltd,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",4,AIG Kenya Insurance Company Ltd,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",5,APA Insurance Limited,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",6,APA Life Assurance Company Limited,long_term,life,,apa_life,apa_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",7,Britam General Insurance Company (K) Ltd,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",8,Britam Life Assurance Company (K) Limited,long_term,life,,britam_life,britam_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",9,Cannon General Insurance (K) Ltd,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",10,Cannon Life Assurance (K) Ltd,long_term,life,,cannon_life,cannon_life
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",11,Capex Life Assurance Company Limited,long_term,life,,capex_life,capex_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",12,CIC General Insurance Company Ltd,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",13,CIC Life Assurance Company Ltd,long_term,life,,cic_life,cic_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",14,Continental Reinsurance Ltd (Kenya),reinsurer,reinsurer,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",15,Corporate Insurance Company Limited,composite,life,,corporate_insurance,corporate_insurance
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",16,Directline Assurance Company Ltd,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",17,East Africa Reinsurance Company Limited (G),reinsurer,reinsurer,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",18,Equity Life Assurance (Kenya) Limited,long_term,life,,equity_life,equity_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",19,Fidelity Shield Insurance Company Ltd,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",20,First Assurance Company Limited,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",21,GA Insurance Limited,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",22,GA Life Assurance Limited,long_term,life,,ga_life,ga_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",23,Geminia Insurance Co. Ltd,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",24,Geminia Life Insurance Company Limited,long_term,life,,geminia_life,geminia_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",25,Ghana Re,reinsurer,reinsurer,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",26,Healthier (K) Micro Insurance Limited,microinsurer,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",27,ICEA Lion General Insurance Company Ltd,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",28,ICEA LION Life Assurance Company Limited,long_term,life,,icea_lion_life,icea_lion_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",29,Intra Africa Assurance Company Limited,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",30,Invesco Assurance Company Ltd,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",31,Jubilee Allianz General Insurance Limited,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",32,Jubilee Health Insurance Limited,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",33,Jubilee Life Insurance Limited,long_term,life,,jubilee_life,jubilee_life
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",34,Kenindia Assurance Company Limited,composite,life,,kenindia,kenindia
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",35,Kenya Orient Insurance Limited,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",36,Kenya Orient Life Assurance Limited,long_term,life,,kenya_orient_life,kenya_orient_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",37,Kenya Reinsurance Corporation Ltd,reinsurer,reinsurer,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",38,Kuscco Mutual Assurance Limited,long_term,life,,kuscco_mutual,kuscco_mutual
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",39,Liberty Life Assurance Kenya Ltd,long_term,life,,liberty_life,liberty_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",40,Madison General Insurance Company Limited,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",41,Madison Life Insurance Company Kenya Limited,long_term,life,,madison_life,madison_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",42,Mayfair Insurance Company Limited,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",47,MUA Insurance (Kenya) Limited,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",43,Occidental Insurance Company Ltd,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",44,Old Mutual General Insurance Kenya Limited,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",45,Old Mutual Life Assurance Kenya Limited,long_term,life,,old_mutual_life_kenya,old_mutual_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",46,Pacis Insurance Company Ltd,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",49,Pioneer Assurance Company Limited,long_term,life,,pioneer,pioneer
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",48,Pioneer General Insurance Company,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",50,Prudential Life Assurance Company Limited,long_term,life,,prudential_life,prudential_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",51,Resolution Insurance Company Limited ( now under statutory management),general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",52,Sanlam General Insurance Company,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",53,Sanlam Life Assurance Company Limited,long_term,life,,sanlam_life,sanlam_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",54,Star Discover Insurance Limited,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",55,Star Discover Life Insurance Limited,long_term,life,,star_discover_life,star_discover_life
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",56,Takaful Insurance of Africa Ltd,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",57,Tausi Assurance Company Limited,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",58,The Heritage Insurance Company Limited,general,general,,,
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",59,The Kenyan Alliance Insurance Company Limited,composite,life,,kenyan_alliance,kenyan_alliance
 2022,"IRA annual report 2022, directory of insurance and reinsurance companies",60,The Monarch Insurance Company Limited,composite,life,,monarch,monarch
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",61,Trident Insurance Company Limited,general,general,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",63,WAICA Reinsurance (Kenya) Limited,reinsurer,reinsurer,,,
+2022,"IRA annual report 2022, directory of insurance and reinsurance companies",62,Xplico Insurance Company Ltd,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",1,AAR Insurance Company Ltd,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",2,ABSA Life Assurance Kenya Limited,long_term,life,,absa_life,absa_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",3,Africa Merchant Assurance Company Ltd,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",4,AIG Kenya Insurance Company Ltd,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",5,APA Insurance Limited,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",6,APA Life Assurance Limited,long_term,life,,apa_life,apa_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",7,Britam General Insurance Company (K) Ltd,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",8,Britam Life Assurance Company (K) Limited,long_term,life,,britam_life,britam_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",9,Cannon General Insurance (K) Ltd,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",10,Cannon Life Assurance (K) Ltd,long_term,life,,cannon_life,cannon_life
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",11,Capex Life Assurance Company Limited,long_term,life,,capex_life,capex_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",12,CIC General Insurance Company Ltd,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",13,CIC Life Assurance Company Ltd,long_term,life,,cic_life,cic_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",14,Continental Reinsurance Ltd (Kenya),reinsurer,reinsurer,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",15,Corporate Insurance Company Limited,composite,life,,corporate_insurance,corporate_insurance
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",16,Directline Assurance Company Ltd,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",17,East Africa Reinsurance Company Limited (G),reinsurer,reinsurer,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",18,Equity Life Assurance (Kenya) Limited,long_term,life,,equity_life,equity_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",19,Fidelity Shield Insurance Company Ltd,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",20,First Assurance Company Limited,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",21,GA Insurance Limited,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",22,GA Life Assurance Limited,long_term,life,,ga_life,ga_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",23,Geminia Insurance Co. Ltd,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",24,Geminia Life Insurance Company Limited,long_term,life,,geminia_life,geminia_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",25,Ghana Re,reinsurer,reinsurer,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",27,ICEA Lion General Insurance Company Ltd,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",28,ICEA LION Life Assurance Company Limited,long_term,life,,icea_lion_life,icea_lion_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",29,Intra Africa Assurance Company Limited,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",30,Invesco Assurance Company Ltd,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",31,Jubilee Allianz General Insurance Limited,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",32,Jubilee Health Insurance Limited,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",33,Jubilee Life Insurance Limited,long_term,life,,jubilee_life,jubilee_life
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",34,Kenindia Assurance Company Limited,composite,life,,kenindia,kenindia
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",35,Kenya Orient Insurance Limited,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",36,Kenya Orient Life Assurance Limited,long_term,life,,kenya_orient_life,kenya_orient_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",37,Kenya Reinsurance Corporation Ltd,reinsurer,reinsurer,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",38,Kuscco Mutual Assurance Limited,long_term,life,,kuscco_mutual,kuscco_mutual
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",39,Liberty Life Assurance Kenya Ltd,long_term,life,,liberty_life,liberty_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",40,Madison General Insurance Company Limited,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",41,Madison Life Insurance Company Kenya Limited,long_term,life,,madison_life,madison_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",42,Mayfair Insurance Company Limited,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",47,MUA Insurance (Kenya) Limited,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",43,Occidental Insurance Company Ltd,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",44,Old Mutual General Insurance Kenya Limited,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",45,Old Mutual Life Assurance Kenya Limited,long_term,life,,old_mutual_life_kenya,old_mutual_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",46,Pacis Insurance Company Ltd,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",49,Pioneer Assurance Company Limited,long_term,life,,pioneer,pioneer
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",48,Pioneer General Insurance Company,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",50,Prudential Life Assurance Company Limited,long_term,life,,prudential_life,prudential_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",51,Sanlam General Insurance Company,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",52,Sanlam Life Assurance Company Limited,long_term,life,,sanlam_life,sanlam_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",53,Star Discover Insurance Limited,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",54,Star Discover Life Insurance Limited,long_term,life,,star_discover_life,star_discover_life
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",26,Star Discover Micro Insurance,microinsurer,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",55,Takaful Insurance of Africa Ltd,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",56,Tausi Assurance Company Limited,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",57,The Heritage Insurance Company Limited,general,general,,,
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",58,The Kenyan Alliance Insurance Company Limited,composite,life,,kenyan_alliance,kenyan_alliance
 2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",59,The Monarch Insurance Company Limited,composite,life,,monarch,monarch
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",60,Trident Insurance Company Limited,general,general,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",62,WAICA Reinsurance (Kenya) Limited,reinsurer,reinsurer,,,
+2023,"IRA annual report 2023, appendix 47 directory (printed as an image; read by eye)",61,Xplico Insurance Company Ltd,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",1,AAR Insurance Company Ltd,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",2,ABSA Life Assurance Kenya Limited,long_term,life,,absa_life,absa_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",3,Africa Merchant Assurance Company Ltd,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",5,APA Insurance Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",6,APA Life Assurance Limited,long_term,life,,apa_life,apa_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",9,Britam General Insurance Company (K) Ltd,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",10,Britam Life Insurance Company Limited,long_term,life,,britam_life,britam_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",62,BUPA Global Insurance Limited,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",7,Cannon General Insurance (K) Ltd,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",8,Cannon Life Assurance (K) Ltd,long_term,life,,cannon_life,cannon_life
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",11,Capex Life Assurance Company Limited,long_term,life,,capex_life,capex_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",12,CIC General Insurance Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",13,CIC Life Assurance Limited,long_term,life,,cic_life,cic_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",14,Continental Reinsurance Limited,reinsurer,reinsurer,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",15,Corporate Insurance Company Limited,composite,life,,corporate_insurance,corporate_insurance
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",22,Definite Assurance Company Limited,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",16,Directline Assurance Company Ltd,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",17,East Africa Reinsurance Company Limited,reinsurer,reinsurer,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",18,Equity General Insurance (Kenya) Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",19,Equity Life Assurance (Kenya) Limited,long_term,life,,equity_life,equity_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",20,Fidelity Shield Insurance Company Limited,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",21,First Assurance Company Limited,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",23,GA Insurance Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",24,GA Life Assurance Limited,long_term,life,,ga_life,ga_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",25,Geminia Insurance Co. Ltd,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",26,Geminia Life Insurance Company Limited,long_term,life,,geminia_life,geminia_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",27,Ghana Reinsurance Company (Kenya) Limited,reinsurer,reinsurer,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",28,ICEA Lion General Insurance Company Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",29,ICEA LION Life Assurance Company Limited,long_term,life,,icea_lion_life,icea_lion_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",30,Intra Africa Assurance Company Limited,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",31,Jubilee Allianz General Insurance Limited,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",32,Jubilee Health Insurance Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",33,Jubilee Life Insurance Limited,long_term,life,,jubilee_life,jubilee_life
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",34,Kenindia Assurance Company Limited,composite,life,,kenindia,kenindia
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",35,Kenya Orient Insurance Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",36,Kenya Orient Life Assurance Limited,long_term,life,,kenya_orient_life,kenya_orient_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",37,Kenya Reinsurance Corporation Limited,reinsurer,reinsurer,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",38,Kuscco Mutual Assurance Limited,long_term,life,,kuscco_mutual,kuscco_mutual
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",39,Liberty Life Assurance Kenya Ltd,long_term,life,,liberty_life,liberty_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",40,Madison General Insurance Company Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",41,Madison Life Insurance Company Kenya Limited,long_term,life,,madison_life,madison_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",42,Mayfair Insurance Company Limited,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",47,MUA Insurance (Kenya) Limited,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",4,NCBA Insurance Company Limited,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",43,Occidental Insurance Company Limited,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",44,Old Mutual General Insurance Kenya Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",45,Old Mutual Life Assurance Kenya Limited,long_term,life,,old_mutual_life_kenya,old_mutual_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",46,Pacis Insurance Company Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",49,Pioneer Assurance Company Limited,long_term,life,,pioneer,pioneer
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",48,Pioneer General Insurance Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",50,Prudential Life Assurance Company Limited,long_term,life,,prudential_life,prudential_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",51,Sanlam General Insurance Company,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",52,Sanlam Life Assurance Company Limited,long_term,life,,sanlam_life,sanlam_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",53,Star Discover Insurance Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",54,Star Discover Life Insurance Limited,long_term,life,,star_discover_life,star_discover_life
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",55,Takaful Insurance of Africa Ltd,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",56,Tausi Assurance Company Limited,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",57,The Heritage Insurance Company Limited,general,general,,,
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",58,The Kenyan Alliance Insurance Company Limited,composite,life,,kenyan_alliance,kenyan_alliance
 2024,"IRA annual report 2024, directory of insurance and reinsurance companies",59,The Monarch Insurance Company Limited,composite,life,,monarch,monarch
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",60,Trident Insurance Company Limited,general,general,,,
+2024,"IRA annual report 2024, directory of insurance and reinsurance companies",61,WAICA Reinsurance (Kenya) Limited,reinsurer,reinsurer,,,
+2025,IRA licence list 2025 (Insurance Act s.184),1,AAR Insurance (Kenya) Limited,general,general,"02, 03, 04, 05, 06, 09, 10, 11, 12, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),1,ABSA Life Assurance Kenya Limited,long_term,life,,absa_life,absa_life
+2025,IRA licence list 2025 (Insurance Act s.184),2,Africa Merchant Assurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),4,APA Insurance Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),2,APA Life Assurance Limited,long_term,life,,apa_life,apa_life
+2025,IRA licence list 2025 (Insurance Act s.184),5,Britam General Insurance Company (K) Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),3,Britam Life Assurance Company (K) Limited,long_term,life,,britam_life,britam_life
+2025,IRA licence list 2025 (Insurance Act s.184),6,Cannon General Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),4,Cannon Life Assurance (K) Limited,long_term,life,,cannon_life,cannon_life
 2025,IRA licence list 2025 (Insurance Act s.184),5,Capex Life Assurance Company Limited,long_term,life,,capex_life,capex_life
+2025,IRA licence list 2025 (Insurance Act s.184),7,CIC General Insurance Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),6,CIC Life Assurance Limited,long_term,life,,cic_life,cic_life
+2025,IRA licence list 2025 (Insurance Act s.184),1,Continental Reinsurance Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 31, 32, 34, 35",,
+2025,IRA licence list 2025 (Insurance Act s.184),8,Corporate Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),10,Definite Assurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),9,Directline Assurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),2,East Africa Reinsurance Company Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 31, 34, 35",,
+2025,IRA licence list 2025 (Insurance Act s.184),11,Equity General Insurance (Kenya) Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),7,Equity Life Assurance (Kenya) Limited,long_term,life,,equity_life,equity_life
+2025,IRA licence list 2025 (Insurance Act s.184),12,Fidelity Shield Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),13,First Assurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),14,GA Insurance Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),8,GA Life Assurance Limited,long_term,life,,ga_life,ga_life
+2025,IRA licence list 2025 (Insurance Act s.184),15,Geminia Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),9,Geminia Life Insurance Company Limited,long_term,life,,geminia_life,geminia_life
+2025,IRA licence list 2025 (Insurance Act s.184),3,Ghana Reinsurance Company (Kenya) Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),16,ICEA LION General Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),10,ICEA LION Life Assurance Company Limited,long_term,life,,icea_lion_life,icea_lion_life
+2025,IRA licence list 2025 (Insurance Act s.184),17,Intra Africa Assurance Compa- ny Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),18,Jubilee Allianz General Insur- ance Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),19,Jubilee Health Insurance Limited,general,general,12,,
 2025,IRA licence list 2025 (Insurance Act s.184),11,Jubilee Life Insurance Limited,long_term,life,,jubilee_life,jubilee_life
+2025,IRA licence list 2025 (Insurance Act s.184),20,Kenindia Assurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),12,Kenindia Assurance Company Limited,composite,life,,kenindia,kenindia
+2025,IRA licence list 2025 (Insurance Act s.184),21,Kenya Orient Insurance Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),13,Kenya Orient Life Assurance Limited,long_term,life,,kenya_orient_life,kenya_orient_life
+2025,IRA licence list 2025 (Insurance Act s.184),4,Kenya Reinsurance Corporation Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 31, 34, 35",,
 2025,IRA licence list 2025 (Insurance Act s.184),14,KUSCCO Mutual Assurance Limited,long_term,life,,kuscco_mutual,kuscco_mutual
 2025,IRA licence list 2025 (Insurance Act s.184),15,Liberty Life Assurance Kenya Limited,long_term,life,,liberty_life,liberty_life
+2025,IRA licence list 2025 (Insurance Act s.184),22,Madison General Insurance Kenya Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),16,Madison Life Assurance Kenya Limited,long_term,life,,madison_life,madison_life
+2025,IRA licence list 2025 (Insurance Act s.184),23,Mayfair Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),24,MUA Insurance (Kenya) Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),3,NCBA Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),25,Occidental Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2025,IRA licence list 2025 (Insurance Act s.184),26,Old Mutual General Insurance Kenya Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),17,Old Mutual Life Assurance Kenya Limited,long_term,life,,old_mutual_life_kenya,old_mutual_life
+2025,IRA licence list 2025 (Insurance Act s.184),27,Pacis Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),18,Pioneer Assurance Company Limited,long_term,life,,pioneer,pioneer
+2025,IRA licence list 2025 (Insurance Act s.184),28,Pioneer General Insurance Limited,general,general,"01, 02, 12, 14",,
 2025,IRA licence list 2025 (Insurance Act s.184),19,Prudential Life Assurance Kenya Limited,long_term,life,,prudential_life,prudential_life
+2025,IRA licence list 2025 (Insurance Act s.184),29,Sanlam General Insurance Company Limited,general,general,"02, 03",,
 2025,IRA licence list 2025 (Insurance Act s.184),20,Sanlam Life Insurance Limited,long_term,life,,sanlam_life,sanlam_life
+2025,IRA licence list 2025 (Insurance Act s.184),30,Star Discover Insurance Limited,general,general,"01, 02, 11, 12",,
 2025,IRA licence list 2025 (Insurance Act s.184),21,Star Discover Life Insurance Limited,long_term,life,,star_discover_life,star_discover_life
+2025,IRA licence list 2025 (Insurance Act s.184),31,Takaful Insurance of Africa Limited,general,general,"02, 03",,
+2025,IRA licence list 2025 (Insurance Act s.184),32,Tausi Assurance Company Limited,general,general,"02, 03",,
+2025,IRA licence list 2025 (Insurance Act s.184),33,The Heritage Insurance Company Limited,general,general,"01, 02, 11, 12",,
+2025,IRA licence list 2025 (Insurance Act s.184),34,The Kenyan Alliance Insurance Company Limited,general,general,"02, 03",,
 2025,IRA licence list 2025 (Insurance Act s.184),22,The Kenyan Alliance Insurance Company Limited,composite,life,,kenyan_alliance,kenyan_alliance
+2025,IRA licence list 2025 (Insurance Act s.184),35,The Monarch Insurance Company Limited,general,general,"02, 03",,
 2025,IRA licence list 2025 (Insurance Act s.184),23,The Monarch Insurance Company Limited,composite,life,,monarch,monarch
+2025,IRA licence list 2025 (Insurance Act s.184),36,Trident Insurance Company Limited,general,general,"01, 02, 11, 12",,
+2025,IRA licence list 2025 (Insurance Act s.184),5,WAICA Reinsurance (Kenya) Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),1,AAR Insurance (Kenya) Limited,general,general,"02, 03, 04, 05, 06, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),1,ABSA Life Assurance Kenya Limited,long_term,life,"31, 34, 35",absa_life,absa_life
+2026,IRA licence list 2026 (Insurance Act s.184),2,Africa Merchant Assurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),3,APA Insurance Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),2,APA Life Assurance Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",apa_life,apa_life
+2026,IRA licence list 2026 (Insurance Act s.184),1,APA Microinsurance Limited,microinsurer,general,13,,
+2026,IRA licence list 2026 (Insurance Act s.184),2,Birdview Micro Insurance Limited,microinsurer,general,13,,
+2026,IRA licence list 2026 (Insurance Act s.184),4,Britam General Insurance Company (K) Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),3,Britam Life Assurance Company (K) Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 36, 37a, 37b",britam_life,britam_life
+2026,IRA licence list 2026 (Insurance Act s.184),3,Britam Microinsurance Company (K) Limited,microinsurer,general,13,,
+2026,IRA licence list 2026 (Insurance Act s.184),5,Bupa Global Insurance Limited,general,general,12,,
+2026,IRA licence list 2026 (Insurance Act s.184),6,Cannon General Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),4,Cannon Life Assurance (K) Limited,long_term,life,"31, 34, 35, 37a, 37b",cannon_life,cannon_life
 2026,IRA licence list 2026 (Insurance Act s.184),5,Capex Life Assurance Company Limited,long_term,life,"31, 32, 33a, 33b, 34, 35",capex_life,capex_life
+2026,IRA licence list 2026 (Insurance Act s.184),7,CIC General Insurance Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),6,CIC Life Assurance Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",cic_life,cic_life
+2026,IRA licence list 2026 (Insurance Act s.184),4,CIC Microinsurance Limited,microinsurer,general,13,,
+2026,IRA licence list 2026 (Insurance Act s.184),1,Continental Reinsurance Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),9,Definite Assurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),8,Directline Assurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),2,East Africa Reinsurance Company Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 31, 34, 35",,
+2026,IRA licence list 2026 (Insurance Act s.184),10,Equity General Insurance (Kenya) Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),11,Equity Health Insurance (Kenya) Limited,general,general,12,,
 2026,IRA licence list 2026 (Insurance Act s.184),7,Equity Life Assurance (Kenya) Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 36, 37a, 37b",equity_life,equity_life
+2026,IRA licence list 2026 (Insurance Act s.184),12,Fidelity Shield Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),13,First Assurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),14,GA Insurance Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),8,GA Life Assurance Limited,long_term,life,"31, 32, 33a, 33b, 34, 35",ga_life,ga_life
+2026,IRA licence list 2026 (Insurance Act s.184),15,Geminia Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),9,Geminia Life Insurance Company Limited,long_term,life,"31, 33a, 33b, 34, 35, 37a",geminia_life,geminia_life
+2026,IRA licence list 2026 (Insurance Act s.184),3,Ghana Reinsurance Company (Kenya) Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),16,ICEA LION General Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),10,ICEA LION Life Assurance Company Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",icea_lion_life,icea_lion_life
+2026,IRA licence list 2026 (Insurance Act s.184),17,Intra Africa Assurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),18,Jubilee Health Insurance Limited,general,general,12,,
 2026,IRA licence list 2026 (Insurance Act s.184),11,Jubilee Life Insurance Limited,long_term,life,"31, 32, 33a, 33b, 34, 35",jubilee_life,jubilee_life
+2026,IRA licence list 2026 (Insurance Act s.184),19,Kenindia Assurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),12,Kenindia Assurance Company Limited,composite,life,"31, 32, 33a, 33b, 34, 35, 37b",kenindia,kenindia
+2026,IRA licence list 2026 (Insurance Act s.184),20,Kenya Orient Insurance Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),13,Kenya Orient Life Assurance Limited,long_term,life,"31, 32, 33a, 33b, 34, 35",kenya_orient_life,kenya_orient_life
+2026,IRA licence list 2026 (Insurance Act s.184),4,Kenya Reinsurance Corporation Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 31, 34, 35",,
 2026,IRA licence list 2026 (Insurance Act s.184),14,Liberty Life Assurance Kenya Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",liberty_life,liberty_life
+2026,IRA licence list 2026 (Insurance Act s.184),21,Madison General Insurance Kenya Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),15,Madison Life Assurance Kenya Limited,long_term,life,"31, 33a, 33b, 34, 35, 37a, 37b",madison_life,madison_life
+2026,IRA licence list 2026 (Insurance Act s.184),22,Mayfair Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),23,MUA Insurance (Kenya) Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),24,NCBA Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),25,Occidental Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),26,Old Mutual General Insurance Kenya Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),16,Old Mutual Life Assurance Kenya Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",old_mutual_life_kenya,old_mutual_life
+2026,IRA licence list 2026 (Insurance Act s.184),27,Pacis Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),17,Pioneer Assurance Company Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",pioneer,pioneer
+2026,IRA licence list 2026 (Insurance Act s.184),28,Pioneer General Insurance Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),18,Prudential Life Assurance Kenya Limited,long_term,life,"31, 33a, 33b, 34, 35, 37a, 37b",prudential_life,prudential_life
+2026,IRA licence list 2026 (Insurance Act s.184),29,Sanlam Allianz General Insurance (Kenya) Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),19,Sanlam Allianz Life Insurance (Kenya) Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 36, 37a, 37b",sanlam_life,sanlam_life
+2026,IRA licence list 2026 (Insurance Act s.184),30,Star Discover Insurance Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),20,Star Discover Life Insurance Limited,long_term,life,"31, 32, 33a, 33b, 34, 35, 37a, 37b",star_discover_life,star_discover_life
+2026,IRA licence list 2026 (Insurance Act s.184),31,Takaful Insurance of Africa Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),32,Tausi Assurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),33,The Heritage Insurance Company Limited,general,general,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
+2026,IRA licence list 2026 (Insurance Act s.184),34,The Kenyan Alliance Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),21,The Kenyan Alliance Insurance Company Limited,composite,life,"31, 32, 33a, 33b, 34, 35, 37b",kenyan_alliance,kenyan_alliance
+2026,IRA licence list 2026 (Insurance Act s.184),35,The Monarch Insurance Company Limited,general,general,"02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 14",,
 2026,IRA licence list 2026 (Insurance Act s.184),22,The Monarch Insurance Company Limited,composite,life,"31, 32, 33a, 33b, 34, 35, 37a",monarch,monarch
+2026,IRA licence list 2026 (Insurance Act s.184),5,WAICA Reinsurance (Kenya) Limited,reinsurer,reinsurer,"01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14",,

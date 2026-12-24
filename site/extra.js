@@ -1,5 +1,5 @@
-// Claims settlement and Registered insurers tabs. Reads data/claims.json and data/registry.json,
-// built by kli.sitedata from IRA's claims settlement statistics and its register of insurers.
+// Claims settlement tab. Reads data/claims.json, built by kli.sitedata from IRA's claims settlement statistics.
+// The Registered companies tab is drawn by register.js.
 // Uses the shared chart helpers from lines.js (window.KLI.h) so the look matches the other tabs.
 (function () {
   const $ = id => document.getElementById(id);
@@ -237,87 +237,13 @@
       [['cb', 'b'], ['cq', 'k'], ['cy', 'y'], ['cco', 'co']].forEach(([id, key]) => $(id).onchange = e => { cState[key] = e.target.value; drawClaims(); });
     }
 
-    // ================================================================ registered insurers
-    let R = null, rState = { y: null, t: 'all', q: '' };
-    const CLASS = { '31': 'Life assurance', '32': 'Annuities', '33a': 'Personal pension', '33b': 'Deposit administration', '34': 'Group life', '35': 'Group credit',
-      '36': 'Permanent health', '37a': 'Unit-linked investments', '37b': 'Non-linked investments' };
-    const classes = c => c ? c.split(', ').map(k => `<span title="${CLASS[k] || ''}">${k}</span>`).join(', ') : '';
-    const TYPE = { long_term: 'Long-term', composite: 'Composite (long-term and general)', general: 'General', reinsurer: 'Reinsurer', microinsurer: 'Microinsurer', liaison_office: 'Liaison office' };
-    function drawRegistry() {
-      const g = $('regGrid'), tiles = $('regTiles'); g.innerHTML = ''; tiles.innerHTML = '';
-      if (!R) { g.innerHTML = '<p class="note">The register has not been built yet.</p>'; return; }
-      const y = +rState.y, yrs = R.years, prev = yrs.filter(v => v < y).at(-1), next = yrs.filter(v => v > y)[0];
-      const of = yy => R.rows.filter(r => r.y === yy && (rState.t === 'all' || r.t === rState.t));
-      const key = r => r.id || r.n.toLowerCase().replace(/\b(limited|ltd|company|co)\b\.?/g, '').replace(/[^a-z]/g, '');
-      const cur = of(y), pk = new Set(prev ? of(prev).map(key) : []), nk = new Set(next ? of(next).map(key) : []);
-      const isNew = r => prev && !pk.has(key(r)), leaves = r => next && !nk.has(key(r));
-      const lt = cur.filter(r => r.t === 'long_term').length, cp = cur.filter(r => r.t === 'composite').length;
-      const pr = R.printed[String(y)] || {};
-      tiles.innerHTML = [
-        [cur.length, `Life companies registered in ${y}${rState.t !== 'all' ? ` (${TYPE[rState.t]})` : ''}`],
-        [lt, `Long-term insurers${pr.long_term != null ? ` · IRA's count ${pr.long_term}` : ''}`],
-        [cp, `Composite insurers${pr.composite != null ? ` · IRA's count ${pr.composite}` : ''}`],
-        [prev ? cur.filter(isNew).length : 'n/a', prev ? `New since ${prev}` : 'First year in the register'],
-        [next ? cur.filter(leaves).length : 'n/a', next ? `Not listed in ${next}` : 'Latest year'],
-      ].map(([v, t]) => `<div class="tile"><b>${v}</b><span>${t}</span></div>`).join('');
-
-      // count by year
-      const c1 = card(g, 'wide', `<h2>Registered life companies by year</h2>${legend([[H.css('--series-1'), 'Long-term'], [H.css('--series-3'), 'Composite']])}`);
-      const s1 = document.createElementNS(H.NS, 'svg'); c1.appendChild(s1);
-      { const W = 1150, Hh = 220, L = 40, Rm = 10, T = 16, B = 26, allY = [...new Set([...yrs, ...Object.keys(R.printed).map(Number)])].sort();
-        const vals = allY.map(yy => { const rr = R.rows.filter(r => r.y === yy); return { y: yy, lt: rr.filter(r => r.t === 'long_term').length, cp: rr.filter(r => r.t === 'composite').length, have: rr.length > 0, pr: R.printed[String(yy)] }; });
-        const max = Math.max(...vals.map(v => Math.max(v.lt + v.cp, (v.pr?.long_term || 0) + (v.pr?.composite || 0))), 1), yt = H.ticks(0, max, 4);
-        s1.setAttribute('viewBox', `0 0 ${W} ${Hh}`); const slot = (W - L - Rm) / vals.length, bw = slot * .5, yp = v => Hh - B - v / yt.at(-1) * (Hh - T - B);
-        yt.forEach(v => { H.el('line', { x1: L, x2: W - Rm, y1: yp(v), y2: yp(v), stroke: H.css('--grid') }, s1); H.el('text', { x: L - 6, y: yp(v) + 4, 'text-anchor': 'end' }, s1).textContent = v; });
-        vals.forEach((v, i) => {
-          const x = L + i * slot + (slot - bw) / 2, sel = v.y === y;
-          H.el('text', { x: x + bw / 2, y: Hh - 8, 'text-anchor': 'middle', style: sel ? `fill:${H.css('--text-primary')};font-weight:600` : '' }, s1).textContent = v.y;
-          if (!v.have) {
-            const n = (v.pr?.long_term || 0) + (v.pr?.composite || 0);
-            if (n) { H.el('rect', { x, y: yp(n), width: bw, height: yp(0) - yp(n), fill: 'none', stroke: H.css('--text-muted'), 'stroke-dasharray': '3 3', rx: 2 }, s1);
-              H.el('text', { x: x + bw / 2, y: yp(n) - 5, 'text-anchor': 'middle' }, s1).textContent = `${n}*`; }
-            return;
-          }
-          const r1 = H.el('rect', { x, y: yp(v.lt), width: bw, height: yp(0) - yp(v.lt), fill: H.css('--series-1'), 'fill-opacity': sel ? 1 : .7, rx: 2 }, s1);
-          const r2 = H.el('rect', { x, y: yp(v.lt + v.cp), width: bw, height: Math.max(0, yp(v.lt) - yp(v.lt + v.cp) - 2), fill: H.css('--series-3'), 'fill-opacity': sel ? 1 : .7, rx: 2 }, s1);
-          [r1, r2].forEach(r => { r.onmousemove = e => H.tip(e, `<b>${v.y}</b><br>Long-term ${v.lt}${v.pr?.long_term != null ? ` (IRA's count ${v.pr.long_term})` : ''}<br>Composite ${v.cp}${v.pr?.composite != null ? ` (IRA's count ${v.pr.composite})` : ''}`); r.onmouseleave = H.untip; r.style.cursor = 'pointer'; r.onclick = () => { rState.y = v.y; $('ry').value = v.y; drawRegistry(); }; });
-          H.el('text', { x: x + bw / 2, y: yp(v.lt + v.cp) - 5, 'text-anchor': 'middle', style: `fill:${H.css('--text-primary')}` }, s1).textContent = v.lt + v.cp;
-        });
-      }
-      c1.insertAdjacentHTML('beforeend', `<p class="note">From the directory of insurers in each IRA annual report, and IRA's licence lists from 2025. * IRA published no list for that year; the dashed bar is its printed count. Click a bar to open that year.</p>`);
-
-      // the list for the year
-      const q = rState.q.toLowerCase(), rows = cur.filter(r => !q || r.n.toLowerCase().includes(q)).sort((a, b) => a.n.localeCompare(b.n));
-      const status = r => isNew(r) ? `<span class="delta-good">New since ${prev}</span>` : leaves(r) ? `<span class="delta-bad">Not listed in ${next}</span>` : '';
-      const c2 = card(g, 'wide tl', `<h2>Life companies registered in ${y}</h2>` +
-        H.table(['Company', 'Type', 'In the explorer as', 'Change', ...(rows.some(r => r.c) ? ['Authorised classes'] : [])],
-          rows.map(r => [r.n, TYPE[r.t] || r.t, r.id ? (R.names[r.id] || r.id) : '<span class="note">not matched</span>', status(r), ...(rows.some(x => x.c) ? [classes(r.c)] : [])])));
-      c2.insertAdjacentHTML('beforeend', `<p class="note">Source: ${[...new Set(cur.map(r => r.src))].join('; ')}. A company is matched to the explorer by the same name rules as the accounts, so renamed companies appear under their current name.${rows.some(x => x.c) ? ' Classes (from the licence lists): ' + Object.entries(CLASS).map(([k, v]) => `${k} ${v.toLowerCase()}`).join(', ') + '.' : ''}</p>`);
-
-      // who joined and left, every year
-      const ch = [];
-      yrs.forEach((yy, i) => { if (!i) return; const a = R.rows.filter(r => r.y === yrs[i - 1]), b2 = R.rows.filter(r => r.y === yy), ak = new Set(a.map(key)), bk = new Set(b2.map(key));
-        ch.push([`${yrs[i - 1]} → ${yy}`, b2.filter(r => !ak.has(key(r))).map(r => r.n).join('; ') || '–', a.filter(r => !bk.has(key(r))).map(r => r.n).join('; ') || '–']); });
-      card(g, 'wide tl', `<h2>Entries and exits between published years</h2>` + H.table(['Years', 'Listed for the first time', 'No longer listed'], ch) +
-        '<p class="note">Name changes appear as one entry and one exit when the new name does not match the explorer\'s name rules. 2019 has no published list.</p>');
-    }
-    function initRegistry() {
-      $('ry').innerHTML = R.years.map(y => `<option>${y}</option>`).reverse().join('');
-      rState.y = R.years.at(-1); $('ry').value = rState.y;
-      $('ry').onchange = e => { rState.y = e.target.value; drawRegistry(); };
-      $('rt').onchange = e => { rState.t = e.target.value; drawRegistry(); };
-      $('rq').oninput = e => { rState.q = e.target.value; drawRegistry(); };
-    }
-
-    Promise.all([fetch('data/claims.json').then(r => r.ok ? r.json() : null).catch(() => null),
-                 fetch('data/registry.json').then(r => r.ok ? r.json() : null).catch(() => null)]).then(([c, r]) => {
-      C = c; R = r;
+    fetch('data/claims.json').then(r => r.ok ? r.json() : null).catch(() => null).then(c => {
+      C = c;
       if (C) initClaims();
       if (C && $('upto')) fetch('data/lines.json').then(r => r.json()).then(l => {
         $('upto').textContent = `Latest IRA data: premium, claims by line and profit to ${qlab(l.periods.at(-1))}; claims settlement to ${qlab(C.periods.at(-1))}.`; }).catch(() => {});
-      if (R) initRegistry();
       KLI.addTab('settlement', drawClaims);
-      KLI.addTab('registry', drawRegistry);
+      KLI.addTab('register', register);   // site/register.js: every licensed company, by year
     });
   });
 })();
