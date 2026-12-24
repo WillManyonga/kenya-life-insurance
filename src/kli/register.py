@@ -9,7 +9,8 @@ import os
 import re
 import sys
 
-from .common import PROCESSED, REF, load_refs, read_csv, write_csv
+from .common import PROCESSED, REF, read_csv, write_csv
+from .sitedata import names as stream_names
 
 TYPE = {"long_term": "life", "liaison_office": "contact_office"}
 COLS = ["iso3", "year", "as_at", "type", "name", "basis", "note", "source", "url", "explorer_name", "classes"]
@@ -17,7 +18,7 @@ REPORTS = "https://www.ira.go.ke/industry-reports/"
 
 
 def main():
-    companies = load_refs()[0]
+    names = stream_names()
     fix = {(r["year"], r["serial"], r["type"]): r["name"] for r in read_csv(os.path.join(REF, "register_corrections.csv"))}
     urls = {(r["kind"], r["year"]): r["url"] for r in read_csv(os.path.join(os.path.dirname(REF), "config", "sources.csv"))}
     out, src = [], {}
@@ -28,7 +29,7 @@ def main():
         kind = "registry" if "licen" in r["source"].lower() else "annual_report"
         url = urls.get((kind, r["year"])) or REPORTS
         src[r["year"]] = (r["source"], url)
-        display = companies.get(r["company_id"], {}).get("display_name", "")   # the licensed company, not the joined stream
+        display = names.get(r["stream_id"] or r["company_id"], "")   # the name the explorer uses for the company
         out.append(dict(iso3="KEN", year=r["year"], type=t, name=name, basis="register", source=r["source"], url=url, explorer_name=display, classes=r["classes"]))
     for (y, _, t), name in fix.items():
         if y in src:

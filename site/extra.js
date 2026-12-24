@@ -1,5 +1,5 @@
 // Claims settlement tab. Reads data/claims.json, built by kli.sitedata from IRA's claims settlement statistics.
-// The Registered companies tab is drawn by register.js.
+// The register tabs are drawn by registry.js.
 // Uses the shared chart helpers from lines.js (window.KLI.h) so the look matches the other tabs.
 (function () {
   const $ = id => document.getElementById(id);
@@ -243,7 +243,6 @@
       if (C && $('upto')) fetch('data/lines.json').then(r => r.json()).then(l => {
         $('upto').textContent = `Latest IRA data: premium, claims by line and profit to ${qlab(l.periods.at(-1))}; claims settlement to ${qlab(C.periods.at(-1))}.`; }).catch(() => {});
       KLI.addTab('settlement', drawClaims);
-      KLI.addTab('register', register);   // site/register.js: every licensed company, by year
     });
   });
 })();

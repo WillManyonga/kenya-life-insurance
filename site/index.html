@@ -22,7 +22,7 @@ svg{width:100%;height:auto;display:block}svg text{fill:var(--text-secondary);fon
 table{border-collapse:collapse;width:100%;font-size:12px}th,td{padding:4px 6px;border-bottom:1px solid var(--border);text-align:right}th:first-child,td:first-child{text-align:left}
 .legend{display:flex;gap:14px;font-size:12px;color:var(--text-secondary);margin:4px 0}.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
 nav.tabs{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 16px;border-bottom:1px solid var(--border)}
-nav.tabs button{border:none;border-bottom:2px solid transparent;border-radius:0;background:none;padding:8px 12px;color:var(--text-secondary);cursor:pointer}
+nav.tabs button{border:none;border-bottom:2px solid transparent;border-radius:0;background:none;padding:8px 9px;color:var(--text-secondary);cursor:pointer}
 nav.tabs button[aria-selected=true]{color:var(--text-primary);border-bottom-color:var(--series-1);font-weight:600}
 section[hidden],.bar[hidden]{display:none}.wide{grid-column:1/-1}
 .heat td{text-align:center;font-variant-numeric:tabular-nums}.heat td:first-child{text-align:left}
@@ -40,7 +40,7 @@ section[hidden],.bar[hidden]{display:none}.wide{grid-column:1/-1}
 .axis{position:relative;height:16px;font-size:10px;color:var(--text-muted)}.axis span{position:absolute;transform:translateX(-50%)}
   .tl td:first-child,.tl th:first-child,.tl td,.tl th{text-align:left}
 details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin-top:8px}
-#tab-register a{color:var(--series-1)}#tab-register .txt td,#tab-register .txt th{text-align:left}#tab-register .dots td:not(:first-child),#tab-register .dots th:not(:first-child){text-align:center}#tab-register .rl .tw{overflow-x:auto}#tab-register .rgscroll{max-height:560px;overflow:auto}#tab-register .rgscroll thead th{position:sticky;top:0;background:var(--surface-1)}#tab-register .wrap td{white-space:normal;vertical-align:top}#tab-register .wrap td:first-child{white-space:nowrap}#tab-register .mut{color:var(--text-muted)}#tab-register .good{color:var(--good-ink)}#tab-register .bad{color:var(--bad-ink)}#tab-register input[type=search]{font:inherit;padding:5px 8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary)}
+#tab-registry a,#tab-firms a{color:var(--series-1)}.rgscroll{max-height:520px;overflow:auto}.rgscroll thead th{position:sticky;top:0;background:var(--surface-1)}.wrapl td{white-space:normal;vertical-align:top}.wrapl td:first-child{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -55,7 +55,8 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
   <button role="tab" data-tab="mix" aria-selected="false">Business mix</button>
   <button role="tab" data-tab="profile" aria-selected="false">Insurer profile</button>
   <button role="tab" data-tab="settlement" aria-selected="false">Claims settlement</button>
-  <button role="tab" data-tab="register" aria-selected="false">Registered companies</button>
+  <button role="tab" data-tab="registry" aria-selected="false">Registered insurers and reinsurers</button>
+  <button role="tab" data-tab="firms" aria-selected="false">Brokers and other firms</button>
 </nav>
 <div class="bar" id="lbar" hidden>
   <label>Snapshot period<select id="lp"></select></label>
@@ -118,7 +119,20 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
 </div>
 <p class="note" style="margin:-8px 0 14px">IRA's quarterly claims settlement statistics: each insurer's claims reported, paid, declined, closed and still open. Counts are claims; amounts are printed from Q4 2022. Unaudited returns.</p>
 <div id="settleTiles" class="tiles"></div><div class="grid" id="settleGrid"></div></section>
-<section id="tab-register" hidden></section>
+<section id="tab-registry" hidden>
+<div class="bar">
+  <label>Year<select id="ry"></select></label>
+  <label>Type<select id="rt"><option value="core">Life insurers and reinsurers</option><option value="life">Long-term insurers</option><option value="composite">Composite insurers</option><option value="reinsurer">Reinsurers</option><option value="general">General insurers and microinsurers</option><option value="all">All insurers and reinsurers</option></select></label>
+  <label>Search<input id="rq" type="search" placeholder="Company name" style="font:inherit;padding:5px 8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary)"></label>
+</div>
+<div id="regTiles" class="tiles"></div><div class="grid" id="regGrid"></div></section>
+<section id="tab-firms" hidden>
+<div class="bar">
+  <label>Type of firm<select id="ft"></select></label>
+  <label>Year<select id="fy"></select></label>
+  <label>Search<input id="fq" type="search" placeholder="Company name" style="font:inherit;padding:5px 8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary)"></label>
+</div>
+<div id="firmTiles" class="tiles"></div><div class="grid" id="firmGrid"></div></section>
 <section id="tab-profile" hidden><div id="profileTiles" class="tiles"></div><div class="grid" id="profileGrid"></div></section>
 <div class="tip" id="tip"></div>
 </div>
@@ -260,7 +274,7 @@ fetch('data/life.json').then(r=>r.json()).then(d=>{D=d;
 }).catch(e=>{document.querySelector('.sub').textContent='Could not load data/life.json: '+e});
 </script>
 <script src="lines.js"></script>
-<script src="register.js"></script>
 <script src="extra.js"></script>
+<script src="registry.js"></script>
 </body>
 </html>
