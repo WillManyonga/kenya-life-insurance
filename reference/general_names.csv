@@ -1,0 +1,55 @@
+pattern,valid_from,valid_to,company_id
+^AAR\b,,,aar
+^AFRICAN? MERCHANT,,,amaco
+^AIG\b|^NCBA\b,,,ncba
+^ALLIANZ INSURANCE,,,allianz_kenya
+^APA\b,,,apa
+^BRITAM(?! MICRO)|^BRITISH AMERICAN|^REAL INSURANCE,,,britam
+^BRITAM MICRO,,,britam_micro
+^BUPA,,,bupa
+CANNON,,,cannon
+^CIC\b,,,cic
+^CORPORATE,,,corporate
+^DEFINITE,,,definite
+^DIRECTLINE,,,directline
+^EQUITY GENERAL,,,equity_general
+^EQUITY HEALTH,,,equity_health
+^FIDELITY,,,fidelity
+^FIRST,,,first
+^GA\b,,,ga
+^GEMINIA,,,geminia
+^HEALTHIER,,,healthier_k
+HERITAGE,,,heritage
+^ICEA,,,icea_lion
+^INTRA,,,intra_africa
+^INVESCO,,,invesco
+^JUBILEE( INSURANCE.*)?$,,2019Q4,jubilee_composite
+^JUBILEE (ALLIANZ|GENERAL|INSURANCE),2020Q1,,jubilee_general
+^JUBILEE HEALTH,,,jubilee_health
+^KENINDIA,,,kenindia
+^KENYA ORIENT,,,kenya_orient
+^MADISON,,,madison
+^MAYFAIR,,,mayfair
+^SAHAM|^MERCANTILE,,,saham
+^MUA\b|^PHOENIX,,,mua
+^OCCIDENTAL,,,occidental
+^OLD MUTUAL|^UAP\b,,,old_mutual
+^PACIS,,,pacis
+^PIONEER,,,pioneer
+^RESOLUTION,,,resolution
+^SANLAM ALLIANZ,,,sanlam_allianz
+^SANLAM|^GATEWAY,,,sanlam
+^STAR DISCOVER INS,,,star_discover
+^STAR DISCOVER MICRO,,,star_discover_micro
+^TAKAFUL,,,takaful
+^TAUSI,,,tausi
+KENYAN ALLIANCE,,,kenyan_alliance
+MONARCH,,,monarch
+^TRIDENT,,,trident
+^TURACO,,,turaco
+^XPLICO,,,xplico
+^CONTINENTAL RE,,,continental_re
+^EAST AFRICAN? RE,,,east_africa_re
+^GHANA RE,,,ghana_re
+^KENYA RE,,,kenya_re
+^WAICA,,,waica_re

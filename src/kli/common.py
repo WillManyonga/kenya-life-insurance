@@ -2,6 +2,7 @@
 import csv
 import fnmatch
 import gzip
+import io
 import hashlib
 import os
 import re
@@ -46,8 +47,9 @@ def read_csv(path):
 def write_csv(path, rows, fields=None):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     fields = fields or (list(rows[0].keys()) if rows else [])
-    opener = gzip.open if path.endswith(".gz") else open
-    with opener(path, "wt", newline="", encoding="utf-8") as f:
+    # mtime=0: the same rows give the same .gz file, so a rebuild with nothing new changes nothing
+    with (io.TextIOWrapper(gzip.GzipFile(path, "wb", mtime=0), encoding="utf-8", newline="") if path.endswith(".gz")
+          else open(path, "w", newline="", encoding="utf-8")) as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)

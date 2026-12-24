@@ -55,7 +55,7 @@
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
     const all = series.flatMap(s => s.values).filter(v => v != null && isFinite(v));
     if (!all.length) { el('text', { x: W / 2, y: H / 2, 'text-anchor': 'middle' }, svg).textContent = 'No data'; return; }
-    const yt = ticks(Math.min(0, ...all), Math.max(...all), 4), xp = i => Lm + (xs.length < 2 ? 0 : i / (xs.length - 1)) * (W - Lm - R);
+    const yt = ticks(Math.min(0, ...all), Math.max(...all) || (Math.min(...all) < 0 ? 0 : 1), 4), xp = i => Lm + (xs.length < 2 ? 0 : i / (xs.length - 1)) * (W - Lm - R);
     const yp = v => H - B - (v - yt[0]) / (yt.at(-1) - yt[0]) * (H - T - B);
     yt.forEach(v => { el('line', { x1: Lm, x2: W - R, y1: yp(v), y2: yp(v), stroke: css('--grid') }, svg); el('text', { x: Lm - 6, y: yp(v) + 4, 'text-anchor': 'end' }, svg).textContent = opt.fmt ? opt.fmt(v) : v; });
     const every = Math.ceil(xs.length / 10);
@@ -286,9 +286,9 @@
   const EXTRA = {};
   window.KLI = {
     // for site/extra.js: shared helpers, and a way to add a tab with its own filter bar
-    h: { card, legend, lineChart, stack100, table, bn, bns, pp, divColor, el, css, tip, untip, short, NS, ticks },
+    h: { waterfall, card, legend, lineChart, stack100, table, bn, bns, pp, divColor, el, css, tip, untip, short, NS, ticks },
     addTab: (id, fn) => { EXTRA[id] = fn; if (active === id || (location.hash || '').slice(1) === id) show(id); },
-    ready: () => ready,
+    ready: () => ready, go: t => show(t),
     periodsForYears: (y0, y1) => fullYears().filter(y => y >= y0 && y <= y1).map(q4),
     latest: () => P.length - 1, label: k => label(P[k]),
     streams: () => INS.map(s => [s, name(s)]),
@@ -491,7 +491,7 @@
     active = tab;
     document.querySelectorAll('#tabs button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
     document.querySelectorAll('section[id^=tab-]').forEach(s => s.hidden = s.id !== 'tab-' + tab);
-    document.querySelector('.bar:not(#lbar)').hidden = tab !== 'overview';
+    if (window.onTab) window.onTab(tab);
     $('lbar').hidden = tab === 'overview' || !!EXTRA[tab];
     $('lm').parentElement.hidden = tab === 'share' || tab === 'mix';
     if (EXTRA[tab]) { EXTRA[tab](); }

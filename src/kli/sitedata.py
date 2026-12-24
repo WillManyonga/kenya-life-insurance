@@ -22,6 +22,9 @@ def names():
     for c in read_csv(os.path.join(REF, "life_companies.csv")):
         if c["company_id"] == c["stream_id"] or c["stream_id"] not in out:
             out[c["stream_id"]] = c["display_name"]
+    for c in read_csv(os.path.join(REF, "general_companies.csv")):   # general insurers carry the prefix nl_ on the site
+        if c["company_id"] == c["stream_id"]:
+            out["nl_" + c["stream_id"]] = c["display_name"]
     return out
 
 
@@ -34,6 +37,8 @@ def claims():
         return None
     if "suspect" in df:
         df = df[df.suspect.fillna("") == ""]   # flagged spikes stay in the CSV, not on the site
+    gen = df.business != "long_term"
+    df.loc[gen, "stream_id"] = "nl_" + df.stream_id[gen].fillna("")
     have = sorted(df.period.unique(), key=lambda s: (int(s[:4]), int(s[5])))
     # every quarter from the first to the last, so the quarters IRA did not publish show as gaps
     y0, q0, y1, q1 = int(have[0][:4]), int(have[0][5]), int(have[-1][:4]), int(have[-1][5])
@@ -59,16 +64,18 @@ def claims():
     rp = os.path.join(PROCESSED, "claims_declined_reasons.csv")
     if os.path.exists(rp):
         r = pd.read_csv(rp)
-        r = r[r.business == "long_term"]
         keys = ["not_covered", "lapsed", "unpaid_premium", "non_disclosure", "time_barred", "documents", "other", "total"]
-        rs = {"periods": sorted(r.period.unique()), "keys": keys, "market": {}, "streams": {}}
-        for per, g in r.groupby("period"):
-            rs["market"][per] = {k: [int(g[f"{k}_n"].fillna(0).sum()), round(float(g[f"{k}_a"].fillna(0).sum()))] for k in keys}
-            for sid, h in g[g.stream_id.notna()].groupby("stream_id"):
-                v = {k: [int(h[f"{k}_n"].fillna(0).sum()), round(float(h[f"{k}_a"].fillna(0).sum()))] for k in keys}
-                if v["total"][0] or any(x[0] for x in v.values()):
-                    rs["streams"].setdefault(sid, {})[per] = v
-        out["reasons"] = rs
+        allr = r
+        for name, biz, pre in (("reasons", "long_term", ""), ("reasons_general", "general", "nl_")):
+          r = allr[allr.business == biz]
+          rs = {"periods": sorted(r.period.unique()), "keys": keys, "market": {}, "streams": {}}
+          for per, g in r.groupby("period"):
+              rs["market"][per] = {k: [int(g[f"{k}_n"].fillna(0).sum()), round(float(g[f"{k}_a"].fillna(0).sum()))] for k in keys}
+              for sid, h in g[g.stream_id.notna()].groupby("stream_id"):
+                  v = {k: [int(h[f"{k}_n"].fillna(0).sum()), round(float(h[f"{k}_a"].fillna(0).sum()))] for k in keys}
+                  if v["total"][0] or any(x[0] for x in v.values()):
+                      rs["streams"].setdefault(pre + sid, {})[per] = v
+          out[name] = rs
     return out
 
 

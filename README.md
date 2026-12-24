@@ -1,6 +1,6 @@
-# Kenya Life Insurance Data
+# Kenya Life Insurance Data (and non-life)
 
-Every Kenyan life insurer's long-term business, quarter by quarter, rebuilt from the Insurance
+Every Kenyan insurer's business, life and non-life, quarter by quarter, rebuilt from the Insurance
 Regulatory Authority's (IRA) published statistics. Renamed, merged and acquired companies are kept
 on one continuous line, with a dated, sourced note for every change.
 
@@ -19,8 +19,11 @@ none of its code is copied here; the pipeline is written fresh for the life tabl
 | `data/processed/life_annual_by_company.csv` | The same per legal reporting entity |
 | `data/processed/life_panel.csv.gz` | Every life value IRA printed, on stable company ids, with single-quarter figures and how each was derived |
 | `data/processed/life_long.csv.gz` | The raw extraction, exactly as printed, with source file, sheet and row |
-| `data/processed/claims_settlement.csv` | IRA's quarterly claims settlement statistics for long-term business: each insurer's claims open at the start, reported, paid, declined, closed as no claim and still open, in numbers and (from Q4 2022) amounts |
-| `data/processed/claims_declined_reasons.csv` | IRA's reasons for declined long-term claims by insurer (not covered, lapsed, unpaid premiums, non-disclosure, time barred, missing documents, other), number and amount in KSh. IRA filled the table only for Q1 2022 and Q2 2023; the empty quarters are listed in `validation/claims_checks.csv` |
+| `data/processed/general_annual_by_company.csv` | Non-life: full-year premium, claims, commission, expenses, underwriting result, profit and ratios per insurer and reinsurer, 2016–2025 |
+| `data/processed/general_by_class.csv.gz` | Non-life: every value IRA printed by insurer, class of business and quarter: gross, direct, inward, net and earned premium, claims paid and incurred, commission, expenses, underwriting result |
+| `data/processed/general_accounts.csv.gz` | Non-life: revenue account and profit and loss lines per insurer and quarter |
+| `data/processed/claims_settlement.csv` | IRA's quarterly claims settlement statistics for long-term and general (liability, non-liability) business: each insurer's claims open at the start, reported, paid, declined, closed as no claim and still open, in numbers and (from Q4 2022) amounts |
+| `data/processed/claims_declined_reasons.csv` | IRA's reasons for declined claims by insurer (not covered, lapsed, unpaid premiums, non-disclosure, time barred, missing documents, other), number and amount in KSh. IRA filled the table only for Q1 2022 and Q2 2023; the empty quarters are listed in `validation/claims_checks.csv` |
 | `data/processed/registered_insurers.csv` | Every insurer, reinsurer and microinsurer IRA registered, by year (2015–2026), with its type and, for 2019, 2025 and 2026, its authorised classes |
 | `data/processed/register.csv` | The full register of companies by year: insurers, reinsurers, brokers, medical insurance providers, adjusters, assessors, surveyors, investigators and others, with the source of each name |
 | `validation/SUMMARY.md` | What was checked, what passed, and which tables were found each quarter |
@@ -39,9 +42,9 @@ It has:
 
 Premium can be shown in KSh or US$. The US$ rates are in `config/fx_kes_usd.csv`, and the 2024 and 2025 rates still need filling in from the Central Bank of Kenya.
 
-## Business-line dashboards
+## Life pages
 
-The explorer has five tabs:
+A **Life / Non-life** switch sits above the tabs. The life side has:
 
 | Tab | What it shows |
 |---|---|
@@ -79,6 +82,31 @@ These reproduce Kwanusu's published Q2 2026 life table exactly (for example, Bri
 
 **Excluded returns:** a company's figures are left out where IRA printed a zero (not filed), or an isolated spike that is out of line with the quarter before and with the same quarter a year either side. The Equity Life Q4 2023 return is one example: KSh 14.8bn against KSh 2.1bn at Q3. Both kinds are listed in `validation/quality_flags.csv`.
 
+## Non-life pages
+
+| Tab | What it shows |
+|---|---|
+| Overview | Market premium, growth, concentration, claims and combined ratio; the split of each KSh 100 of earned premium; largest insurers; growth against underwriting margin; every business line. US$ option (rates to 2023) |
+| Business lines | Claims ratio by class over time, market against one insurer; insurers by class; what each insurer writes |
+| Market share | Share over time, league table with places moved, concentration, share of each class |
+| Insurer profile | One insurer's premium, ratios, classes, underwriting result, profit, name history and returns to treat with care |
+| Underwriting result | Premium to underwriting result step by step, by class and year; margin by insurer; investment income and profit |
+| Claims settlement | As on the life side, for liability and non-liability claims |
+
+Filters cover period, business line, insurers or reinsurers, and whether merged companies are joined or shown separately.
+
+**How it is built.** `src/kli/general.py` reads the general tables of every quarterly workbook (2017 full year from the annual workbook); `src/kli/generalsite.py` prepares the site. Names and mergers are in `reference/general_names.csv`, `general_companies.csv` and `general_events.csv`. Ratios are claims incurred, net commission and management expenses over net earned premium, all net of reinsurance.
+
+**Checks** (`validation/general_checks.csv`): class totals, IRA's printed totals, the class tables against the revenue accounts, underwriting result recomputed, and IRA's printed claims ratios recomputed. Known differences, all in IRA's files:
+- Q4 2024: IRA's insurer totals leave out Turaco and Star Discover Micro (KSh 0.23bn).
+- Q2 2024: the gross premium table is out of date for Geminia, Kenya Orient and Monarch; direct plus inward is used on the site. Nine total claims ratios are misprinted.
+- Q2 2026: commission by class disagrees with the revenue account for 28 companies; company totals use the revenue account.
+- Continental Re (Q2–Q3 2019, Q1 2021) and Kenya Re (Q4 2025–Q1 2026): direct and inward premium swapped between tables; the total is unaffected.
+
+**Gaps.** No Q1 or Q2 2017 workbook. Net and earned premium, commission and expenses by class start in Q3 2017 (commission and expenses are missing again for Q4 2017). IRA's underwriting result by class is not printed for Q2 2025 or from Q4 2025, so it is calculated. Profit moved to IFRS 17 in 2024. Quarters where IRA printed nothing for an insurer (for example Jubilee Allianz General for 2024) are in `validation/general_return_flags.csv`; growth is not shown across them.
+
+**Mergers.** Joined view: SanlamAllianz General = Sanlam General (Gateway) + Jubilee Allianz General + Allianz Kenya + Jubilee Insurance's non-medical business to 2019; Jubilee Health = Jubilee's medical business; MUA = Phoenix + Saham. Saham into MUA is inferred from the figures.
+
 ## Keeping it up to date
 
 Nothing needs to be done by hand in a normal quarter. `.github/workflows/refresh.yml` runs on the
@@ -102,13 +130,9 @@ pip install -r requirements.txt
 python -m pytest -q tests
 ```
 
-## Life only, for now: what `config/scope.csv` controls
+## What `config/scope.csv` controls
 
-Every source is read in full: the claims workbooks' general (liability and non-liability) tables as
-well as long-term, and the register's general insurers, reinsurers and microinsurers as well as
-life companies. What is written to `data/processed/` and the site is limited by `config/scope.csv`,
-which publishes the `life` segment only, apart from the register of companies, which covers every segment. To add general business or reinsurers later, set `publish`
-to `yes` on that row; the extractors, checks and file layout already carry a `segment` column.
+Which segments of the claims settlement statistics and the register of companies are written to `data/processed/` and the site. Life, general and (for the register) reinsurers are published. The non-life accounts are always published by `kli.general`.
 
 ## Following a company through its name changes
 

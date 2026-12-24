@@ -1,6 +1,7 @@
 dataset,segment,publish,note
 all,life,yes,Long-term and composite insurers (composites write life business)
-all,general,no,General insurers and microinsurers: extracted but not published yet
+claims,general,yes,Claims settlement statistics of general business
+all,general,no,Not needed: the claims and registry rows and kli.general cover general business
 all,reinsurer,no,Reinsurers: extracted but not published yet
 registry,general,yes,General insurers and microinsurers on the register of companies
 registry,reinsurer,yes,Reinsurers on the register of companies

@@ -1,0 +1,55 @@
+company_id,display_name,stream_id,segment,status,notes
+aar,AAR Insurance Kenya,aar,insurer,active,
+amaco,Africa Merchant Assurance (AMACO),amaco,insurer,active,
+ncba,NCBA Insurance (formerly AIG Kenya),ncba,insurer,active,"AIG Kenya, printed as NCBA Insurance from Q4 2024"
+allianz_kenya,Allianz Insurance Kenya (to Q2 2022),sanlam_allianz,insurer,merged,"Business joined Jubilee General, later Jubilee Allianz General"
+apa,APA Insurance,apa,insurer,active,
+britam,Britam General Insurance,britam,insurer,active,Printed as British American Insurance in the 2017 annual statistics
+britam_micro,Britam Microinsurance,britam_micro,insurer,active,Claims statistics only (Q1 2025)
+bupa,Bupa Global Insurance,bupa,insurer,active,
+cannon,Cannon General Insurance (formerly Metropolitan Cannon),cannon,insurer,active,"Cannon Assurance to Q2 2018, Metropolitan Cannon General to 2022, Cannon General from Q1 2023"
+cic,CIC General Insurance,cic,insurer,active,
+corporate,Corporate Insurance,corporate,insurer,active,
+definite,Definite Assurance,definite,insurer,active,
+directline,Directline Assurance,directline,insurer,active,
+equity_general,Equity General Insurance,equity_general,insurer,active,
+equity_health,Equity Health Insurance,equity_health,insurer,active,
+fidelity,Fidelity Shield Insurance,fidelity,insurer,active,
+first,First Assurance,first,insurer,active,
+ga,GA Insurance,ga,insurer,active,
+geminia,Geminia Insurance,geminia,insurer,active,
+healthier_k,Healthier (K) Micro Insurance,healthier_k,insurer,closed,
+heritage,Heritage Insurance,heritage,insurer,active,
+icea_lion,ICEA Lion General Insurance,icea_lion,insurer,active,
+intra_africa,Intra Africa Assurance,intra_africa,insurer,active,
+invesco,Invesco Assurance (to 2024),invesco,insurer,closed,
+jubilee_composite,"Jubilee Insurance (composite, to 2019)",jubilee_composite,insurer,demerged,General and medical business together; from Q1 2020 medical is Jubilee Health and the rest Jubilee General
+jubilee_general,Jubilee Allianz General (to Q3 2025),sanlam_allianz,insurer,merged,"Jubilee General from Q1 2020, printed as Jubilee Allianz General from Q3 2023; in SanlamAllianz General from Q4 2025"
+jubilee_health,Jubilee Health Insurance,jubilee_health,insurer,active,
+kenindia,Kenindia Assurance,kenindia,insurer,active,
+kenya_orient,Kenya Orient Insurance,kenya_orient,insurer,active,
+madison,Madison General Insurance,madison,insurer,active,
+mayfair,Mayfair Insurance,mayfair,insurer,active,
+saham,Saham Assurance (to Q2 2021),mua,insurer,merged,Business joined MUA Insurance in 2021
+mua,MUA Insurance (formerly Phoenix of East Africa),mua,insurer,active,
+occidental,Occidental Insurance,occidental,insurer,active,
+old_mutual,Old Mutual General (formerly UAP),old_mutual,insurer,active,
+pacis,Pacis Insurance,pacis,insurer,active,
+pioneer,Pioneer General Insurance,pioneer,insurer,active,
+resolution,Resolution Insurance (to 2022),resolution,insurer,closed,
+sanlam_allianz,SanlamAllianz General,sanlam_allianz,insurer,active,"Sanlam General and Jubilee Allianz General, printed as one company from Q4 2025"
+sanlam,"Sanlam General (formerly Gateway, to Q3 2025)",sanlam_allianz,insurer,merged,In SanlamAllianz General from Q4 2025
+star_discover,Star Discover Insurance,star_discover,insurer,active,
+star_discover_micro,Star Discover Micro Insurance,star_discover_micro,insurer,closed,
+takaful,Takaful Insurance of Africa,takaful,insurer,active,
+tausi,Tausi Assurance,tausi,insurer,active,
+kenyan_alliance,The Kenyan Alliance Insurance,kenyan_alliance,insurer,active,
+monarch,The Monarch Insurance,monarch,insurer,active,
+trident,Trident Insurance,trident,insurer,active,
+turaco,Turaco Micro Insurance,turaco,insurer,active,
+xplico,Xplico Insurance (to 2023),xplico,insurer,closed,
+continental_re,Continental Reinsurance,continental_re,reinsurer,active,
+east_africa_re,East Africa Reinsurance,east_africa_re,reinsurer,active,
+ghana_re,Ghana Reinsurance (Kenya),ghana_re,reinsurer,active,
+kenya_re,Kenya Reinsurance Corporation,kenya_re,reinsurer,active,
+waica_re,WAICA Reinsurance (Kenya),waica_re,reinsurer,active,

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kenya Life Insurer Explorer</title>
+<title>Kenya Insurance Explorer</title>
 <style>
 .viz-root{color-scheme:light;--surface-1:#fcfcfb;--surface-2:#f3f2ef;--border:#e2e1dc;--text-primary:#0b0b0b;--text-secondary:#52514e;--text-muted:#8a8984;--series-1:#2a78d6;--series-2:#eb6834;--series-3:#1baf7a;--series-4:#eda100;--series-5:#e87ba4;--series-6:#008300;--series-7:#6250d6;--series-8:#e34948;--grid:#ecebe7;--div-mid:#f0efec;--good-ink:#006300;--bad-ink:#b42d2c}
 @media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#1a1a19;--surface-2:#232322;--border:#34332f;--text-primary:#f0efec;--text-secondary:#c3c2b7;--text-muted:#8f8e86;--series-1:#3987e5;--series-2:#d95926;--series-3:#199e70;--series-4:#c98500;--series-5:#d55181;--series-6:#0ca30c;--series-7:#9085e9;--series-8:#e66767;--grid:#2c2c2a;--div-mid:#383835;--good-ink:#0ca30c;--bad-ink:#e66767}}
@@ -15,7 +15,7 @@ label{display:flex;flex-direction:column;font-size:12px;color:var(--text-seconda
 select,button{font:inherit;padding:5px 8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary)}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-bottom:18px}
 .tile{border:1px solid var(--border);border-radius:8px;padding:10px 12px}.tile b{display:block;font-size:22px}.tile span{color:var(--text-secondary);font-size:12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(460px,1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
 .card{border:1px solid var(--border);border-radius:8px;padding:14px}.note{color:var(--text-muted);font-size:12px;margin:6px 0 0}
 svg{width:100%;height:auto;display:block}svg text{fill:var(--text-secondary);font-size:11px}
 .tip{position:fixed;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:6px;padding:6px 8px;font-size:12px;box-shadow:0 2px 8px #0002;display:none;z-index:9}
@@ -24,7 +24,7 @@ table{border-collapse:collapse;width:100%;font-size:12px}th,td{padding:4px 6px;b
 nav.tabs{display:flex;flex-wrap:wrap;gap:0;margin:0 0 16px;border-bottom:1px solid var(--border)}
 nav.tabs button{border:none;border-bottom:2px solid transparent;border-radius:0;background:none;padding:8px 8px;color:var(--text-secondary);cursor:pointer}
 nav.tabs button[aria-selected=true]{color:var(--text-primary);border-bottom-color:var(--series-1);font-weight:600}
-section[hidden],.bar[hidden]{display:none}.wide{grid-column:1/-1}
+section[hidden],.bar[hidden],nav.tabs button[hidden],label[hidden]{display:none}.switch{display:inline-flex;border:1px solid var(--border);border-radius:8px;overflow:hidden;margin:0 0 12px}.switch button{border:none;border-radius:0;padding:7px 18px;cursor:pointer;color:var(--text-secondary);background:var(--surface-2)}.switch button[aria-pressed=true]{background:var(--series-1);color:#fff;font-weight:600}.scx{overflow-x:auto}label,select{max-width:100%;min-width:0}.wide{grid-column:1/-1}
 .heat td{text-align:center;font-variant-numeric:tabular-nums}.heat td:first-child{text-align:left}
 .delta-good{color:var(--good-ink)}.delta-bad{color:var(--bad-ink)}.hl td{font-weight:600;background:var(--surface-2)}
 .mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
@@ -45,16 +45,24 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
 </head>
 <body>
 <div class="viz-root">
-<h1>Kenya Life Insurer Explorer</h1>
-<p class="sub">Long-term business of every Kenyan life insurer, rebuilt from IRA's quarterly statistics. Full-year figures are Q4 year to date, unaudited. Renamed and merged companies are joined into one continuous line. <span id="built"></span> <span id="upto"></span></p>
+<h1>Kenya Insurance Explorer</h1>
+<p class="sub" id="subLife">Long-term business of every Kenyan life insurer, rebuilt from IRA's quarterly statistics. Full-year figures are Q4 year to date, unaudited. Renamed and merged companies are joined into one continuous line. <span id="built"></span> <span id="upto"></span></p>
+<p class="sub" id="subNon" hidden>General (non-life) business of every Kenyan insurer and reinsurer, rebuilt from IRA's quarterly statistics. Full-year figures are Q4 year to date, unaudited. <span id="nupto"></span></p>
+<div class="switch" role="group" aria-label="Life or non-life business" id="mode"><button type="button" data-m="life" aria-pressed="true">Life</button><button type="button" data-m="nl" aria-pressed="false">Non-life</button></div>
 
 <nav class="tabs" role="tablist" id="tabs">
-  <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
-  <button role="tab" data-tab="claims" aria-selected="false">Claims by business line</button>
-  <button role="tab" data-tab="share" aria-selected="false">Market share</button>
-  <button role="tab" data-tab="mix" aria-selected="false">Business mix</button>
-  <button role="tab" data-tab="profile" aria-selected="false">Insurer profile</button>
-  <button role="tab" data-tab="settlement" aria-selected="false">Claims settlement</button>
+  <button role="tab" data-m="life" data-tab="overview" aria-selected="true">Overview</button>
+  <button role="tab" data-m="life" data-tab="claims" aria-selected="false">Claims by business line</button>
+  <button role="tab" data-m="life" data-tab="share" aria-selected="false">Market share</button>
+  <button role="tab" data-m="life" data-tab="mix" aria-selected="false">Business mix</button>
+  <button role="tab" data-m="life" data-tab="profile" aria-selected="false">Insurer profile</button>
+  <button role="tab" data-m="life" data-tab="settlement" aria-selected="false">Claims settlement</button>
+  <button role="tab" data-m="nl" data-tab="nl-overview" aria-selected="false" hidden>Overview</button>
+  <button role="tab" data-m="nl" data-tab="nl-lines" aria-selected="false" hidden>Business lines</button>
+  <button role="tab" data-m="nl" data-tab="nl-share" aria-selected="false" hidden>Market share</button>
+  <button role="tab" data-m="nl" data-tab="nl-profile" aria-selected="false" hidden>Insurer profile</button>
+  <button role="tab" data-m="nl" data-tab="nl-uw" aria-selected="false" hidden>Underwriting result</button>
+  <button role="tab" data-m="nl" data-tab="nl-settlement" aria-selected="false" hidden>Claims settlement</button>
   <button role="tab" data-tab="licensed" aria-selected="false">Insurers and reinsurers</button>
   <button role="tab" data-tab="firms" aria-selected="false">Brokers and other firms</button>
 </nav>
@@ -64,6 +72,16 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
   <label>to<select id="ly1"></select></label>
   <label>Highlight insurer<select id="lco"></select></label>
   <label>Ratio<select id="lm"><option value="lr">Loss ratio: claims ÷ net premium</option><option value="po">Paid out per KSh 100 gross premium</option><option value="cr">Cost to run per KSh 100 gross premium</option></select></label>
+</div>
+<div class="bar" id="nbar" hidden>
+  <label>Period<select id="nP"></select></label>
+  <label>Trend from<select id="nY0"></select></label>
+  <label>to<select id="nY1"></select></label>
+  <label id="nClL">Business line<select id="nCl"></select></label>
+  <label>Highlight company<select id="nCo"></select></label>
+  <label>Companies<select id="nSeg"><option value="insurer">Insurers</option><option value="reinsurer">Reinsurers</option></select></label>
+  <label>Merged companies<select id="nJoin"><option value="1">Joined into today's company</option><option value="">Shown separately</option></select></label>
+  <label id="nCurL">Currency<select id="nCur"><option value="KES">KSh bn</option><option value="USD">US$ m</option></select></label>
 </div>
 <section id="tab-overview">
 <div class="bar">
@@ -110,7 +128,7 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
 <section id="tab-claims" hidden><div class="grid" id="claimsGrid"></div></section>
 <section id="tab-share" hidden><div class="grid" id="shareGrid"></div></section>
 <section id="tab-mix" hidden><div class="grid" id="mixGrid"></div></section>
-<section id="tab-settlement" hidden>
+<section id="tab-settlement" hidden><div id="settleBox">
 <div class="bar">
   <label>Business<select id="cb"></select></label>
   <label>Quarter<select id="cq"></select></label>
@@ -118,7 +136,13 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
   <label>Highlight insurer<select id="cco"></select></label>
 </div>
 <p class="note" style="margin:-8px 0 14px">IRA's quarterly claims settlement statistics: each insurer's claims reported, paid, declined, closed and still open. Counts are claims; amounts are printed from Q4 2022. Unaudited returns.</p>
-<div id="settleTiles" class="tiles"></div><div class="grid" id="settleGrid"></div></section>
+<div id="settleTiles" class="tiles"></div><div class="grid" id="settleGrid"></div></div></section>
+<section id="tab-nl-overview" hidden></section>
+<section id="tab-nl-lines" hidden></section>
+<section id="tab-nl-share" hidden></section>
+<section id="tab-nl-profile" hidden></section>
+<section id="tab-nl-uw" hidden></section>
+<section id="tab-nl-settlement" hidden></section>
 <section id="tab-licensed" hidden></section>
 <section id="tab-firms" hidden></section>
 <section id="tab-profile" hidden><div id="profileTiles" class="tiles"></div><div class="grid" id="profileGrid"></div></section>
@@ -261,8 +285,20 @@ fetch('data/life.json').then(r=>r.json()).then(d=>{D=d;
   ['ccy','y0','y1','topn','oins','obm'].forEach(id=>$(id).onchange=render);$('co').onchange=drawCompany;render();
 }).catch(e=>{document.querySelector('.sub').textContent='Could not load data/life.json: '+e});
 </script>
+<script>
+// Life / Non-life switch: shows the tabs of one side; the register tabs belong to both.
+(function(){let mode='life';const pair={overview:'nl-overview',claims:'nl-lines',share:'nl-share',mix:'nl-lines',profile:'nl-profile',settlement:'nl-settlement'};
+  const back={'nl-overview':'overview','nl-lines':'claims','nl-share':'share','nl-profile':'profile','nl-uw':'overview','nl-settlement':'settlement'};let cur='overview';
+  function paint(){document.querySelectorAll('#mode button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m===mode)));
+    document.querySelectorAll('#tabs button[data-m]').forEach(b=>b.hidden=b.dataset.m!==mode);$('subLife').hidden=mode!=='life';$('subNon').hidden=mode==='life'}
+  window.onTab=t=>{cur=t;if(t.startsWith('nl-'))mode='nl';else if(pair[t])mode='life';document.querySelector('#tab-overview .bar').hidden=t!=='overview';
+    $('nbar').hidden=!t.startsWith('nl-')||t==='nl-settlement';paint()};
+  document.querySelectorAll('#mode button').forEach(b=>b.onclick=()=>{if(b.dataset.m===mode)return;const to=(mode==='life'?pair:back)[cur];mode=b.dataset.m;if(to)KLI.go(to);else paint()});
+})();
+</script>
 <script src="lines.js"></script>
 <script src="extra.js"></script>
+<script src="nonlife.js"></script>
 <script src="registry.js"></script>
 </body>
 </html>

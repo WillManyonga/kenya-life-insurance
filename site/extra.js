@@ -11,11 +11,12 @@
     const pct = (v, d = 1) => v == null || !isFinite(v) ? 'n/a' : (v * 100).toFixed(d) + '%';
     const kshAmt = v => v == null ? 'n/a' : 'KSh ' + H.bn(v);   // amounts are KSh thousands, as in the accounts
     const qlab = p => `${p.slice(0, 4)} Q${p.slice(5)}`;
-    const BUS = { long_term: 'Long-term (life) claims', general_liability: 'General: liability claims', general_non_liability: 'General: non-liability claims' };
+    const BUS = { long_term: 'Long-term (life) claims', general_liability: 'Liability claims', general_non_liability: 'Non-liability claims' };
     const MIN_OPEN = 50;   // an insurer is compared in a quarter only with at least 50 claims open
 
     // ================================================================ claims settlement
-    let C = null, cState = { b: 'long_term', k: null, y: null, co: 'sanlam_life' };
+    let C = null, nl = false, cState = { b: 'long_term', k: null, y: null, co: 'sanlam_life' };
+    const saved = { life: cState, nl: { b: 'general_non_liability', k: null, y: null, co: 'nl_sanlam_allianz' } };   // the life and non-life pages each keep their own filters
     const mk = (b, u, f, k) => C.market[b]?.[u]?.[f]?.[k] ?? null;
     const sv = (s, b, u, f, k) => C.streams[s]?.[b]?.[u]?.[f]?.[k] ?? null;
     const nm = s => C.names[s] || s;
@@ -61,9 +62,9 @@
       lineChart(s1, xs, [
         { name: 'Market', values: P.map((_, i) => { const r = ratio(mk(b, 'number', 'p', i), mk(b, 'number', 'a', i)); return r == null ? null : r * 100; }), color: H.css('--series-1'), label: 'Market' },
         { name: 'Median insurer', values: P.map((_, i) => { const m = medianRatio(b, i); return m == null ? null : m * 100; }), color: H.css('--text-muted'), dash: '4 3', label: 'Median' },
-        { name: nm(co), values: P.map((_, i) => { const r = ratio(sv(co, b, 'number', 'p', i), sv(co, b, 'number', 'a', i)); return r == null ? null : r * 100; }), color: H.css('--series-2'), label: H.short(nm(co)) },
+        { name: nm(co), values: P.map((_, i) => { const r = ratio(sv(co, b, 'number', 'p', i), sv(co, b, 'number', 'a', i)); return r == null ? null : r * 100; }), color: H.css('--series-2'), label: H.short(nm(co)).replace(/ General$/, '') },
       ], { w: 1150, h: 260, fmt: v => v == null || !isFinite(v) ? 'n/a' : v.toFixed(0) + '%', r: 120 });
-      c1.insertAdjacentHTML('beforeend', `<p class="note">IRA's payment ratio: claims paid in the quarter ÷ claims open in the quarter (paid + declined + closed as no claim + still open at the end). Gaps are quarters IRA did not publish as a claims workbook (Q1–Q3 2021, Q1–Q2 2022).${missing.length ? ` <b>${qlab(P[k])} market figures leave out ${missing.map(nm).join(', ')}</b>, whose figures for the quarter are missing or look wrong, so the tiles leave them out. The charts below leave the same insurers out of every quarter, to compare like with like.` : ''}</p>`);
+      c1.insertAdjacentHTML('beforeend', `<p class="note">IRA's payment ratio: claims paid in the quarter ÷ claims open in the quarter (paid + declined + closed as no claim + still open at the end). Gaps are quarters IRA did not publish as a claims workbook (Q1–Q3 2021, Q1–Q2 2022).${nl ? ' For Q1 2018 IRA published life claims only. Medical dominates the count of non-liability claims, and a few insurers changed how they count (AAR went from about 130,000 to over 1.5 million a quarter during 2025), so compare amounts and the median insurer as well as the market.' : ''}${missing.length ? ` <b>${qlab(P[k])} market figures leave out ${missing.map(nm).join(', ')}</b>, whose figures for the quarter are missing or look wrong, so the tiles leave them out. The charts below leave the same insurers out of every quarter, to compare like with like.` : ''}</p>`);
 
       // 2. the queue: new claims and claims still open (two charts, one scale each)
       const c2 = card(g, '', `<h2>Claims reported in the quarter${offT}</h2>`);
@@ -78,7 +79,7 @@
       const s4 = document.createElementNS(H.NS, 'svg'); c4.appendChild(s4);
       lineChart(s4, xs, [
         { name: 'Market', values: P.map((_, i) => { const p = mkl(b, 'number', 'p', i); return p ? mkl(b, 'number', 'cl', i) / p : null; }), color: H.css('--series-1'), label: 'Market' },
-        { name: nm(co), values: P.map((_, i) => { const p = sv(co, b, 'number', 'p', i); return p ? sv(co, b, 'number', 'cl', i) / p : null; }), color: H.css('--series-2'), label: H.short(nm(co)) },
+        { name: nm(co), values: P.map((_, i) => { const p = sv(co, b, 'number', 'p', i); return p ? sv(co, b, 'number', 'cl', i) / p : null; }), color: H.css('--series-2'), label: H.short(nm(co)).replace(/ General$/, '') },
       ], { h: 200, fmt: v => v == null || !isFinite(v) ? 'n/a' : v.toFixed(2), r: 90 });
       c4.insertAdjacentHTML('beforeend', '<p class="note">Claims open at the quarter end ÷ claims paid in the quarter. IRA does not publish how long each claim has been open, so this is the best measure of delay its tables allow.' + (offT ? ` Market${offT}.` : '') + '</p>');
 
@@ -89,7 +90,7 @@
         const s5 = document.createElementNS(H.NS, 'svg'); c5.appendChild(s5);
         lineChart(s5, xs, [
           { name: 'Market', values: P.map((_, i) => { const a = mkl(b, 'amount', 'p', i), n = mkl(b, 'number', 'p', i); return a != null && n ? a * 1000 / n : null; }), color: H.css('--series-1'), label: 'Market' },
-          { name: nm(co), values: P.map((_, i) => { const a = sv(co, b, 'amount', 'p', i), n = sv(co, b, 'number', 'p', i); return a != null && n ? a * 1000 / n : null; }), color: H.css('--series-2'), label: H.short(nm(co)) },
+          { name: nm(co), values: P.map((_, i) => { const a = sv(co, b, 'amount', 'p', i), n = sv(co, b, 'number', 'p', i); return a != null && n ? a * 1000 / n : null; }), color: H.css('--series-2'), label: H.short(nm(co)).replace(/ General$/, '') },
         ], { h: 200, fmt: v => v == null || !isFinite(v) ? 'n/a' : (v >= 1e6 ? (v / 1e6).toFixed(1) + 'm' : Math.round(v / 1e3) + 'k'), r: 90 });
         c5.insertAdjacentHTML('beforeend', '<p class="note">Amount paid ÷ number of claims paid. IRA prints amounts from Q4 2022.' + (offT ? ` Market${offT}.` : '') + '</p>');
       } else c5.insertAdjacentHTML('beforeend', '<p class="note">IRA prints claim amounts from Q4 2022 only.</p>');
@@ -111,7 +112,7 @@
           H.el('text', { x: x(medY) + 4, y: T + 10 }, s6).textContent = `Median ${pct(medY)}`; }
         all.forEach((r, i) => {
           const yy = T + i * rowH, on = r.s === co, col = r.r >= medY ? H.css('--series-1') : H.css('--series-2');
-          H.el('text', { x: L - 8, y: yy + 15, 'text-anchor': 'end', style: on ? `fill:${H.css('--text-primary')};font-weight:600` : '' }, s6).textContent = `${i + 1}. ${nm(r.s)}`;
+          H.el('text', { x: L - 8, y: yy + 15, 'text-anchor': 'end', style: on ? `fill:${H.css('--text-primary')};font-weight:600` : '' }, s6).textContent = `${i + 1}. ${nl ? nm(r.s).replace(/ \(formerly.*\)/, '') : nm(r.s)}`;
           H.el('line', { x1: x(0), x2: x(Math.min(1, r.r)), y1: yy + 11, y2: yy + 11, stroke: col, 'stroke-opacity': on ? 1 : .45, 'stroke-width': 2 }, s6);
           const d = H.el('circle', { cx: x(Math.min(1, r.r)), cy: yy + 11, r: on ? 6 : 4.5, fill: col }, s6);
           d.onmousemove = e => H.tip(e, `<b>${nm(r.s)}</b><br>Paid ${pct(r.r)} of open claims in ${y}<br>Declined or closed as no claim ${pct(r.dec)}<br>Still open at ${qlab(P[ks.at(-1)])}: ${fmtN(r.last)}`); d.onmouseleave = H.untip;
@@ -168,7 +169,7 @@
       const s2 = document.createElementNS(H.NS, 'svg'); c2.appendChild(s2);
       lineChart(s2, xs, [
         { name: 'Market', values: P.map((_, i) => { const a = mk(b, 'number', 'a', i), d = dec(null, i); return a && d != null ? d / a * 100 : null; }), color: H.css('--series-1'), label: 'Market' },
-        { name: nm(co), values: P.map((_, i) => { const a = sv(co, b, 'number', 'a', i), d = dec(co, i); return a && d != null ? d / a * 100 : null; }), color: H.css('--series-2'), label: H.short(nm(co)) },
+        { name: nm(co), values: P.map((_, i) => { const a = sv(co, b, 'number', 'a', i), d = dec(co, i); return a && d != null ? d / a * 100 : null; }), color: H.css('--series-2'), label: H.short(nm(co)).replace(/ General$/, '') },
       ], { h: 200, fmt: v => v == null || !isFinite(v) ? 'n/a' : v.toFixed(v < 1 ? 2 : 1) + '%', r: 90 });
 
       // 3. who declines most in the chosen year
@@ -185,7 +186,7 @@
       c3.insertAdjacentHTML('beforeend', `<p class="note">${y}${ks.length < 4 ? ` (${ks.length} published quarter${ks.length > 1 ? 's' : ''})` : ''}. Insurers that declined no claims are not listed. Amounts are printed from Q4 2022. Change the year with the filter above.</p>`);
 
       // 4. why claims are declined
-      const RS = C.reasons;
+      const RS = nl ? C.reasons_general : C.reasons;
       const c4 = card(g, 'wide', `<h2>Why claims are declined</h2>
         <div style="display:flex;gap:12px;flex-wrap:wrap;margin:4px 0 8px">
           <label style="max-width:240px">Show<select class="ds"><option value="market">All insurers</option><option value="co">${nm(co)}</option></select></label>
@@ -195,7 +196,7 @@
       const s4 = document.createElementNS(H.NS, 'svg'); c4.appendChild(s4); const nt = document.createElement('div'); c4.appendChild(nt);
       const drawR = () => {
         s4.innerHTML = ''; nt.innerHTML = '';
-        if (!RS || !RS.periods.length) { nt.innerHTML = '<p class="note">IRA has not published reasons for declined long-term claims.</p>'; return; }
+        if (!RS || !RS.periods.length) { nt.innerHTML = '<p class="note">IRA has not published reasons for these declined claims.</p>'; return; }
         const src = dScope === 'market' ? RS.market : (RS.streams[co] || {}), pers = RS.periods.filter(p => src[p] && src[p].total && src[p].total[0] > 0);
         const ui = dUnit === 'n' ? 0 : 1, cols = [H.css('--series-1'), H.css('--series-2'), H.css('--series-3'), H.css('--series-4')];
         c4.querySelector('.dl').innerHTML = pers.length ? legend(pers.map((p, i) => [cols[i % 4], `${qlab(p)}: ${dUnit === 'n' ? fmtN(src[p].total[0]) + ' claims' : 'KSh ' + H.bn(src[p].total[1] / 1000)}`])) : '';
@@ -215,26 +216,34 @@
             H.el('text', { x: xp(v) + 6, y: yy + 10 }, s4).textContent = pct(v, 0);
           });
         });
-        nt.innerHTML = `<p class="note">Share of declined claims by the reason the insurer gave. IRA published reasons for long-term claims only for Q1 2022 (reprinted unchanged in its Q3 2022 to Q1 2023 workbooks) and Q2 2023; from Q3 2023 the table is an empty template. New quarters appear here automatically if IRA fills it in again. The reasons cover fewer claims than the declines in IRA's movement table (145 against 181 in Q2 2023), and in Q2 2023 Equity Life accounts for 85 of the 113 "not covered".</p>`;
+        nt.innerHTML = nl ? '<p class="note">Share of declined claims by the reason the insurer gave, all non-life business (liability and non-liability together). IRA filled this table only for Q1 2022 and Q2 2023; from Q3 2023 it is an empty template.</p>' : `<p class="note">Share of declined claims by the reason the insurer gave. IRA published reasons for long-term claims only for Q1 2022 (reprinted unchanged in its Q3 2022 to Q1 2023 workbooks) and Q2 2023; from Q3 2023 the table is an empty template. New quarters appear here automatically if IRA fills it in again. The reasons cover fewer claims than the declines in IRA's movement table (145 against 181 in Q2 2023), and in Q2 2023 Equity Life accounts for 85 of the 113 "not covered".</p>`;
       };
       c4.querySelector('.ds').onchange = e => { dScope = e.target.value; drawR(); };
       c4.querySelector('.du').onchange = e => { dUnit = e.target.value; drawR(); };
       drawR();
     }
 
+    const inMode = b => (b !== 'long_term') === nl;
     function initClaims() {
       const P = C.periods;
-      $('cb').innerHTML = C.businesses.map(b => `<option value="${b}">${BUS[b] || b}</option>`).join('');
-      const pub = new Set(C.published || P);
+      $('cb').innerHTML = C.businesses.filter(inMode).map(b => `<option value="${b}">${BUS[b] || b}</option>`).join('');
+      const pub = new Set((C.published || P).filter(p => !(nl && p === '2018Q1')));
       $('cq').innerHTML = P.map((p, i) => pub.has(p) ? `<option value="${i}">${qlab(p)}</option>` : '').reverse().join('');
       const yrs = [...new Set(P.filter(p => pub.has(p)).map(p => +p.slice(0, 4)))];
       $('cy').innerHTML = yrs.map(y => `<option>${y}</option>`).reverse().join('');
-      cState.k = P.length - 1; cState.y = yrs.at(-1);
-      const ins = Object.keys(C.streams).sort((a, b) => nm(a).localeCompare(nm(b)));
+      if (cState.k == null) { cState.k = P.length - 1; cState.y = yrs.at(-1); }
+      const ins = Object.keys(C.streams).filter(s => Object.keys(C.streams[s]).some(inMode)).sort((a, b) => nm(a).localeCompare(nm(b)));
       $('cco').innerHTML = ins.map(s => `<option value="${s}">${nm(s)}</option>`).join('');
-      if (!C.streams[cState.co]) cState.co = ins[0];
+      if (!ins.includes(cState.co)) cState.co = ins[0];
       $('cb').value = cState.b; $('cq').value = cState.k; $('cy').value = cState.y; $('cco').value = cState.co;
       [['cb', 'b'], ['cq', 'k'], ['cy', 'y'], ['cco', 'co']].forEach(([id, key]) => $(id).onchange = e => { cState[key] = e.target.value; drawClaims(); });
+    }
+    // one set of charts serves both pages: it moves into the section being shown
+    function open(nonlife) {
+      nl = nonlife; cState = saved[nl ? 'nl' : 'life'];
+      $(nl ? 'tab-nl-settlement' : 'tab-settlement').appendChild($('settleBox'));
+      if (C) initClaims();
+      drawClaims();
     }
 
     fetch('data/claims.json').then(r => r.ok ? r.json() : null).catch(() => null).then(c => {
@@ -242,7 +251,7 @@
       if (C) initClaims();
       if (C && $('upto')) fetch('data/lines.json').then(r => r.json()).then(l => {
         $('upto').textContent = `Latest IRA data: premium, claims by line and profit to ${qlab(l.periods.at(-1))}; claims settlement to ${qlab(C.periods.at(-1))}.`; }).catch(() => {});
-      KLI.addTab('settlement', drawClaims);
+      KLI.addTab('settlement', () => open(false)); KLI.addTab('nl-settlement', () => open(true));
     });
   });
 })();

@@ -1,4 +1,41 @@
 period,business,segment,workbook,raw_name,company_id,stream_id,documents_n,documents_a,unpaid_premium_n,unpaid_premium_a,not_covered_n,not_covered_a,non_disclosure_n,non_disclosure_a,time_barred_n,time_barred_a,lapsed_n,lapsed_a,other_n,other_a,total_n,total_a
+2022Q1,general,general,2022Q3,AAR INSURANCE KENYA LIMITED,aar,aar,2.0,80500.0,0.0,0.0,8.0,594880.0,0.0,0.0,1.0,300000.0,3.0,226000.0,2.0,135000.0,16.0,1336380.0
+2022Q1,general,general,2022Q3,AFRICAN MERCHANT ASSURANCE,amaco,amaco,1.0,1939482.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,263320.0,0.0,0.0,2.0,2202802.0
+2022Q1,general,general,2022Q3,AIG INSURANCE COMPANY LIMITED,ncba,ncba,0.0,0.0,0.0,0.0,4.0,27032624.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,27032624.0
+2022Q1,general,general,2022Q3,ALLIANZ INSURANCE COMPANY,allianz_kenya,sanlam_allianz,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2022Q1,general,general,2022Q3,APA INSURANCE COMPANY LIMITED,apa,apa,4.0,2023904.0,0.0,0.0,6.0,2325168.0,9.0,3799000.0,1.0,2289.0,0.0,0.0,0.0,0.0,20.0,8150361.0
+2022Q1,general,general,2022Q3,BRITAM GENERAL INSURANCE,britam,britam,0.0,0.0,12.0,479200.0,24.0,21264790.0,6.0,5134963.0,2.0,49350.0,4.0,896960.0,0.0,0.0,48.0,27825263.0
+2022Q1,general,general,2022Q3,CIC GENERAL INSURANCE COMPANY,cic,cic,2.0,60000.0,0.0,0.0,30.0,8634312.0,9.0,12272620.0,2.0,346394.0,0.0,0.0,0.0,0.0,43.0,21313326.0
+2022Q1,general,general,2022Q3,CORPORATE INSURANCE COMPANY,corporate,corporate,1.0,2700000.0,0.0,0.0,7.0,7476224.0,3.0,5600000.0,0.0,0.0,0.0,0.0,0.0,0.0,11.0,15776224.0
+2022Q1,general,general,2022Q3,DIRECTLINE ASSURANCE COMPANY,directline,directline,0.0,0.0,0.0,0.0,1.0,1283424.0,1.0,780000.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2063424.0
+2022Q1,general,general,2022Q3,FIDELITY SHIELD INSURANCE,fidelity,fidelity,0.0,0.0,0.0,0.0,0.0,0.0,1.0,128620.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,128620.0
+2022Q1,general,general,2022Q3,FIRST ASSURANCE COMPANY,first,first,1.0,1048027.0,0.0,0.0,882.0,74369801.0,4.0,1535500.0,0.0,0.0,0.0,0.0,0.0,0.0,887.0,76953328.0
+2022Q1,general,general,2022Q3,GA INSURANCE LIMITED,ga,ga,1.0,40000.0,0.0,0.0,29.0,17862709.0,2.0,1275000.0,2.0,279000.0,0.0,0.0,0.0,0.0,34.0,19456709.0
+2022Q1,general,general,2022Q3,GEMINIA INSURANCE COMPANY,geminia,geminia,0.0,0.0,0.0,0.0,3.0,1814050.0,3.0,1025264.0,0.0,0.0,0.0,0.0,0.0,0.0,6.0,2839314.0
+2022Q1,general,general,2022Q3,HERITAGE INSURANCE COMPANY,heritage,heritage,4.0,2688109.0,0.0,0.0,37.0,6412809.0,5.0,1715913.0,0.0,0.0,0.0,0.0,0.0,0.0,46.0,10816831.0
+2022Q1,general,general,2022Q3,ICEA LION GENERAL INSURANCE,icea_lion,icea_lion,2.0,190345.0,0.0,0.0,6.0,6367480.0,1.0,2764892.0,0.0,0.0,0.0,0.0,0.0,0.0,9.0,9322717.0
+2022Q1,general,general,2022Q3,INTRA-AFRICA ASSURANCE COMPANY,intra_africa,intra_africa,0.0,0.0,0.0,0.0,2.0,3345572.0,2.0,808000.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,4153572.0
+2022Q1,general,general,2022Q3,INVESCO ASSURANCE COMPANY,invesco,invesco,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2022Q1,general,general,2022Q3,JUBILEE GENERAL INSURANCE,jubilee_general,sanlam_allianz,0.0,0.0,0.0,0.0,5.0,63255408.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,63255408.0
+2022Q1,general,general,2022Q3,JUBILEE HEALTH INSURANCE,jubilee_health,jubilee_health,20011.0,113193656.0,0.0,0.0,220.0,1973215.0,0.0,0.0,1423.0,20823848.0,232.0,2534129.0,0.0,0.0,21886.0,138524848.0
+2022Q1,general,general,2022Q3,KENINDIA ASSURANCE COMPANY,kenindia,kenindia,0.0,0.0,0.0,0.0,2.0,900000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,900000.0
+2022Q1,general,general,2022Q3,KENYA ORIENT INSURANCE COMPANY,kenya_orient,kenya_orient,0.0,0.0,0.0,0.0,3.0,1953492.0,13.0,6504116.0,0.0,0.0,1.0,1300000.0,0.0,0.0,17.0,9757608.0
+2022Q1,general,general,2022Q3,MADISON INSURANCE COMPANY,madison,madison,964.0,11462256.0,0.0,0.0,2890.0,9688475.0,7.0,2846881.0,0.0,0.0,8.0,145412.0,0.0,0.0,3869.0,24143024.0
+2022Q1,general,general,2022Q3,MAYFAIR INSURANCE COMPANY,mayfair,mayfair,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2022Q1,general,general,2022Q3,METROPOLITAN CANNON GENERAL,cannon,cannon,0.0,0.0,0.0,0.0,5.0,3478607.0,2.0,120812.0,0.0,0.0,0.0,0.0,0.0,0.0,7.0,3599419.0
+2022Q1,general,general,2022Q3,MUA INSURANCE COMPANY,mua,mua,1.0,580300.0,0.0,0.0,2.0,2947769.0,14.0,5799879.0,0.0,0.0,0.0,0.0,0.0,0.0,17.0,9327948.0
+2022Q1,general,general,2022Q3,OCCIDENTAL INSURANCE COMPANY,occidental,occidental,2.0,263010.0,0.0,0.0,11.0,5236064.0,3.0,1448740.0,0.0,0.0,0.0,0.0,0.0,0.0,16.0,6947814.0
+2022Q1,general,general,2022Q3,PACIS INSURANCE COMPANY,pacis,pacis,0.0,0.0,0.0,0.0,0.0,0.0,2.0,268347.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,268347.0
+2022Q1,general,general,2022Q3,PIONEER GENERAL INSURANCE,pioneer,pioneer,2.0,2614000.0,0.0,0.0,8.0,2016518.0,9.0,7598300.0,1.0,520000.0,0.0,0.0,0.0,0.0,20.0,12748818.0
+2022Q1,general,general,2022Q3,RESOLUTION INSURANCE COMPANY,resolution,resolution,48.0,412087.34,0.0,0.0,0.0,0.0,98.0,1115710.41,54.0,403800.9,26.0,248994.2,0.0,0.0,226.0,2180592.85
+2022Q1,general,general,2022Q3,SANLAM GENERAL INSURANCE,sanlam,sanlam_allianz,0.0,0.0,0.0,0.0,113.0,41878000.44,2.0,2151272.0,0.0,0.0,7.0,663728.0,0.0,0.0,122.0,44693000.44
+2022Q1,general,general,2022Q3,TAKAFUL INSURANCE OF AFRICA,takaful,takaful,1.0,680000.0,0.0,0.0,2.0,1480000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,2160000.0
+2022Q1,general,general,2022Q3,TAUSI ASSURANCE COMPANY,tausi,tausi,0.0,0.0,0.0,0.0,1.0,14332.0,2.0,832407.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,846739.0
+2022Q1,general,general,2022Q3,THE KENYAN ALLIANCE INSURANCE,kenyan_alliance,kenyan_alliance,2.0,820000.0,0.0,0.0,4.0,1410000.0,2.0,880000.0,0.0,0.0,0.0,0.0,0.0,0.0,8.0,3110000.0
+2022Q1,general,general,2022Q3,THE MONARCH INSURANCE COMPANY,monarch,monarch,3.0,432915.0,0.0,0.0,10.0,5149962.0,8.0,2744750.0,0.0,0.0,1.0,3000.0,0.0,0.0,22.0,8330627.0
+2022Q1,general,general,2022Q3,TRIDENT INSURANCE COMPANY,trident,trident,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2022Q1,general,general,2022Q3,UAP INSURANCE COMPANY LIMITED,old_mutual,old_mutual,3.0,3146940.0,0.0,0.0,12.0,4166564.0,19.0,7169450.0,3.0,150000.0,4.0,3111864.0,0.0,0.0,41.0,17744818.0
+2022Q1,general,general,2022Q3,XPLICO INSURANCE COMPANY,xplico,xplico,0.0,0.0,0.0,0.0,0.0,0.0,3.0,1252800.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,1252800.0
 2022Q1,long_term,life,2022Q3,ABSA LIFE ASSURANCE,absa_life,absa_life,0.0,0.0,0.0,0.0,9.0,784210.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9.0,784210.0
 2022Q1,long_term,life,2022Q3,APA LIFE ASSURANCE COMPANY,apa_life,apa_life,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 2022Q1,long_term,life,2022Q3,BRITAM LIFE INSURANCE COMPANY,britam_life,britam_life,0.0,0.0,3.0,2328922.65,1.0,303650.64,2.0,806030.79,2.0,12926554.0,0.0,0.0,0.0,0.0,8.0,16365158.08
@@ -22,6 +59,42 @@ period,business,segment,workbook,raw_name,company_id,stream_id,documents_n,docum
 2022Q1,long_term,life,2022Q3,THE KENYAN ALLIANCE INSURANCE,kenyan_alliance,kenyan_alliance,0.0,0.0,0.0,0.0,2.0,3535600.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,3535600.0
 2022Q1,long_term,life,2022Q3,THE MONARCH INSURANCE COMPANY,monarch,monarch,0.0,0.0,5.0,11557044.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,11557044.0
 2022Q1,long_term,life,2022Q3,UAP LIFE ASSURANCE COMPANY,old_mutual_life_kenya,old_mutual_life,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,15000000.0,0.0,0.0,0.0,0.0,1.0,15000000.0
+2023Q2,general,general,2023Q2,AAR Insurance Kenya,aar,aar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023Q2,general,general,2023Q2,Africa Merchant Assurance,amaco,amaco,0.0,0.0,0.0,0.0,1.0,2429503.0,3.0,4471600.0,1.0,157000.0,0.0,0.0,0.0,0.0,5.0,7058103.0
+2023Q2,general,general,2023Q2,AIG Insurance Company,ncba,ncba,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023Q2,general,general,2023Q2,APA Insurance Company,apa,apa,1.0,481252.0,0.0,0.0,15.0,5840257.0,5.0,945018.0,0.0,0.0,0.0,0.0,0.0,0.0,21.0,7266527.0
+2023Q2,general,general,2023Q2,Britam General Insurance,britam,britam,4.0,74650.0,4.0,85880.0,29.0,19821469.0,3.0,512070.0,1.0,20000.0,0.0,0.0,0.0,0.0,41.0,20514069.0
+2023Q2,general,general,2023Q2,Cannon General,cannon,cannon,0.0,0.0,0.0,0.0,17.0,13227353.0,5.0,13269999.0,0.0,0.0,0.0,0.0,0.0,0.0,22.0,26497352.0
+2023Q2,general,general,2023Q2,CIC General Insurance Company,cic,cic,0.0,0.0,0.0,0.0,23.0,10787415.0,2.0,16120295.0,0.0,0.0,0.0,0.0,0.0,0.0,25.0,26907710.0
+2023Q2,general,general,2023Q2,Corporate Insurance Company,corporate,corporate,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023Q2,general,general,2023Q2,Directline Assurance Company,directline,directline,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023Q2,general,general,2023Q2,Fidelity Shield Insurance,fidelity,fidelity,0.0,0.0,0.0,0.0,124.0,18969163.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,124.0,18969163.0
+2023Q2,general,general,2023Q2,First Assurance Company,first,first,0.0,0.0,0.0,0.0,291.0,35872045.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,291.0,35872045.0
+2023Q2,general,general,2023Q2,GA Insurance Company,ga,ga,0.0,0.0,0.0,0.0,22.0,22299277.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,22.0,22299277.0
+2023Q2,general,general,2023Q2,Geminia Insurance Company,geminia,geminia,0.0,0.0,0.0,0.0,13.0,6213979.0,2.0,3934699.0,0.0,0.0,0.0,0.0,0.0,0.0,15.0,10148678.0
+2023Q2,general,general,2023Q2,Heritage Insurance Company,heritage,heritage,0.0,0.0,0.0,0.0,30.0,6034405.0,4.0,1648328.0,0.0,0.0,0.0,0.0,0.0,0.0,34.0,7682733.0
+2023Q2,general,general,2023Q2,Icea Lion General Insurance,icea_lion,icea_lion,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023Q2,general,general,2023Q2,Intra-Africa Assurance,intra_africa,intra_africa,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023Q2,general,general,2023Q2,Invesco Assurance Company,invesco,invesco,0.0,0.0,0.0,0.0,13.0,19358544.0,0.0,0.0,1.0,4000000.0,0.0,0.0,0.0,0.0,14.0,23358544.0
+2023Q2,general,general,2023Q2,Jubilee Allianz,jubilee_general,sanlam_allianz,28.0,1501930.0,0.0,0.0,115.0,125891390.0,0.0,0.0,0.0,0.0,5.0,462377.0,152.0,1126063.0,300.0,128981760.0
+2023Q2,general,general,2023Q2,Jubilee Health Insurance,jubilee_health,jubilee_health,247.0,4040039.0,0.0,0.0,205.0,3135546.0,0.0,0.0,4.0,9029.0,22.0,173639.0,2048.0,7891254.0,2526.0,15249507.0
+2023Q2,general,general,2023Q2,Kenindia Assurance Company,kenindia,kenindia,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023Q2,general,general,2023Q2,Kenya Orient Insurance,kenya_orient,kenya_orient,0.0,0.0,0.0,0.0,4.0,414113.0,4.0,1071104.0,0.0,0.0,0.0,0.0,0.0,0.0,8.0,1485217.0
+2023Q2,general,general,2023Q2,Madison Insurance Company,madison,madison,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023Q2,general,general,2023Q2,Mayfair Insurance Company,mayfair,mayfair,0.0,0.0,0.0,0.0,2.0,471572.0,1.0,323408.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,794980.0
+2023Q2,general,general,2023Q2,MUA Insurance Company,mua,mua,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023Q2,general,general,2023Q2,Occidental Insurance Company,occidental,occidental,6.0,851920.0,0.0,0.0,22.0,11017487.0,12.0,10198400.0,0.0,0.0,0.0,0.0,0.0,0.0,40.0,22067807.0
+2023Q2,general,general,2023Q2,Old Mutual General Insurance,old_mutual,old_mutual,12.0,1499070.0,0.0,0.0,19.0,22981925.0,5.0,3619736.0,4.0,220000.0,1.0,78200.0,0.0,0.0,41.0,28398931.0
+2023Q2,general,general,2023Q2,Pacis Insurance Company,pacis,pacis,0.0,0.0,0.0,0.0,1.0,500000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,500000.0
+2023Q2,general,general,2023Q2,Pioneer Insurance Company,pioneer,pioneer,0.0,0.0,0.0,0.0,10.0,4495672.0,16.0,23845601.0,0.0,0.0,0.0,0.0,0.0,0.0,26.0,28341273.0
+2023Q2,general,general,2023Q2,Sanlam Insurance Company,sanlam,sanlam_allianz,0.0,0.0,0.0,0.0,1.0,520000.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,520000.0
+2023Q2,general,general,2023Q2,Star Discover Insurance,star_discover,star_discover,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023Q2,general,general,2023Q2,Takaful Insurance of Africa,takaful,takaful,0.0,0.0,0.0,0.0,2.0,1600000.0,7.0,7006000.0,2.0,3200000.0,1.0,1568750.0,0.0,0.0,12.0,13374750.0
+2023Q2,general,general,2023Q2,Tausi Assurance Company,tausi,tausi,1.0,1998894.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1998894.0
+2023Q2,general,general,2023Q2,The Kenyan Alliance Insurance,kenyan_alliance,kenyan_alliance,0.0,0.0,0.0,0.0,2.0,2015420.0,4.0,971186.0,1.0,3820570.0,0.0,0.0,0.0,0.0,7.0,6807176.0
+2023Q2,general,general,2023Q2,The Monarch Insurance,monarch,monarch,3.0,615355.0,0.0,0.0,1.0,1282219.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,1897574.0
+2023Q2,general,general,2023Q2,Trident Insurance Company,trident,trident,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2023Q2,general,general,2023Q2,Xplico Insurance Company,xplico,xplico,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 2023Q2,long_term,life,2023Q2,ABSA Life Insurance Company,absa_life,absa_life,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 2023Q2,long_term,life,2023Q2,APA Life Assurance Company,apa_life,apa_life,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 2023Q2,long_term,life,2023Q2,Britam Life Assurance,britam_life,britam_life,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

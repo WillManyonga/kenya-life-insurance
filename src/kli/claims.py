@@ -12,9 +12,8 @@ Columns are found by their headings, since IRA changed the layout several times.
 follows Maiden Peter's ira-kenya-data (github.com/maidenpeter/ira-kenya-data), which first worked
 through these workbooks; this is an independent implementation for the life repository.
 
-Every business is extracted. What is written to the repository is limited by config/scope.csv
-(dataset "claims" or "all"): life only for now, i.e. long-term claims. Set general to yes there to
-also publish the general business tables.
+Every business is extracted; config/scope.csv (dataset "claims" or "all") says which are written to
+the repository: long-term and general.
 
 Writes:
   data/processed/claims_declined_reasons.csv  IRA's reasons for declined claims, by insurer, number and amount (KSh)
@@ -34,6 +33,7 @@ import warnings
 import openpyxl
 
 from .common import PROCESSED, RAW, VALIDATION, load_refs, norm, norm_name, write_csv
+from .general import Names as GeneralNames
 from .registry import scope
 
 warnings.filterwarnings("ignore")
@@ -224,10 +224,12 @@ def main():
         if not r:
             checks.append(dict(period=os.path.basename(f), business="", unit="", check="tables_found", result="fail", detail="no claims table recognised"))
     # company ids for long-term rows, with the same period-aware patterns as the accounts
-    cache = {}
+    cache, general, gun = {}, GeneralNames(), set()
     for r in rows:
-        if r["business"] != "long_term":
-            r["company_id"] = ""
+        if r["business"] != "long_term":   # general rows use reference/general_names.csv
+            r["company_id"] = general(r["raw_name"], r["period"])
+            if not r["company_id"]:
+                gun.add((r["raw_name"], r["period"]))
             continue
         key = (r["raw_name"], r["period"])
         if key not in cache:
@@ -240,7 +242,8 @@ def main():
             cache[key] = cid
         r["company_id"] = cache[key]
     for r in rows:
-        r["stream_id"] = companies.get(r["company_id"], {}).get("stream_id", r["company_id"]) if r["company_id"] else ""
+        ref = companies if r["business"] == "long_term" else general.companies
+        r["stream_id"] = ref.get(r["company_id"], {}).get("stream_id", r["company_id"]) if r["company_id"] else ""
         r["segment"] = BUSINESS_SEGMENT[r["business"]]
         out_ = sum(r[f] or 0 for f in ("paid", "declined", "closed", "declined_closed", "closing"))
         r["actionable"] = out_
@@ -264,8 +267,9 @@ def main():
     # Q4 2025 against under 100). Such a return is kept in the file, flagged, and left out of the site.
     import statistics
     groups = {}
+    who_of = lambda r: (r["stream_id"] if r["business"] == "long_term" else r["company_id"]) or r["raw_name"].upper()   # merged general insurers file side by side
     for r in rows:
-        groups.setdefault((r["stream_id"] or r["raw_name"].upper(), r["business"], r["unit"]), []).append(r)
+        groups.setdefault((who_of(r), r["business"], r["unit"]), []).append(r)
     for (who, b, u), g in groups.items():
         for f in ("paid", "intimated", "closing"):
             vals = [r[f] for r in g if r[f] is not None]
@@ -273,17 +277,25 @@ def main():
                 v, others = r[f], [x for x in vals if x is not r[f]]
                 if v is None or len(others) < 3:
                     continue
-                med = statistics.median(others)
+                if b != "long_term":   # general claims: against the three quarters either side, so a lasting change in how an insurer counts is not a spike
+                    t = lambda x: x["year"] * 4 + x["quarter"]
+                    near = sorted((x for x in g if x is not r and x[f] is not None), key=lambda x: abs(t(x) - t(r)))
+                    before, after = [x[f] for x in near if t(x) < t(r)][:3], [x[f] for x in near if t(x) > t(r)][:3]
+                    if not before or not after:
+                        continue
+                    med = max(statistics.median(before), statistics.median(after))
+                else:
+                    med = statistics.median(others)
                 if u == "number" and v > 8 * max(med, 1) and v - med > 2000:
                     r["suspect"] = f"{f} {v:.0f} against a usual {med:.0f}"
                     checks.append(dict(period=r["period"], business=b, unit=u, check="spike", result="flagged", detail=f"{r['raw_name']}: {r['suspect']}"))
     for r in rows:   # the amount row of a flagged quarter goes with it
         r.setdefault("suspect", "")
-    flagged = {(r["stream_id"] or r["raw_name"].upper(), r["business"], r["period"]) for r in rows if r["suspect"]}
+    flagged = {(who_of(r), r["business"], r["period"]) for r in rows if r["suspect"]}
     for r in rows:
-        if not r["suspect"] and (r["stream_id"] or r["raw_name"].upper(), r["business"], r["period"]) in flagged:
+        if not r["suspect"] and (who_of(r), r["business"], r["period"]) in flagged:
             r["suspect"] = "count flagged in the same quarter"
-    unm = sorted({(r["raw_name"], r["period"]) for r in rows if r["business"] == "long_term" and not r["company_id"]})
+    unm = sorted({(r["raw_name"], r["period"]) for r in rows if r["business"] == "long_term" and not r["company_id"]} | gun)
     write_csv(os.path.join(VALIDATION, "claims_unmapped_names.csv"), [dict(raw_name=n, period=p) for n, p in unm], ["raw_name", "period"])
     write_csv(os.path.join(VALIDATION, "claims_checks.csv"), checks, ["period", "business", "unit", "check", "result", "detail"])
     # reasons: keep each quarter once (the first workbook that printed figures for it), drop empty templates
@@ -300,8 +312,10 @@ def main():
                 if lo <= r["period"] <= hi and rx.search(norm_name(r["raw_name"])):
                     cid = row["company_id"]
                     break
+        if r["business"] != "long_term":
+            cid = general(r["raw_name"], r["period"])
         r["company_id"] = cid
-        r["stream_id"] = companies.get(cid, {}).get("stream_id", cid) if cid else ""
+        r["stream_id"] = (companies if r["business"] == "long_term" else general.companies).get(cid, {}).get("stream_id", cid) if cid else ""
         r["segment"] = BUSINESS_SEGMENT.get(r["business"], "general")
     keep = scope("claims")
     rcols = ["period", "business", "segment", "workbook", "raw_name", "company_id", "stream_id"] + [f"{k}_{u}" for k in REASONS for u in "na"]
@@ -313,7 +327,7 @@ def main():
               ["period", "business", "unit", "raw_name"] + FIELDS)
     fails = sum(1 for c in checks if c["result"] != "pass")
     print(f"claims: {len(files)} workbooks, {len(rows)} rows ({len(pub)} published: {', '.join(sorted(keep))}); "
-          f"{len(unm)} unmapped long-term names; {fails} checks not passing")
+          f"{len(unm)} unmapped names; {fails} checks not passing")
     return 0
 
 

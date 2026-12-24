@@ -1,0 +1,67 @@
+period,company_id,flag,detail
+2019Q2,continental_re,gross table not updated,gross premium by class taken as direct + inward
+2019Q3,continental_re,gross table not updated,gross premium by class taken as direct + inward
+2021Q1,continental_re,gross table not updated,gross premium by class taken as direct + inward
+2024Q2,geminia,gross table not updated,gross premium by class taken as direct + inward
+2024Q2,kenya_orient,gross table not updated,gross premium by class taken as direct + inward
+2025Q4,kenya_re,gross table not updated,gross premium by class taken as direct + inward
+2026Q1,kenya_re,gross table not updated,gross premium by class taken as direct + inward
+2024Q2,monarch,gross table not updated,gross premium by class taken as direct + inward
+2022Q3,amaco,no figures,no premium printed; the company reports before and after
+2019Q3,continental_re,higher than next quarter,"year-to-date premium KSh 3.28bn, then KSh 2.94bn"
+2022Q4,corporate,no figures,no premium printed; the company reports before and after
+2024Q4,corporate,unchanged,same year-to-date premium as the quarter before
+2026Q1,definite,no figures,no premium printed; the company reports before and after
+2019Q4,directline,unchanged,same year-to-date premium as the quarter before
+2024Q3,intra_africa,higher than next quarter,"year-to-date premium KSh 4.32bn, then KSh 2.75bn"
+2019Q2,invesco,no figures,no premium printed; the company reports before and after
+2019Q3,invesco,no figures,no premium printed; the company reports before and after
+2019Q4,invesco,no figures,no premium printed; the company reports before and after
+2020Q1,invesco,no figures,no premium printed; the company reports before and after
+2020Q2,invesco,no figures,no premium printed; the company reports before and after
+2020Q3,invesco,no figures,no premium printed; the company reports before and after
+2020Q4,invesco,no figures,no premium printed; the company reports before and after
+2021Q1,invesco,no figures,no premium printed; the company reports before and after
+2021Q2,invesco,no figures,no premium printed; the company reports before and after
+2021Q3,invesco,no figures,no premium printed; the company reports before and after
+2021Q4,invesco,no figures,no premium printed; the company reports before and after
+2022Q1,invesco,no figures,no premium printed; the company reports before and after
+2022Q2,invesco,no figures,no premium printed; the company reports before and after
+2024Q1,jubilee_general,no figures,no premium printed; the company reports before and after
+2024Q2,jubilee_general,no figures,no premium printed; the company reports before and after
+2024Q3,jubilee_general,no figures,no premium printed; the company reports before and after
+2024Q4,jubilee_general,no figures,no premium printed; the company reports before and after
+2025Q1,jubilee_general,no figures,no premium printed; the company reports before and after
+2025Q1,kenya_orient,no figures,no premium printed; the company reports before and after
+2017Q3,kenyan_alliance,no figures,no premium printed; the company reports before and after
+2026Q1,kenyan_alliance,no figures,no premium printed; the company reports before and after
+2022Q1,monarch,no figures,no premium printed; the company reports before and after
+2022Q2,monarch,no figures,no premium printed; the company reports before and after
+2022Q3,monarch,no figures,no premium printed; the company reports before and after
+2022Q4,monarch,no figures,no premium printed; the company reports before and after
+2024Q1,monarch,no figures,no premium printed; the company reports before and after
+2025Q4,monarch,no figures,no premium printed; the company reports before and after
+2026Q1,monarch,no figures,no premium printed; the company reports before and after
+2024Q1,mua,no figures,no premium printed; the company reports before and after
+2024Q3,star_discover_micro,no figures,no premium printed; the company reports before and after
+2020Q4,takaful,no figures,no premium printed; the company reports before and after
+2021Q1,takaful,no figures,no premium printed; the company reports before and after
+2021Q2,takaful,no figures,no premium printed; the company reports before and after
+2021Q3,takaful,no figures,no premium printed; the company reports before and after
+2023Q2,takaful,no figures,no premium printed; the company reports before and after
+2024Q3,tausi,no figures,no premium printed; the company reports before and after
+2022Q2,trident,no figures,no premium printed; the company reports before and after
+2023Q1,trident,no figures,no premium printed; the company reports before and after
+2023Q2,trident,no figures,no premium printed; the company reports before and after
+2023Q3,trident,no figures,no premium printed; the company reports before and after
+2023Q4,trident,no figures,no premium printed; the company reports before and after
+2024Q1,trident,no figures,no premium printed; the company reports before and after
+2025Q3,waica_re,unchanged,same year-to-date premium as the quarter before
+2018Q1,xplico,no figures,no premium printed; the company reports before and after
+2019Q1,xplico,no figures,no premium printed; the company reports before and after
+2020Q4,xplico,no figures,no premium printed; the company reports before and after
+2021Q1,xplico,no figures,no premium printed; the company reports before and after
+2021Q4,xplico,no figures,no premium printed; the company reports before and after
+2022Q1,xplico,no figures,no premium printed; the company reports before and after
+2022Q3,xplico,no figures,no premium printed; the company reports before and after
+2023Q1,xplico,no figures,no premium printed; the company reports before and after

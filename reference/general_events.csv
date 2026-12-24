@@ -1,0 +1,12 @@
+effective_date,event_type,from_company_id,to_company_id,description,source_url
+2018-07-01,rename,mua,mua,Phoenix of East Africa printed as MUA Insurance from Q3 2018,IRA Q3 2018 statistics
+2018-07-01,rename,cannon,cannon,Cannon Assurance printed as Metropolitan Cannon General from Q3 2018,IRA Q3 2018 statistics
+2020-01-01,demerger,jubilee_composite,jubilee_health,Jubilee Insurance's medical business printed as Jubilee Health Insurance from Q1 2020,IRA Q1 2020 statistics
+2020-01-01,demerger,jubilee_composite,jubilee_general,Jubilee Insurance's other general business printed as Jubilee General Insurance from Q1 2020,IRA Q1 2020 statistics
+2021-07-01,merger,saham,mua,"INFERRED from the figures: Saham Assurance's premium stops after Q2 2021 and MUA Insurance's rises from KSh 0.8bn (2020) to KSh 3.6bn (2021)",IRA 2020-2021 statistics
+2022-05-17,rename,old_mutual,old_mutual,UAP Insurance renamed Old Mutual General Insurance Kenya; IRA prints the new name from Q2 2022,IRA Q2 2022 statistics
+2022-07-01,merger,allianz_kenya,jubilee_general,Allianz Insurance Kenya's figures stop after Q2 2022; Jubilee General is printed as Jubilee Allianz General from Q3 2023,IRA 2022-2023 statistics
+2023-01-01,rename,cannon,cannon,Metropolitan Cannon General printed as Cannon General Insurance from Q1 2023,IRA Q1 2023 statistics
+2024-10-01,rename,ncba,ncba,AIG Insurance Company printed as NCBA Insurance from Q4 2024,IRA Q4 2024 statistics
+2025-10-01,merger,sanlam,sanlam_allianz,Sanlam General and Jubilee Allianz General printed as one company (Sanlam Allianz General Insurance) from Q4 2025,IRA Q4 2025 statistics
+2025-10-01,merger,jubilee_general,sanlam_allianz,Sanlam General and Jubilee Allianz General printed as one company (Sanlam Allianz General Insurance) from Q4 2025,IRA Q4 2025 statistics
