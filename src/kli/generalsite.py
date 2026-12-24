@@ -85,7 +85,7 @@ def main():
     fx = {r["year"]: float(r["kes_per_usd"]) for r in read_csv(os.path.join(CONFIG, "fx_kes_usd.csv")) if r["kes_per_usd"]}
     ev = [[r["effective_date"], r["event_type"], r["from_company_id"], r["to_company_id"], r["description"], r["source_url"]] for r in read_csv(os.path.join(REF, "general_events.csv"))]
     names = {c["company_id"]: c["display_name"] for c in comp.values()}
-    out = dict(periods=periods, classes=[[c, LABELS[c]] for c in CLASSES], entities=ents, streams={s: names[s] for s in {comp[c]["stream_id"] for c in ents}},
+    out = dict(periods=periods, classes=[[c, LABELS[c]] for c in CLASSES], entities=ents, streams={s: names[s] for s in sorted({comp[c]["stream_id"] for c in ents})},
                fx=fx, events=ev, flags=[[f["period"], f["company_id"], f["flag"], f["detail"]] for f in flags], byclass={m: [int(p in have[m]) for p in periods] for m in have})
     json.dump(out, open(os.path.join(SITE, "data", "general.json"), "w"), separators=(",", ":"))
     write_csv(os.path.join(VALIDATION, "general_return_flags.csv"), flags, ["period", "company_id", "flag", "detail"])
