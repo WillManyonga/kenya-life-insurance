@@ -1,5 +1,5 @@
 // Two tabs from IRA's register, both read from data/register.json (written by tools/register.py):
-//   Registered insurers and reinsurers: insurers and reinsurers by year;
+//   Insurers and reinsurers: insurers and reinsurers by year;
 //   Brokers and other firms: brokers, medical insurance providers, adjusters, assessors and so on, one type at a time.
 // Uses the shared chart helpers from lines.js (window.KLI.h) so the look matches the other tabs.
 (function () {
