@@ -40,7 +40,7 @@ It has:
 - market premium by year;
 - a single-company view showing every entity in its continuity line and the corporate events, with sources.
 
-Premium can be shown in KSh or US$. The US$ rates are in `config/fx_kes_usd.csv`, and the 2024 and 2025 rates still need filling in from the Central Bank of Kenya.
+Premium can be shown in KSh or US$. The US$ rates are in `config/fx_kes_usd.csv` (yearly averages; 2024 and 2025 from the World Bank, whose series matches the earlier years).
 
 ## Life pages
 
@@ -55,6 +55,7 @@ A **Life / Non-life** switch sits above the tabs. The life side has:
 | Insurer profile | A one-page card for any insurer and quarter: premium, rank, share, growth, ratios against the market, life fund, profit, profit bridges for the snapshot quarter or the cumulative years, what it writes by line, and a peer table |
 
 | Claims settlement | IRA's claims settlement statistics: the market's and the median insurer's payment ratio each quarter, claims reported and still open, delays (quarters needed to clear the open claims), average claim paid, every insurer's payment ratio for a chosen year against the median, and where each insurer's open claims went in a chosen quarter; then a declined-claims section: declines each quarter (the highlighted insurer against the rest of the market), the share of open claims declined, who declines most in a chosen year (count, share of the market's declines, rate, amount), and why claims are declined |
+| Country profile | Life and non-life together, any year from 2016 against the year before, in KSh and US$: World Bank indicators, penetration and density, market structure, premium by class and every insurer's premium. Also in [COUNTRY_PROFILE.md](COUNTRY_PROFILE.md) and `data/processed/country_profile.csv`; built by `tools/country_profile.py` from `reference/country_facts.csv`, which needs one new row a year |
 | Insurers and reinsurers | Every insurer and reinsurer registered each year, or one type or the life insurers and reinsurers alone, with the count by year against IRA's, each life company's name in the explorer, its authorised classes where the licence list gives them, entries and exits, and (on request) every company against every year |
 | Brokers and other firms | One type at a time: brokers, reinsurance brokers, medical insurance providers, bancassurance, loss adjusters, claims agents, motor assessors, surveyors, risk managers and investigators by year, with IRA's count; agents as numbers only |
 
@@ -86,7 +87,7 @@ These reproduce Kwanusu's published Q2 2026 life table exactly (for example, Bri
 
 | Tab | What it shows |
 |---|---|
-| Overview | Market premium, growth, concentration, claims and combined ratio; the split of each KSh 100 of earned premium; largest insurers; growth against underwriting margin; every business line. US$ option (rates to 2023) |
+| Overview | Market premium, growth, concentration, claims and combined ratio; the split of each KSh 100 of earned premium; largest insurers; growth against underwriting margin; every business line. US$ option |
 | Business lines | Claims ratio by class over time, market against one insurer; insurers by class; what each insurer writes |
 | Market share | Share over time, league table with places moved, concentration, share of each class |
 | Insurer profile | One insurer's premium, ratios, classes, underwriting result, profit, name history and returns to treat with care |
@@ -174,4 +175,3 @@ Register: 2015–2026. Names found against IRA's printed counts are in `validati
 Still open:
 - 2015–2016 from the annual report PDFs.
 - Confirming the inferred First Assurance → Barclays Life transfer.
-- Filling the 2024–2025 exchange rates.

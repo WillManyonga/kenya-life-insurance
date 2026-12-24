@@ -22,7 +22,7 @@ svg{width:100%;height:auto;display:block}svg text{fill:var(--text-secondary);fon
 table{border-collapse:collapse;width:100%;font-size:12px}th,td{padding:4px 6px;border-bottom:1px solid var(--border);text-align:right}th:first-child,td:first-child{text-align:left}
 .legend{display:flex;gap:14px;font-size:12px;color:var(--text-secondary);margin:4px 0}.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
 nav.tabs{display:flex;flex-wrap:wrap;gap:0;margin:0 0 16px;border-bottom:1px solid var(--border)}
-nav.tabs button{border:none;border-bottom:2px solid transparent;border-radius:0;background:none;padding:8px 8px;color:var(--text-secondary);cursor:pointer}
+nav.tabs button{font-size:13px;border:none;border-bottom:2px solid transparent;border-radius:0;background:none;padding:8px 7px;color:var(--text-secondary);cursor:pointer}
 nav.tabs button[aria-selected=true]{color:var(--text-primary);border-bottom-color:var(--series-1);font-weight:600}
 section[hidden],.bar[hidden],nav.tabs button[hidden],label[hidden]{display:none}.switch{display:inline-flex;border:1px solid var(--border);border-radius:8px;overflow:hidden;margin:0 0 12px}.switch button{border:none;border-radius:0;padding:7px 18px;cursor:pointer;color:var(--text-secondary);background:var(--surface-2)}.switch button[aria-pressed=true]{background:var(--series-1);color:#fff;font-weight:600}.scx{overflow-x:auto}label,select{max-width:100%;min-width:0}.wide{grid-column:1/-1}
 .heat td{text-align:center;font-variant-numeric:tabular-nums}.heat td:first-child{text-align:left}
@@ -40,7 +40,7 @@ section[hidden],.bar[hidden],nav.tabs button[hidden],label[hidden]{display:none}
 .axis{position:relative;height:16px;font-size:10px;color:var(--text-muted)}.axis span{position:absolute;transform:translateX(-50%)}
   .tl td:first-child,.tl th:first-child,.tl td,.tl th{text-align:left}
 details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin-top:8px}
-#tab-licensed a,#tab-firms a{color:var(--series-1)}.rgtiles{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}.rgtxt td,.rgtxt th{text-align:left}.rgdots td:not(:first-child),.rgdots th:not(:first-child){text-align:center}.rgscroll{max-height:560px;overflow:auto}.rgscroll thead th{position:sticky;top:0;background:var(--surface-1)}.rgwrap td{white-space:normal;vertical-align:top}.rgwrap td:first-child{white-space:nowrap}.rgmut{color:var(--text-muted)}.rgbar input[type=search]{font:inherit;padding:5px 8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary)}#tab-licensed summary{cursor:pointer;color:var(--text-secondary)}#tab-licensed b,#tab-firms td b{font-weight:600}.good{color:var(--good-ink)}.bad{color:var(--bad-ink)}
+#tab-country .tw{overflow-x:auto}#tab-country .good{color:light-dark(#006300,#0ca30c)}#tab-country .bad{color:light-dark(#b42d2c,#e66767)}#tab-country ul.notes{margin:6px 0 0;padding-left:18px;color:var(--text-secondary);font-size:12px}#tab-country td:first-child{white-space:normal;min-width:190px}#tab-country a,#tab-licensed a,#tab-firms a{color:var(--series-1)}.rgtiles{grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}.rgtxt td,.rgtxt th{text-align:left}.rgdots td:not(:first-child),.rgdots th:not(:first-child){text-align:center}.rgscroll{max-height:560px;overflow:auto}.rgscroll thead th{position:sticky;top:0;background:var(--surface-1)}.rgwrap td{white-space:normal;vertical-align:top}.rgwrap td:first-child{white-space:nowrap}.rgmut{color:var(--text-muted)}.rgbar input[type=search]{font:inherit;padding:5px 8px;border:1px solid var(--border);border-radius:6px;background:var(--surface-1);color:var(--text-primary)}#tab-licensed summary{cursor:pointer;color:var(--text-secondary)}#tab-licensed b,#tab-firms td b{font-weight:600}.good{color:var(--good-ink)}.bad{color:var(--bad-ink)}
 </style>
 </head>
 <body>
@@ -63,6 +63,7 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
   <button role="tab" data-m="nl" data-tab="nl-profile" aria-selected="false" hidden>Insurer profile</button>
   <button role="tab" data-m="nl" data-tab="nl-uw" aria-selected="false" hidden>Underwriting result</button>
   <button role="tab" data-m="nl" data-tab="nl-settlement" aria-selected="false" hidden>Claims settlement</button>
+  <button role="tab" data-tab="country" aria-selected="false">Country profile</button>
   <button role="tab" data-tab="licensed" aria-selected="false">Insurers and reinsurers</button>
   <button role="tab" data-tab="firms" aria-selected="false">Brokers and other firms</button>
 </nav>
@@ -143,6 +144,7 @@ details summary{cursor:pointer;color:var(--text-secondary);font-size:12px;margin
 <section id="tab-nl-profile" hidden></section>
 <section id="tab-nl-uw" hidden></section>
 <section id="tab-nl-settlement" hidden></section>
+<section id="tab-country" hidden></section>
 <section id="tab-licensed" hidden></section>
 <section id="tab-firms" hidden></section>
 <section id="tab-profile" hidden><div id="profileTiles" class="tiles"></div><div class="grid" id="profileGrid"></div></section>
@@ -299,6 +301,7 @@ fetch('data/life.json').then(r=>r.json()).then(d=>{D=d;
 <script src="lines.js"></script>
 <script src="extra.js"></script>
 <script src="nonlife.js"></script>
+<script src="country.js"></script>
 <script src="registry.js"></script>
 </body>
 </html>

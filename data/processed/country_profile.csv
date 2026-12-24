@@ -1,0 +1,790 @@
+country,year,segment,row_type,name,basis,currency,local_m,usd_m,lcu_per_usd,market_share
+Kenya,2016,Non-life,class,Medical,gross_premium,KES,38187.081,376.2112,101.504369498594,
+Kenya,2016,Non-life,class,Motor private,gross_premium,KES,19205.813,189.2117,101.504369498594,
+Kenya,2016,Non-life,class,Motor commercial,gross_premium,KES,17611.552,173.5054,101.504369498594,
+Kenya,2016,Non-life,class,Fire industrial,gross_premium,KES,10620.441,104.6304,101.504369498594,
+Kenya,2016,Non-life,class,Motor commercial PSV,gross_premium,KES,6877.14,67.7522,101.504369498594,
+Kenya,2016,Non-life,class,Workmen's compensation,gross_premium,KES,5665.788,55.8182,101.504369498594,
+Kenya,2016,Non-life,class,Personal accident,gross_premium,KES,3983.22,39.2419,101.504369498594,
+Kenya,2016,Non-life,class,Miscellaneous,gross_premium,KES,3793.944,37.3771,101.504369498594,
+Kenya,2016,Non-life,class,Theft,gross_premium,KES,3756.824,37.0115,101.504369498594,
+Kenya,2016,Non-life,class,Engineering,gross_premium,KES,3716.387,36.6131,101.504369498594,
+Kenya,2016,Non-life,class,Marine,gross_premium,KES,2701.936,26.6189,101.504369498594,
+Kenya,2016,Non-life,class,Liability,gross_premium,KES,2610.121,25.7144,101.504369498594,
+Kenya,2016,Non-life,class,Aviation,gross_premium,KES,1477.224,14.5533,101.504369498594,
+Kenya,2016,Non-life,class,Fire domestic,gross_premium,KES,1466.597,14.4486,101.504369498594,
+Kenya,2016,Non-life,total,Total,gross_premium,KES,121674.068,1198.7077,101.504369498594,
+Kenya,2016,Non-life,insurer,Old Mutual General (formerly UAP),gross_premium,KES,10982.07,108.1931,101.504369498594,0.090258
+Kenya,2016,Non-life,insurer,Jubilee Health Insurance,gross_premium,KES,9211.068,90.7455,101.504369498594,0.075703
+Kenya,2016,Non-life,insurer,APA Insurance,gross_premium,KES,8995.975,88.6265,101.504369498594,0.073935
+Kenya,2016,Non-life,insurer,CIC General Insurance,gross_premium,KES,8407.498,82.8289,101.504369498594,0.069099
+Kenya,2016,Non-life,insurer,Britam General Insurance,gross_premium,KES,6997.225,68.9352,101.504369498594,0.057508
+Kenya,2016,Non-life,insurer,ICEA Lion General Insurance,gross_premium,KES,6304.588,62.1115,101.504369498594,0.051815
+Kenya,2016,Non-life,insurer,AAR Insurance Kenya,gross_premium,KES,6244.856,61.523,101.504369498594,0.051324
+Kenya,2016,Non-life,insurer,SanlamAllianz General,gross_premium,KES,5943.49,58.554,101.504369498594,0.048848
+Kenya,2016,Non-life,insurer,Heritage Insurance,gross_premium,KES,5340.18,52.6103,101.504369498594,0.043889
+Kenya,2016,Non-life,insurer,GA Insurance,gross_premium,KES,4782.08,47.1121,101.504369498594,0.039302
+Kenya,2016,Non-life,insurer,Resolution Insurance (to 2022),gross_premium,KES,3956.999,38.9835,101.504369498594,0.032521
+Kenya,2016,Non-life,insurer,First Assurance,gross_premium,KES,3930.953,38.7269,101.504369498594,0.032307
+Kenya,2016,Non-life,insurer,NCBA Insurance (formerly AIG Kenya),gross_premium,KES,3669.939,36.1555,101.504369498594,0.030162
+Kenya,2016,Non-life,insurer,Directline Assurance,gross_premium,KES,3224.74,31.7695,101.504369498594,0.026503
+Kenya,2016,Non-life,insurer,Africa Merchant Assurance (AMACO),gross_premium,KES,3162.247,31.1538,101.504369498594,0.025989
+Kenya,2016,Non-life,insurer,Madison General Insurance,gross_premium,KES,3102.439,30.5646,101.504369498594,0.025498
+Kenya,2016,Non-life,insurer,Kenindia Assurance,gross_premium,KES,2996.565,29.5215,101.504369498594,0.024628
+Kenya,2016,Non-life,insurer,Kenya Orient Insurance,gross_premium,KES,2525.535,24.881,101.504369498594,0.020757
+Kenya,2016,Non-life,insurer,Mayfair Insurance,gross_premium,KES,2302.053,22.6793,101.504369498594,0.01892
+Kenya,2016,Non-life,insurer,Invesco Assurance (to 2024),gross_premium,KES,2300.894,22.6679,101.504369498594,0.01891
+Kenya,2016,Non-life,insurer,Geminia Insurance,gross_premium,KES,2222.724,21.8978,101.504369498594,0.018268
+Kenya,2016,Non-life,insurer,Occidental Insurance,gross_premium,KES,2033.089,20.0296,101.504369498594,0.016709
+Kenya,2016,Non-life,insurer,MUA Insurance (formerly Phoenix of East Africa),gross_premium,KES,2001.805,19.7214,101.504369498594,0.016452
+Kenya,2016,Non-life,insurer,Cannon General Insurance (formerly Metropolitan Cannon),gross_premium,KES,1725.576,17.0,101.504369498594,0.014182
+Kenya,2016,Non-life,insurer,Fidelity Shield Insurance,gross_premium,KES,1717.326,16.9187,101.504369498594,0.014114
+Kenya,2016,Non-life,insurer,Trident Insurance,gross_premium,KES,1295.774,12.7657,101.504369498594,0.01065
+Kenya,2016,Non-life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,1095.925,10.7968,101.504369498594,0.009007
+Kenya,2016,Non-life,insurer,The Monarch Insurance,gross_premium,KES,1051.639,10.3605,101.504369498594,0.008643
+Kenya,2016,Non-life,insurer,Pacis Insurance,gross_premium,KES,1042.137,10.2669,101.504369498594,0.008565
+Kenya,2016,Non-life,insurer,Intra Africa Assurance,gross_premium,KES,1014.275,9.9924,101.504369498594,0.008336
+Kenya,2016,Non-life,insurer,Tausi Assurance,gross_premium,KES,963.339,9.4906,101.504369498594,0.007917
+Kenya,2016,Non-life,insurer,Takaful Insurance of Africa,gross_premium,KES,816.45,8.0435,101.504369498594,0.00671
+Kenya,2016,Non-life,insurer,Corporate Insurance,gross_premium,KES,312.615,3.0798,101.504369498594,0.002569
+Kenya,2016,Life,class,"Pensions, not split (to 2021)",gross_premium,KES,27782.916,273.7115,101.504369498594,
+Kenya,2016,Life,class,Individual life,gross_premium,KES,18933.99,186.5337,101.504369498594,
+Kenya,2016,Life,class,Group life,gross_premium,KES,10575.753,104.1901,101.504369498594,
+Kenya,2016,Life,class,Group credit,gross_premium,KES,6285.762,61.926,101.504369498594,
+Kenya,2016,Life,class,Investments,gross_premium,KES,4788.861,47.1789,101.504369498594,
+Kenya,2016,Life,class,Annuities,gross_premium,KES,4694.566,46.2499,101.504369498594,
+Kenya,2016,Life,total,Total,gross_premium,KES,73061.848,719.7902,101.504369498594,
+Kenya,2016,Life,insurer,Britam Life Assurance,gross_premium,KES,17179.321,169.2471,101.504369498594,0.235134
+Kenya,2016,Life,insurer,Jubilee Life Insurance,gross_premium,KES,10299.881,101.4723,101.504369498594,0.140975
+Kenya,2016,Life,insurer,ICEA Lion Life Assurance,gross_premium,KES,9525.535,93.8436,101.504369498594,0.130376
+Kenya,2016,Life,insurer,Pioneer Assurance,gross_premium,KES,5272.292,51.9415,101.504369498594,0.072162
+Kenya,2016,Life,insurer,Sanlam Allianz Life Insurance (Kenya),gross_premium,KES,4669.645,46.0044,101.504369498594,0.063914
+Kenya,2016,Life,insurer,Old Mutual Life Assurance Kenya (OMLAK),gross_premium,KES,4559.319,44.9175,101.504369498594,0.062404
+Kenya,2016,Life,insurer,CIC Life Assurance,gross_premium,KES,4344.946,42.8055,101.504369498594,0.059469
+Kenya,2016,Life,insurer,Liberty Life Assurance Kenya,gross_premium,KES,4325.797,42.6169,101.504369498594,0.059207
+Kenya,2016,Life,insurer,Kenindia Assurance,gross_premium,KES,3952.819,38.9424,101.504369498594,0.054102
+Kenya,2016,Life,insurer,Madison Life Assurance Kenya,gross_premium,KES,2073.752,20.4302,101.504369498594,0.028384
+Kenya,2016,Life,insurer,GA Life Assurance,gross_premium,KES,1525.304,15.027,101.504369498594,0.020877
+Kenya,2016,Life,insurer,First Assurance Life (formerly Absa Life),gross_premium,KES,1356.268,13.3617,101.504369498594,0.018563
+Kenya,2016,Life,insurer,APA Life Assurance,gross_premium,KES,1223.942,12.058,101.504369498594,0.016752
+Kenya,2016,Life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,812.718,8.0067,101.504369498594,0.011124
+Kenya,2016,Life,insurer,Cannon Life Assurance,gross_premium,KES,510.581,5.0301,101.504369498594,0.006988
+Kenya,2016,Life,insurer,Corporate Insurance Company,gross_premium,KES,293.256,2.8891,101.504369498594,0.004014
+Kenya,2016,Life,insurer,Geminia Life Insurance,gross_premium,KES,286.926,2.8267,101.504369498594,0.003927
+Kenya,2016,Life,insurer,Kenya Orient Life Assurance,gross_premium,KES,283.958,2.7975,101.504369498594,0.003887
+Kenya,2016,Life,insurer,Saham Assurance (life book),gross_premium,KES,251.772,2.4804,101.504369498594,0.003446
+Kenya,2016,Life,insurer,Prudential Life Assurance Kenya,gross_premium,KES,160.817,1.5843,101.504369498594,0.002201
+Kenya,2016,Life,insurer,Capex Life Assurance,gross_premium,KES,56.647,0.5581,101.504369498594,0.000775
+Kenya,2016,Life,insurer,Takaful Insurance of Africa,gross_premium,KES,52.657,0.5188,101.504369498594,0.000721
+Kenya,2016,Life,insurer,The Monarch Insurance,gross_premium,KES,43.695,0.4305,101.504369498594,0.000598
+Kenya,2017,Non-life,class,Medical,gross_premium,KES,38419.327,371.5243,103.410004519013,
+Kenya,2017,Non-life,class,Motor private,gross_premium,KES,21507.365,207.9815,103.410004519013,
+Kenya,2017,Non-life,class,Motor commercial,gross_premium,KES,17843.745,172.5534,103.410004519013,
+Kenya,2017,Non-life,class,Fire industrial,gross_premium,KES,11654.82,112.705,103.410004519013,
+Kenya,2017,Non-life,class,Workmen's compensation,gross_premium,KES,5776.371,55.8589,103.410004519013,
+Kenya,2017,Non-life,class,Motor commercial PSV,gross_premium,KES,5390.778,52.1301,103.410004519013,
+Kenya,2017,Non-life,class,Engineering,gross_premium,KES,4357.055,42.1338,103.410004519013,
+Kenya,2017,Non-life,class,Miscellaneous,gross_premium,KES,3958.347,38.2782,103.410004519013,
+Kenya,2017,Non-life,class,Theft,gross_premium,KES,3812.333,36.8662,103.410004519013,
+Kenya,2017,Non-life,class,Personal accident,gross_premium,KES,3638.744,35.1875,103.410004519013,
+Kenya,2017,Non-life,class,Marine,gross_premium,KES,3624.862,35.0533,103.410004519013,
+Kenya,2017,Non-life,class,Liability,gross_premium,KES,2906.892,28.1104,103.410004519013,
+Kenya,2017,Non-life,class,Aviation,gross_premium,KES,1731.434,16.7434,103.410004519013,
+Kenya,2017,Non-life,class,Fire domestic,gross_premium,KES,1571.39,15.1957,103.410004519013,
+Kenya,2017,Non-life,total,Total,gross_premium,KES,126193.463,1220.3216,103.410004519013,
+Kenya,2017,Non-life,insurer,CIC General Insurance,gross_premium,KES,10141.11,98.067,103.410004519013,0.080362
+Kenya,2017,Non-life,insurer,Old Mutual General (formerly UAP),gross_premium,KES,9804.896,94.8157,103.410004519013,0.077697
+Kenya,2017,Non-life,insurer,APA Insurance,gross_premium,KES,8303.075,80.2928,103.410004519013,0.065796
+Kenya,2017,Non-life,insurer,Britam General Insurance,gross_premium,KES,8042.401,77.772,103.410004519013,0.063731
+Kenya,2017,Non-life,insurer,SanlamAllianz General,gross_premium,KES,7307.727,70.6675,103.410004519013,0.057909
+Kenya,2017,Non-life,insurer,Jubilee Health Insurance,gross_premium,KES,6670.305,64.5035,103.410004519013,0.052858
+Kenya,2017,Non-life,insurer,ICEA Lion General Insurance,gross_premium,KES,6103.331,59.0207,103.410004519013,0.048365
+Kenya,2017,Non-life,insurer,Heritage Insurance,gross_premium,KES,5943.096,57.4712,103.410004519013,0.047095
+Kenya,2017,Non-life,insurer,AAR Insurance Kenya,gross_premium,KES,5799.296,56.0806,103.410004519013,0.045956
+Kenya,2017,Non-life,insurer,GA Insurance,gross_premium,KES,5611.151,54.2612,103.410004519013,0.044465
+Kenya,2017,Non-life,insurer,Resolution Insurance (to 2022),gross_premium,KES,4947.647,47.845,103.410004519013,0.039207
+Kenya,2017,Non-life,insurer,Madison General Insurance,gross_premium,KES,3930.293,38.0069,103.410004519013,0.031145
+Kenya,2017,Non-life,insurer,NCBA Insurance (formerly AIG Kenya),gross_premium,KES,3725.595,36.0274,103.410004519013,0.029523
+Kenya,2017,Non-life,insurer,Geminia Insurance,gross_premium,KES,3411.606,32.9911,103.410004519013,0.027035
+Kenya,2017,Non-life,insurer,Directline Assurance,gross_premium,KES,3086.231,29.8446,103.410004519013,0.024456
+Kenya,2017,Non-life,insurer,Kenindia Assurance,gross_premium,KES,3014.532,29.1513,103.410004519013,0.023888
+Kenya,2017,Non-life,insurer,First Assurance,gross_premium,KES,2983.072,28.847,103.410004519013,0.023639
+Kenya,2017,Non-life,insurer,MUA Insurance (formerly Phoenix of East Africa),gross_premium,KES,2815.949,27.2309,103.410004519013,0.022315
+Kenya,2017,Non-life,insurer,Occidental Insurance,gross_premium,KES,2597.393,25.1174,103.410004519013,0.020583
+Kenya,2017,Non-life,insurer,Africa Merchant Assurance (AMACO),gross_premium,KES,2530.085,24.4665,103.410004519013,0.020049
+Kenya,2017,Non-life,insurer,Mayfair Insurance,gross_premium,KES,2431.418,23.5124,103.410004519013,0.019267
+Kenya,2017,Non-life,insurer,Fidelity Shield Insurance,gross_premium,KES,2389.614,23.1082,103.410004519013,0.018936
+Kenya,2017,Non-life,insurer,Invesco Assurance (to 2024),gross_premium,KES,2070.192,20.0193,103.410004519013,0.016405
+Kenya,2017,Non-life,insurer,Kenya Orient Insurance,gross_premium,KES,1887.708,18.2546,103.410004519013,0.014959
+Kenya,2017,Non-life,insurer,Trident Insurance,gross_premium,KES,1364.082,13.191,103.410004519013,0.010809
+Kenya,2017,Non-life,insurer,Cannon General Insurance (formerly Metropolitan Cannon),gross_premium,KES,1283.741,12.4141,103.410004519013,0.010173
+Kenya,2017,Non-life,insurer,Pacis Insurance,gross_premium,KES,1217.078,11.7694,103.410004519013,0.009645
+Kenya,2017,Non-life,insurer,The Monarch Insurance,gross_premium,KES,1195.34,11.5592,103.410004519013,0.009472
+Kenya,2017,Non-life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,1157.961,11.1978,103.410004519013,0.009176
+Kenya,2017,Non-life,insurer,Tausi Assurance,gross_premium,KES,1061.073,10.2608,103.410004519013,0.008408
+Kenya,2017,Non-life,insurer,Intra Africa Assurance,gross_premium,KES,1034.427,10.0032,103.410004519013,0.008197
+Kenya,2017,Non-life,insurer,Takaful Insurance of Africa,gross_premium,KES,847.828,8.1987,103.410004519013,0.006718
+Kenya,2017,Non-life,insurer,Xplico Insurance (to 2023),gross_premium,KES,804.37,7.7785,103.410004519013,0.006374
+Kenya,2017,Non-life,insurer,Corporate Insurance,gross_premium,KES,353.546,3.4189,103.410004519013,0.002802
+Kenya,2017,Non-life,insurer,Pioneer General Insurance,gross_premium,KES,326.294,3.1553,103.410004519013,0.002586
+Kenya,2017,Life,class,"Pensions, not split (to 2021)",gross_premium,KES,29086.157,281.2702,103.410004519013,
+Kenya,2017,Life,class,Individual life,gross_premium,KES,21374.928,206.7008,103.410004519013,
+Kenya,2017,Life,class,Group life,gross_premium,KES,12765.171,123.4423,103.410004519013,
+Kenya,2017,Life,class,Annuities,gross_premium,KES,9834.902,95.1059,103.410004519013,
+Kenya,2017,Life,class,Group credit,gross_premium,KES,5208.397,50.3665,103.410004519013,
+Kenya,2017,Life,class,Investments,gross_premium,KES,4538.271,43.8862,103.410004519013,
+Kenya,2017,Life,total,Total,gross_premium,KES,82807.826,800.7719,103.410004519013,
+Kenya,2017,Life,insurer,Britam Life Assurance,gross_premium,KES,18297.485,176.9411,103.410004519013,0.220963
+Kenya,2017,Life,insurer,ICEA Lion Life Assurance,gross_premium,KES,13015.715,125.8651,103.410004519013,0.15718
+Kenya,2017,Life,insurer,Jubilee Life Insurance,gross_premium,KES,12643.723,122.2679,103.410004519013,0.152688
+Kenya,2017,Life,insurer,Pioneer Assurance,gross_premium,KES,5213.923,50.4199,103.410004519013,0.062964
+Kenya,2017,Life,insurer,CIC Life Assurance,gross_premium,KES,4895.175,47.3375,103.410004519013,0.059115
+Kenya,2017,Life,insurer,Sanlam Allianz Life Insurance (Kenya),gross_premium,KES,4738.729,45.8247,103.410004519013,0.057226
+Kenya,2017,Life,insurer,Kenindia Assurance,gross_premium,KES,4641.315,44.8826,103.410004519013,0.056049
+Kenya,2017,Life,insurer,Liberty Life Assurance Kenya,gross_premium,KES,4502.8,43.5432,103.410004519013,0.054377
+Kenya,2017,Life,insurer,Old Mutual Life Assurance Kenya (OMLAK),gross_premium,KES,4285.259,41.4395,103.410004519013,0.051749
+Kenya,2017,Life,insurer,Madison Life Assurance Kenya,gross_premium,KES,2604.247,25.1837,103.410004519013,0.031449
+Kenya,2017,Life,insurer,GA Life Assurance,gross_premium,KES,1618.442,15.6507,103.410004519013,0.019545
+Kenya,2017,Life,insurer,First Assurance Life (formerly Absa Life),gross_premium,KES,1549.113,14.9803,103.410004519013,0.018707
+Kenya,2017,Life,insurer,APA Life Assurance,gross_premium,KES,1492.952,14.4372,103.410004519013,0.018029
+Kenya,2017,Life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,778.597,7.5292,103.410004519013,0.009402
+Kenya,2017,Life,insurer,Cannon Life Assurance,gross_premium,KES,691.804,6.6899,103.410004519013,0.008354
+Kenya,2017,Life,insurer,Kenya Orient Life Assurance,gross_premium,KES,422.987,4.0904,103.410004519013,0.005108
+Kenya,2017,Life,insurer,Prudential Life Assurance Kenya,gross_premium,KES,318.189,3.077,103.410004519013,0.003842
+Kenya,2017,Life,insurer,Capex Life Assurance,gross_premium,KES,313.34,3.0301,103.410004519013,0.003784
+Kenya,2017,Life,insurer,Corporate Insurance Company,gross_premium,KES,278.949,2.6975,103.410004519013,0.003369
+Kenya,2017,Life,insurer,Saham Assurance (life book),gross_premium,KES,221.543,2.1424,103.410004519013,0.002675
+Kenya,2017,Life,insurer,Geminia Life Insurance,gross_premium,KES,178.136,1.7226,103.410004519013,0.002151
+Kenya,2017,Life,insurer,Takaful Insurance of Africa,gross_premium,KES,58.896,0.5695,103.410004519013,0.000711
+Kenya,2017,Life,insurer,The Monarch Insurance,gross_premium,KES,46.507,0.4497,103.410004519013,0.000562
+Kenya,2018,Non-life,class,Medical,gross_premium,KES,40286.003,397.6839,101.301574049018,
+Kenya,2018,Non-life,class,Motor private,gross_premium,KES,22625.802,223.3509,101.301574049018,
+Kenya,2018,Non-life,class,Motor commercial,gross_premium,KES,18331.597,180.9606,101.301574049018,
+Kenya,2018,Non-life,class,Fire industrial,gross_premium,KES,11290.024,111.4496,101.301574049018,
+Kenya,2018,Non-life,class,Workmen's compensation,gross_premium,KES,6453.468,63.7055,101.301574049018,
+Kenya,2018,Non-life,class,Motor commercial PSV,gross_premium,KES,5310.529,52.423,101.301574049018,
+Kenya,2018,Non-life,class,Theft,gross_premium,KES,3871.78,38.2203,101.301574049018,
+Kenya,2018,Non-life,class,Engineering,gross_premium,KES,3841.093,37.9174,101.301574049018,
+Kenya,2018,Non-life,class,Miscellaneous,gross_premium,KES,3810.344,37.6139,101.301574049018,
+Kenya,2018,Non-life,class,Marine,gross_premium,KES,3508.821,34.6374,101.301574049018,
+Kenya,2018,Non-life,class,Personal accident,gross_premium,KES,3181.115,31.4024,101.301574049018,
+Kenya,2018,Non-life,class,Liability,gross_premium,KES,2732.771,26.9766,101.301574049018,
+Kenya,2018,Non-life,class,Aviation,gross_premium,KES,2183.342,21.5529,101.301574049018,
+Kenya,2018,Non-life,class,Fire domestic,gross_premium,KES,1600.645,15.8008,101.301574049018,
+Kenya,2018,Non-life,total,Total,gross_premium,KES,129027.334,1273.6953,101.301574049018,
+Kenya,2018,Non-life,insurer,CIC General Insurance,gross_premium,KES,10210.133,100.7895,101.301574049018,0.079132
+Kenya,2018,Non-life,insurer,APA Insurance,gross_premium,KES,9558.987,94.3617,101.301574049018,0.074085
+Kenya,2018,Non-life,insurer,Old Mutual General (formerly UAP),gross_premium,KES,9255.346,91.3643,101.301574049018,0.071732
+Kenya,2018,Non-life,insurer,Britam General Insurance,gross_premium,KES,8048.802,79.4539,101.301574049018,0.062381
+Kenya,2018,Non-life,insurer,SanlamAllianz General,gross_premium,KES,7231.832,71.3891,101.301574049018,0.056049
+Kenya,2018,Non-life,insurer,Jubilee Health Insurance,gross_premium,KES,6787.339,67.0013,101.301574049018,0.052604
+Kenya,2018,Non-life,insurer,GA Insurance,gross_premium,KES,6042.556,59.6492,101.301574049018,0.046832
+Kenya,2018,Non-life,insurer,Resolution Insurance (to 2022),gross_premium,KES,5701.692,56.2843,101.301574049018,0.04419
+Kenya,2018,Non-life,insurer,ICEA Lion General Insurance,gross_premium,KES,5609.277,55.3721,101.301574049018,0.043474
+Kenya,2018,Non-life,insurer,AAR Insurance Kenya,gross_premium,KES,5608.948,55.3688,101.301574049018,0.043471
+Kenya,2018,Non-life,insurer,Heritage Insurance,gross_premium,KES,5435.641,53.658,101.301574049018,0.042128
+Kenya,2018,Non-life,insurer,Geminia Insurance,gross_premium,KES,4514.596,44.5659,101.301574049018,0.034989
+Kenya,2018,Non-life,insurer,Madison General Insurance,gross_premium,KES,4480.215,44.2265,101.301574049018,0.034723
+Kenya,2018,Non-life,insurer,First Assurance,gross_premium,KES,3789.807,37.4111,101.301574049018,0.029372
+Kenya,2018,Non-life,insurer,NCBA Insurance (formerly AIG Kenya),gross_premium,KES,3634.716,35.8802,101.301574049018,0.02817
+Kenya,2018,Non-life,insurer,MUA Insurance (formerly Phoenix of East Africa),gross_premium,KES,3283.149,32.4097,101.301574049018,0.025445
+Kenya,2018,Non-life,insurer,Mayfair Insurance,gross_premium,KES,3004.595,29.6599,101.301574049018,0.023286
+Kenya,2018,Non-life,insurer,Directline Assurance,gross_premium,KES,3002.684,29.641,101.301574049018,0.023272
+Kenya,2018,Non-life,insurer,Kenindia Assurance,gross_premium,KES,2854.686,28.1801,101.301574049018,0.022125
+Kenya,2018,Non-life,insurer,Occidental Insurance,gross_premium,KES,2602.359,25.6892,101.301574049018,0.020169
+Kenya,2018,Non-life,insurer,Fidelity Shield Insurance,gross_premium,KES,2273.704,22.4449,101.301574049018,0.017622
+Kenya,2018,Non-life,insurer,Africa Merchant Assurance (AMACO),gross_premium,KES,2179.262,21.5126,101.301574049018,0.01689
+Kenya,2018,Non-life,insurer,Invesco Assurance (to 2024),gross_premium,KES,1531.029,15.1136,101.301574049018,0.011866
+Kenya,2018,Non-life,insurer,Kenya Orient Insurance,gross_premium,KES,1446.487,14.279,101.301574049018,0.011211
+Kenya,2018,Non-life,insurer,Xplico Insurance (to 2023),gross_premium,KES,1309.454,12.9263,101.301574049018,0.010149
+Kenya,2018,Non-life,insurer,Pacis Insurance,gross_premium,KES,1307.532,12.9073,101.301574049018,0.010134
+Kenya,2018,Non-life,insurer,The Monarch Insurance,gross_premium,KES,1257.635,12.4148,101.301574049018,0.009747
+Kenya,2018,Non-life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,1250.564,12.345,101.301574049018,0.009692
+Kenya,2018,Non-life,insurer,Intra Africa Assurance,gross_premium,KES,1213.687,11.9809,101.301574049018,0.009406
+Kenya,2018,Non-life,insurer,Tausi Assurance,gross_premium,KES,1174.203,11.5912,101.301574049018,0.0091
+Kenya,2018,Non-life,insurer,Cannon General Insurance (formerly Metropolitan Cannon),gross_premium,KES,1023.188,10.1004,101.301574049018,0.00793
+Kenya,2018,Non-life,insurer,Takaful Insurance of Africa,gross_premium,KES,966.115,9.537,101.301574049018,0.007488
+Kenya,2018,Non-life,insurer,Pioneer General Insurance,gross_premium,KES,591.854,5.8425,101.301574049018,0.004587
+Kenya,2018,Non-life,insurer,Trident Insurance,gross_premium,KES,546.099,5.3908,101.301574049018,0.004232
+Kenya,2018,Non-life,insurer,Corporate Insurance,gross_premium,KES,299.161,2.9532,101.301574049018,0.002319
+Kenya,2018,Life,class,"Pensions, not split (to 2021)",gross_premium,KES,33902.864,334.6726,101.301574049018,
+Kenya,2018,Life,class,Individual life,gross_premium,KES,24306.701,239.944,101.301574049018,
+Kenya,2018,Life,class,Group life,gross_premium,KES,10996.968,108.5567,101.301574049018,
+Kenya,2018,Life,class,Group credit,gross_premium,KES,7740.792,76.4133,101.301574049018,
+Kenya,2018,Life,class,Annuities,gross_premium,KES,6882.085,67.9366,101.301574049018,
+Kenya,2018,Life,class,Investments,gross_premium,KES,3510.34,34.6524,101.301574049018,
+Kenya,2018,Life,total,Total,gross_premium,KES,87339.75,862.1756,101.301574049018,
+Kenya,2018,Life,insurer,Britam Life Assurance,gross_premium,KES,20593.627,203.2903,101.301574049018,0.235788
+Kenya,2018,Life,insurer,Jubilee Life Insurance,gross_premium,KES,12612.513,124.5046,101.301574049018,0.144407
+Kenya,2018,Life,insurer,ICEA Lion Life Assurance,gross_premium,KES,12113.887,119.5824,101.301574049018,0.138698
+Kenya,2018,Life,insurer,CIC Life Assurance,gross_premium,KES,6075.578,59.9752,101.301574049018,0.069563
+Kenya,2018,Life,insurer,Kenindia Assurance,gross_premium,KES,5590.734,55.189,101.301574049018,0.064011
+Kenya,2018,Life,insurer,Pioneer Assurance,gross_premium,KES,5543.251,54.7203,101.301574049018,0.063468
+Kenya,2018,Life,insurer,Sanlam Allianz Life Insurance (Kenya),gross_premium,KES,4521.343,44.6325,101.301574049018,0.051767
+Kenya,2018,Life,insurer,Liberty Life Assurance Kenya,gross_premium,KES,4511.721,44.5375,101.301574049018,0.051657
+Kenya,2018,Life,insurer,Old Mutual Life Assurance Kenya (OMLAK),gross_premium,KES,4263.987,42.092,101.301574049018,0.048821
+Kenya,2018,Life,insurer,Madison Life Assurance Kenya,gross_premium,KES,3365.583,33.2234,101.301574049018,0.038534
+Kenya,2018,Life,insurer,First Assurance Life (formerly Absa Life),gross_premium,KES,1885.932,18.617,101.301574049018,0.021593
+Kenya,2018,Life,insurer,GA Life Assurance,gross_premium,KES,1671.883,16.504,101.301574049018,0.019142
+Kenya,2018,Life,insurer,APA Life Assurance,gross_premium,KES,1494.187,14.7499,101.301574049018,0.017108
+Kenya,2018,Life,insurer,Kenya Orient Life Assurance,gross_premium,KES,597.857,5.9018,101.301574049018,0.006845
+Kenya,2018,Life,insurer,Geminia Life Insurance,gross_premium,KES,593.331,5.8571,101.301574049018,0.006793
+Kenya,2018,Life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,458.228,4.5234,101.301574049018,0.005247
+Kenya,2018,Life,insurer,Prudential Life Assurance Kenya,gross_premium,KES,400.873,3.9572,101.301574049018,0.00459
+Kenya,2018,Life,insurer,Capex Life Assurance,gross_premium,KES,333.912,3.2962,101.301574049018,0.003823
+Kenya,2018,Life,insurer,Corporate Insurance Company,gross_premium,KES,270.642,2.6716,101.301574049018,0.003099
+Kenya,2018,Life,insurer,Cannon Life Assurance,gross_premium,KES,244.642,2.415,101.301574049018,0.002801
+Kenya,2018,Life,insurer,The Monarch Insurance,gross_premium,KES,74.102,0.7315,101.301574049018,0.000848
+Kenya,2018,Life,insurer,Saham Assurance (life book),gross_premium,KES,61.568,0.6078,101.301574049018,0.000705
+Kenya,2018,Life,insurer,Takaful Insurance of Africa,gross_premium,KES,60.369,0.5959,101.301574049018,0.000691
+Kenya,2019,Non-life,class,Medical,gross_premium,KES,42425.096,415.9678,101.99129838935,
+Kenya,2019,Non-life,class,Motor private,gross_premium,KES,23367.707,229.1147,101.99129838935,
+Kenya,2019,Non-life,class,Motor commercial,gross_premium,KES,18312.29,179.5476,101.99129838935,
+Kenya,2019,Non-life,class,Fire industrial,gross_premium,KES,11419.322,111.9637,101.99129838935,
+Kenya,2019,Non-life,class,Workmen's compensation,gross_premium,KES,6379.807,62.5525,101.99129838935,
+Kenya,2019,Non-life,class,Theft,gross_premium,KES,3910.537,38.3419,101.99129838935,
+Kenya,2019,Non-life,class,Miscellaneous,gross_premium,KES,3901.762,38.2558,101.99129838935,
+Kenya,2019,Non-life,class,Motor commercial PSV,gross_premium,KES,3866.216,37.9073,101.99129838935,
+Kenya,2019,Non-life,class,Engineering,gross_premium,KES,3711.116,36.3866,101.99129838935,
+Kenya,2019,Non-life,class,Personal accident,gross_premium,KES,3498.463,34.3016,101.99129838935,
+Kenya,2019,Non-life,class,Marine,gross_premium,KES,3283.593,32.1948,101.99129838935,
+Kenya,2019,Non-life,class,Liability,gross_premium,KES,3251.191,31.8771,101.99129838935,
+Kenya,2019,Non-life,class,Aviation,gross_premium,KES,2128.805,20.8724,101.99129838935,
+Kenya,2019,Non-life,class,Fire domestic,gross_premium,KES,1670.128,16.3752,101.99129838935,
+Kenya,2019,Non-life,total,Total,gross_premium,KES,131126.033,1285.659,101.99129838935,
+Kenya,2019,Non-life,insurer,CIC General Insurance,gross_premium,KES,10654.094,104.4608,101.99129838935,0.081251
+Kenya,2019,Non-life,insurer,Old Mutual General (formerly UAP),gross_premium,KES,9371.85,91.8887,101.99129838935,0.071472
+Kenya,2019,Non-life,insurer,APA Insurance,gross_premium,KES,9337.232,91.5493,101.99129838935,0.071208
+Kenya,2019,Non-life,insurer,Britam General Insurance,gross_premium,KES,8208.739,80.4847,101.99129838935,0.062602
+Kenya,2019,Non-life,insurer,SanlamAllianz General,gross_premium,KES,8110.917,79.5256,101.99129838935,0.061856
+Kenya,2019,Non-life,insurer,Jubilee Health Insurance,gross_premium,KES,7953.848,77.9856,101.99129838935,0.060658
+Kenya,2019,Non-life,insurer,GA Insurance,gross_premium,KES,6605.862,64.7689,101.99129838935,0.050378
+Kenya,2019,Non-life,insurer,AAR Insurance Kenya,gross_premium,KES,5861.918,57.4747,101.99129838935,0.044704
+Kenya,2019,Non-life,insurer,ICEA Lion General Insurance,gross_premium,KES,5855.812,57.4148,101.99129838935,0.044658
+Kenya,2019,Non-life,insurer,Heritage Insurance,gross_premium,KES,5634.337,55.2433,101.99129838935,0.042969
+Kenya,2019,Non-life,insurer,Resolution Insurance (to 2022),gross_premium,KES,5357.624,52.5302,101.99129838935,0.040859
+Kenya,2019,Non-life,insurer,Geminia Insurance,gross_premium,KES,5155.021,50.5437,101.99129838935,0.039313
+Kenya,2019,Non-life,insurer,Madison General Insurance,gross_premium,KES,4211.584,41.2936,101.99129838935,0.032119
+Kenya,2019,Non-life,insurer,First Assurance,gross_premium,KES,3672.368,36.0067,101.99129838935,0.028006
+Kenya,2019,Non-life,insurer,NCBA Insurance (formerly AIG Kenya),gross_premium,KES,3618.27,35.4763,101.99129838935,0.027594
+Kenya,2019,Non-life,insurer,MUA Insurance (formerly Phoenix of East Africa),gross_premium,KES,3050.158,29.9061,101.99129838935,0.023261
+Kenya,2019,Non-life,insurer,Mayfair Insurance,gross_premium,KES,3017.302,29.5839,101.99129838935,0.023011
+Kenya,2019,Non-life,insurer,Occidental Insurance,gross_premium,KES,2810.253,27.5539,101.99129838935,0.021432
+Kenya,2019,Non-life,insurer,Kenindia Assurance,gross_premium,KES,2468.468,24.2027,101.99129838935,0.018825
+Kenya,2019,Non-life,insurer,Directline Assurance,gross_premium,KES,2428.13,23.8072,101.99129838935,0.018518
+Kenya,2019,Non-life,insurer,Fidelity Shield Insurance,gross_premium,KES,2348.476,23.0262,101.99129838935,0.01791
+Kenya,2019,Non-life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,1671.662,16.3902,101.99129838935,0.012749
+Kenya,2019,Non-life,insurer,Pacis Insurance,gross_premium,KES,1480.963,14.5205,101.99129838935,0.011294
+Kenya,2019,Non-life,insurer,Africa Merchant Assurance (AMACO),gross_premium,KES,1474.181,14.454,101.99129838935,0.011242
+Kenya,2019,Non-life,insurer,Xplico Insurance (to 2023),gross_premium,KES,1440.83,14.127,101.99129838935,0.010988
+Kenya,2019,Non-life,insurer,The Monarch Insurance,gross_premium,KES,1308.998,12.8344,101.99129838935,0.009983
+Kenya,2019,Non-life,insurer,Kenya Orient Insurance,gross_premium,KES,1303.038,12.776,101.99129838935,0.009937
+Kenya,2019,Non-life,insurer,Takaful Insurance of Africa,gross_premium,KES,1272.336,12.4749,101.99129838935,0.009703
+Kenya,2019,Non-life,insurer,Intra Africa Assurance,gross_premium,KES,1216.765,11.9301,101.99129838935,0.009279
+Kenya,2019,Non-life,insurer,Tausi Assurance,gross_premium,KES,1203.828,11.8032,101.99129838935,0.009181
+Kenya,2019,Non-life,insurer,Cannon General Insurance (formerly Metropolitan Cannon),gross_premium,KES,885.463,8.6818,101.99129838935,0.006753
+Kenya,2019,Non-life,insurer,Pioneer General Insurance,gross_premium,KES,860.492,8.4369,101.99129838935,0.006562
+Kenya,2019,Non-life,insurer,Trident Insurance,gross_premium,KES,655.902,6.431,101.99129838935,0.005002
+Kenya,2019,Non-life,insurer,Corporate Insurance,gross_premium,KES,619.312,6.0722,101.99129838935,0.004723
+Kenya,2019,Life,class,"Pensions, not split (to 2021)",gross_premium,KES,37534.323,368.015,101.99129838935,
+Kenya,2019,Life,class,Individual life,gross_premium,KES,28272.116,277.2013,101.99129838935,
+Kenya,2019,Life,class,Group life,gross_premium,KES,11004.823,107.8996,101.99129838935,
+Kenya,2019,Life,class,Group credit,gross_premium,KES,9725.342,95.3546,101.99129838935,
+Kenya,2019,Life,class,Annuities,gross_premium,KES,7450.013,73.0456,101.99129838935,
+Kenya,2019,Life,class,Investments,gross_premium,KES,3691.38,36.1931,101.99129838935,
+Kenya,2019,Life,total,Total,gross_premium,KES,97677.997,957.7091,101.99129838935,
+Kenya,2019,Life,insurer,Britam Life Assurance,gross_premium,KES,23951.638,234.84,101.99129838935,0.24521
+Kenya,2019,Life,insurer,Jubilee Life Insurance,gross_premium,KES,14049.646,137.7534,101.99129838935,0.143836
+Kenya,2019,Life,insurer,ICEA Lion Life Assurance,gross_premium,KES,13040.9,127.8629,101.99129838935,0.133509
+Kenya,2019,Life,insurer,CIC Life Assurance,gross_premium,KES,6072.127,59.5357,101.99129838935,0.062165
+Kenya,2019,Life,insurer,Kenindia Assurance,gross_premium,KES,5612.659,55.0308,101.99129838935,0.057461
+Kenya,2019,Life,insurer,Pioneer Assurance,gross_premium,KES,5441.494,53.3525,101.99129838935,0.055708
+Kenya,2019,Life,insurer,Liberty Life Assurance Kenya,gross_premium,KES,5064.69,49.6581,101.99129838935,0.051851
+Kenya,2019,Life,insurer,Sanlam Allianz Life Insurance (Kenya),gross_premium,KES,4501.648,44.1376,101.99129838935,0.046087
+Kenya,2019,Life,insurer,Old Mutual Life Assurance Kenya (OMLAK),gross_premium,KES,4459.632,43.7256,101.99129838935,0.045656
+Kenya,2019,Life,insurer,Madison Life Assurance Kenya,gross_premium,KES,3683.74,36.1182,101.99129838935,0.037713
+Kenya,2019,Life,insurer,GA Life Assurance,gross_premium,KES,2924.019,28.6693,101.99129838935,0.029935
+Kenya,2019,Life,insurer,First Assurance Life (formerly Absa Life),gross_premium,KES,2370.527,23.2424,101.99129838935,0.024269
+Kenya,2019,Life,insurer,APA Life Assurance,gross_premium,KES,1517.72,14.8809,101.99129838935,0.015538
+Kenya,2019,Life,insurer,Geminia Life Insurance,gross_premium,KES,1133.186,11.1106,101.99129838935,0.011601
+Kenya,2019,Life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,794.438,7.7893,101.99129838935,0.008133
+Kenya,2019,Life,insurer,KUSCCO Mutual Assurance,gross_premium,KES,713.864,6.9993,101.99129838935,0.007308
+Kenya,2019,Life,insurer,Kenya Orient Life Assurance,gross_premium,KES,696.05,6.8246,101.99129838935,0.007126
+Kenya,2019,Life,insurer,Prudential Life Assurance Kenya,gross_premium,KES,638.775,6.263,101.99129838935,0.00654
+Kenya,2019,Life,insurer,Capex Life Assurance,gross_premium,KES,310.511,3.0445,101.99129838935,0.003179
+Kenya,2019,Life,insurer,Corporate Insurance Company,gross_premium,KES,294.319,2.8857,101.99129838935,0.003013
+Kenya,2019,Life,insurer,Cannon Life Assurance,gross_premium,KES,268.312,2.6307,101.99129838935,0.002747
+Kenya,2019,Life,insurer,The Monarch Insurance,gross_premium,KES,71.307,0.6991,101.99129838935,0.00073
+Kenya,2019,Life,insurer,Saham Assurance (life book),gross_premium,KES,58.235,0.571,101.99129838935,0.000596
+Kenya,2019,Life,insurer,Takaful Insurance of Africa,gross_premium,KES,8.56,0.0839,101.99129838935,8.8e-05
+Kenya,2020,Non-life,class,Medical,gross_premium,KES,44975.616,422.5015,106.450780158517,
+Kenya,2020,Non-life,class,Motor private,gross_premium,KES,22929.301,215.3981,106.450780158517,
+Kenya,2020,Non-life,class,Motor commercial,gross_premium,KES,17363.448,163.1125,106.450780158517,
+Kenya,2020,Non-life,class,Fire industrial,gross_premium,KES,11431.333,107.3861,106.450780158517,
+Kenya,2020,Non-life,class,Workmen's compensation,gross_premium,KES,6471.977,60.7978,106.450780158517,
+Kenya,2020,Non-life,class,Miscellaneous,gross_premium,KES,4218.501,39.6287,106.450780158517,
+Kenya,2020,Non-life,class,Theft,gross_premium,KES,3786.102,35.5667,106.450780158517,
+Kenya,2020,Non-life,class,Engineering,gross_premium,KES,3391.582,31.8606,106.450780158517,
+Kenya,2020,Non-life,class,Liability,gross_premium,KES,3205.19,30.1096,106.450780158517,
+Kenya,2020,Non-life,class,Marine,gross_premium,KES,3161.024,29.6947,106.450780158517,
+Kenya,2020,Non-life,class,Aviation,gross_premium,KES,2965.237,27.8555,106.450780158517,
+Kenya,2020,Non-life,class,Motor commercial PSV,gross_premium,KES,2869.383,26.955,106.450780158517,
+Kenya,2020,Non-life,class,Personal accident,gross_premium,KES,2324.009,21.8318,106.450780158517,
+Kenya,2020,Non-life,class,Fire domestic,gross_premium,KES,1743.717,16.3805,106.450780158517,
+Kenya,2020,Non-life,total,Total,gross_premium,KES,130836.42,1229.079,106.450780158517,
+Kenya,2020,Non-life,insurer,Old Mutual General (formerly UAP),gross_premium,KES,10605.343,99.6267,106.450780158517,0.081058
+Kenya,2020,Non-life,insurer,CIC General Insurance,gross_premium,KES,10196.75,95.7884,106.450780158517,0.077935
+Kenya,2020,Non-life,insurer,APA Insurance,gross_premium,KES,9508.815,89.3259,106.450780158517,0.072677
+Kenya,2020,Non-life,insurer,Jubilee Health Insurance,gross_premium,KES,8336.809,78.3161,106.450780158517,0.063719
+Kenya,2020,Non-life,insurer,Britam General Insurance,gross_premium,KES,8253.939,77.5376,106.450780158517,0.063086
+Kenya,2020,Non-life,insurer,SanlamAllianz General,gross_premium,KES,8058.964,75.706,106.450780158517,0.061596
+Kenya,2020,Non-life,insurer,GA Insurance,gross_premium,KES,7840.648,73.6551,106.450780158517,0.059927
+Kenya,2020,Non-life,insurer,ICEA Lion General Insurance,gross_premium,KES,6057.393,56.9032,106.450780158517,0.046297
+Kenya,2020,Non-life,insurer,Heritage Insurance,gross_premium,KES,5765.206,54.1584,106.450780158517,0.044064
+Kenya,2020,Non-life,insurer,AAR Insurance Kenya,gross_premium,KES,5683.964,53.3952,106.450780158517,0.043443
+Kenya,2020,Non-life,insurer,Geminia Insurance,gross_premium,KES,5157.207,48.4469,106.450780158517,0.039417
+Kenya,2020,Non-life,insurer,Resolution Insurance (to 2022),gross_premium,KES,4287.042,40.2725,106.450780158517,0.032766
+Kenya,2020,Non-life,insurer,Madison General Insurance,gross_premium,KES,4228.696,39.7244,106.450780158517,0.03232
+Kenya,2020,Non-life,insurer,First Assurance,gross_premium,KES,4144.458,38.9331,106.450780158517,0.031677
+Kenya,2020,Non-life,insurer,Mayfair Insurance,gross_premium,KES,3300.416,31.0042,106.450780158517,0.025226
+Kenya,2020,Non-life,insurer,NCBA Insurance (formerly AIG Kenya),gross_premium,KES,3045.831,28.6126,106.450780158517,0.02328
+Kenya,2020,Non-life,insurer,MUA Insurance (formerly Phoenix of East Africa),gross_premium,KES,2863.755,26.9022,106.450780158517,0.021888
+Kenya,2020,Non-life,insurer,Occidental Insurance,gross_premium,KES,2812.086,26.4168,106.450780158517,0.021493
+Kenya,2020,Non-life,insurer,Directline Assurance,gross_premium,KES,2626.423,24.6727,106.450780158517,0.020074
+Kenya,2020,Non-life,insurer,Kenindia Assurance,gross_premium,KES,2470.756,23.2103,106.450780158517,0.018884
+Kenya,2020,Non-life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,2136.881,20.0739,106.450780158517,0.016332
+Kenya,2020,Non-life,insurer,Fidelity Shield Insurance,gross_premium,KES,2060.19,19.3535,106.450780158517,0.015746
+Kenya,2020,Non-life,insurer,The Monarch Insurance,gross_premium,KES,1496.358,14.0568,106.450780158517,0.011437
+Kenya,2020,Non-life,insurer,Pacis Insurance,gross_premium,KES,1445.894,13.5827,106.450780158517,0.011051
+Kenya,2020,Non-life,insurer,Kenya Orient Insurance,gross_premium,KES,1444.111,13.566,106.450780158517,0.011038
+Kenya,2020,Non-life,insurer,Tausi Assurance,gross_premium,KES,1180.207,11.0869,106.450780158517,0.00902
+Kenya,2020,Non-life,insurer,Cannon General Insurance (formerly Metropolitan Cannon),gross_premium,KES,1130.829,10.623,106.450780158517,0.008643
+Kenya,2020,Non-life,insurer,Intra Africa Assurance,gross_premium,KES,1105.381,10.384,106.450780158517,0.008449
+Kenya,2020,Non-life,insurer,Africa Merchant Assurance (AMACO),gross_premium,KES,1069.483,10.0467,106.450780158517,0.008174
+Kenya,2020,Non-life,insurer,Corporate Insurance,gross_premium,KES,932.958,8.7642,106.450780158517,0.007131
+Kenya,2020,Non-life,insurer,Pioneer General Insurance,gross_premium,KES,883.817,8.3026,106.450780158517,0.006755
+Kenya,2020,Non-life,insurer,Trident Insurance,gross_premium,KES,705.81,6.6304,106.450780158517,0.005395
+Kenya,2020,Life,class,"Pensions, not split (to 2021)",gross_premium,KES,40677.694,382.1268,106.450780158517,
+Kenya,2020,Life,class,Individual life,gross_premium,KES,29571.323,277.7934,106.450780158517,
+Kenya,2020,Life,class,Group credit,gross_premium,KES,10005.578,93.9925,106.450780158517,
+Kenya,2020,Life,class,Group life,gross_premium,KES,9705.336,91.1721,106.450780158517,
+Kenya,2020,Life,class,Annuities,gross_premium,KES,8206.131,77.0885,106.450780158517,
+Kenya,2020,Life,class,Investments,gross_premium,KES,3950.394,37.1101,106.450780158517,
+Kenya,2020,Life,total,Total,gross_premium,KES,102116.456,959.2833,106.450780158517,
+Kenya,2020,Life,insurer,Britam Life Assurance,gross_premium,KES,23326.32,219.1278,106.450780158517,0.228429
+Kenya,2020,Life,insurer,ICEA Lion Life Assurance,gross_premium,KES,14820.301,139.2221,106.450780158517,0.145131
+Kenya,2020,Life,insurer,Jubilee Life Insurance,gross_premium,KES,13313.829,125.0703,106.450780158517,0.130379
+Kenya,2020,Life,insurer,Kenindia Assurance,gross_premium,KES,7372.207,69.2546,106.450780158517,0.072194
+Kenya,2020,Life,insurer,Sanlam Allianz Life Insurance (Kenya),gross_premium,KES,5910.436,55.5227,106.450780158517,0.057879
+Kenya,2020,Life,insurer,CIC Life Assurance,gross_premium,KES,5908.97,55.5089,106.450780158517,0.057865
+Kenya,2020,Life,insurer,Liberty Life Assurance Kenya,gross_premium,KES,5069.693,47.6248,106.450780158517,0.049646
+Kenya,2020,Life,insurer,Pioneer Assurance,gross_premium,KES,4119.744,38.7009,106.450780158517,0.040344
+Kenya,2020,Life,insurer,Old Mutual Life Assurance Kenya (OMLAK),gross_premium,KES,3997.265,37.5504,106.450780158517,0.039144
+Kenya,2020,Life,insurer,Madison Life Assurance Kenya,gross_premium,KES,3971.901,37.3121,106.450780158517,0.038896
+Kenya,2020,Life,insurer,GA Life Assurance,gross_premium,KES,3449.048,32.4004,106.450780158517,0.033776
+Kenya,2020,Life,insurer,First Assurance Life (formerly Absa Life),gross_premium,KES,3275.273,30.768,106.450780158517,0.032074
+Kenya,2020,Life,insurer,APA Life Assurance,gross_premium,KES,1749.599,16.4358,106.450780158517,0.017133
+Kenya,2020,Life,insurer,Kenya Orient Life Assurance,gross_premium,KES,1133.397,10.6471,106.450780158517,0.011099
+Kenya,2020,Life,insurer,Geminia Life Insurance,gross_premium,KES,1003.32,9.4252,106.450780158517,0.009825
+Kenya,2020,Life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,959.688,9.0153,106.450780158517,0.009398
+Kenya,2020,Life,insurer,KUSCCO Mutual Assurance,gross_premium,KES,791.773,7.4379,106.450780158517,0.007754
+Kenya,2020,Life,insurer,Prudential Life Assurance Kenya,gross_premium,KES,777.476,7.3036,106.450780158517,0.007614
+Kenya,2020,Life,insurer,Capex Life Assurance,gross_premium,KES,394.36,3.7046,106.450780158517,0.003862
+Kenya,2020,Life,insurer,Cannon Life Assurance,gross_premium,KES,336.539,3.1615,106.450780158517,0.003296
+Kenya,2020,Life,insurer,Corporate Insurance Company,gross_premium,KES,275.752,2.5904,106.450780158517,0.0027
+Kenya,2020,Life,insurer,The Monarch Insurance,gross_premium,KES,130.733,1.2281,106.450780158517,0.00128
+Kenya,2020,Life,insurer,Saham Assurance (life book),gross_premium,KES,28.832,0.2708,106.450780158517,0.000282
+Kenya,2021,Non-life,class,Medical,gross_premium,KES,51420.79,469.0063,109.637746592367,
+Kenya,2021,Non-life,class,Motor private,gross_premium,KES,24173.71,220.4871,109.637746592367,
+Kenya,2021,Non-life,class,Motor commercial,gross_premium,KES,18973.775,173.0588,109.637746592367,
+Kenya,2021,Non-life,class,Fire industrial,gross_premium,KES,13812.553,125.9836,109.637746592367,
+Kenya,2021,Non-life,class,Workmen's compensation,gross_premium,KES,12284.329,112.0447,109.637746592367,
+Kenya,2021,Non-life,class,Engineering,gross_premium,KES,4469.287,40.7641,109.637746592367,
+Kenya,2021,Non-life,class,Miscellaneous,gross_premium,KES,4352.835,39.702,109.637746592367,
+Kenya,2021,Non-life,class,Theft,gross_premium,KES,4096.754,37.3663,109.637746592367,
+Kenya,2021,Non-life,class,Motor commercial PSV,gross_premium,KES,4089.519,37.3003,109.637746592367,
+Kenya,2021,Non-life,class,Marine,gross_premium,KES,3834.58,34.975,109.637746592367,
+Kenya,2021,Non-life,class,Liability,gross_premium,KES,3417.959,31.175,109.637746592367,
+Kenya,2021,Non-life,class,Aviation,gross_premium,KES,3100.003,28.275,109.637746592367,
+Kenya,2021,Non-life,class,Personal accident,gross_premium,KES,2554.478,23.2993,109.637746592367,
+Kenya,2021,Non-life,class,Fire domestic,gross_premium,KES,1770.411,16.1478,109.637746592367,
+Kenya,2021,Non-life,total,Total,gross_premium,KES,152350.983,1389.5851,109.637746592367,
+Kenya,2021,Non-life,insurer,Old Mutual General (formerly UAP),gross_premium,KES,13183.224,120.2435,109.637746592367,0.086532
+Kenya,2021,Non-life,insurer,CIC General Insurance,gross_premium,KES,11422.041,104.1798,109.637746592367,0.074972
+Kenya,2021,Non-life,insurer,GA Insurance,gross_premium,KES,11021.966,100.5308,109.637746592367,0.072346
+Kenya,2021,Non-life,insurer,APA Insurance,gross_premium,KES,10626.654,96.9251,109.637746592367,0.069751
+Kenya,2021,Non-life,insurer,Britam General Insurance,gross_premium,KES,9881.856,90.1319,109.637746592367,0.064862
+Kenya,2021,Non-life,insurer,SanlamAllianz General,gross_premium,KES,9497.671,86.6277,109.637746592367,0.062341
+Kenya,2021,Non-life,insurer,Jubilee Health Insurance,gross_premium,KES,9342.283,85.2105,109.637746592367,0.061321
+Kenya,2021,Non-life,insurer,AAR Insurance Kenya,gross_premium,KES,6686.858,60.9905,109.637746592367,0.043891
+Kenya,2021,Non-life,insurer,Heritage Insurance,gross_premium,KES,6331.469,57.749,109.637746592367,0.041558
+Kenya,2021,Non-life,insurer,ICEA Lion General Insurance,gross_premium,KES,6331.148,57.7461,109.637746592367,0.041556
+Kenya,2021,Non-life,insurer,Madison General Insurance,gross_premium,KES,5784.65,52.7615,109.637746592367,0.037969
+Kenya,2021,Non-life,insurer,Geminia Insurance,gross_premium,KES,4800.247,43.7828,109.637746592367,0.031508
+Kenya,2021,Non-life,insurer,First Assurance,gross_premium,KES,4513.423,41.1667,109.637746592367,0.029625
+Kenya,2021,Non-life,insurer,Mayfair Insurance,gross_premium,KES,4262.082,38.8742,109.637746592367,0.027975
+Kenya,2021,Non-life,insurer,Resolution Insurance (to 2022),gross_premium,KES,4158.397,37.9285,109.637746592367,0.027295
+Kenya,2021,Non-life,insurer,Directline Assurance,gross_premium,KES,3589.899,32.7433,109.637746592367,0.023563
+Kenya,2021,Non-life,insurer,MUA Insurance (formerly Phoenix of East Africa),gross_premium,KES,3554.095,32.4167,109.637746592367,0.023328
+Kenya,2021,Non-life,insurer,NCBA Insurance (formerly AIG Kenya),gross_premium,KES,3224.828,29.4135,109.637746592367,0.021167
+Kenya,2021,Non-life,insurer,Occidental Insurance,gross_premium,KES,3124.815,28.5013,109.637746592367,0.020511
+Kenya,2021,Non-life,insurer,Kenindia Assurance,gross_premium,KES,2580.576,23.5373,109.637746592367,0.016938
+Kenya,2021,Non-life,insurer,Fidelity Shield Insurance,gross_premium,KES,2281.326,20.8079,109.637746592367,0.014974
+Kenya,2021,Non-life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,1937.874,17.6752,109.637746592367,0.01272
+Kenya,2021,Non-life,insurer,Kenya Orient Insurance,gross_premium,KES,1684.63,15.3654,109.637746592367,0.011058
+Kenya,2021,Non-life,insurer,Pacis Insurance,gross_premium,KES,1667.83,15.2122,109.637746592367,0.010947
+Kenya,2021,Non-life,insurer,Cannon General Insurance (formerly Metropolitan Cannon),gross_premium,KES,1590.938,14.5109,109.637746592367,0.010443
+Kenya,2021,Non-life,insurer,Intra Africa Assurance,gross_premium,KES,1544.171,14.0843,109.637746592367,0.010136
+Kenya,2021,Non-life,insurer,Pioneer General Insurance,gross_premium,KES,1403.556,12.8018,109.637746592367,0.009213
+Kenya,2021,Non-life,insurer,Tausi Assurance,gross_premium,KES,1322.354,12.0611,109.637746592367,0.00868
+Kenya,2021,Non-life,insurer,The Monarch Insurance,gross_premium,KES,1223.585,11.1603,109.637746592367,0.008031
+Kenya,2021,Non-life,insurer,Trident Insurance,gross_premium,KES,1190.787,10.8611,109.637746592367,0.007816
+Kenya,2021,Non-life,insurer,Africa Merchant Assurance (AMACO),gross_premium,KES,1008.357,9.1972,109.637746592367,0.006619
+Kenya,2021,Non-life,insurer,Takaful Insurance of Africa,gross_premium,KES,910.129,8.3012,109.637746592367,0.005974
+Kenya,2021,Non-life,insurer,Corporate Insurance,gross_premium,KES,667.264,6.0861,109.637746592367,0.00438
+Kenya,2021,Life,class,"Pensions, not split (to 2021)",gross_premium,KES,49184.503,448.6092,109.637746592367,
+Kenya,2021,Life,class,Individual life,gross_premium,KES,34107.347,311.0913,109.637746592367,
+Kenya,2021,Life,class,Group life,gross_premium,KES,14092.05,128.5328,109.637746592367,
+Kenya,2021,Life,class,Group credit,gross_premium,KES,13221.461,120.5922,109.637746592367,
+Kenya,2021,Life,class,Annuities,gross_premium,KES,9290.658,84.7396,109.637746592367,
+Kenya,2021,Life,class,Investments,gross_premium,KES,3817.124,34.8158,109.637746592367,
+Kenya,2021,Life,total,Total,gross_premium,KES,123713.143,1128.3809,109.637746592367,
+Kenya,2021,Life,insurer,Britam Life Assurance,gross_premium,KES,25894.13,236.179,109.637746592367,0.209308
+Kenya,2021,Life,insurer,ICEA Lion Life Assurance,gross_premium,KES,20000.486,182.4234,109.637746592367,0.161668
+Kenya,2021,Life,insurer,Jubilee Life Insurance,gross_premium,KES,13955.478,127.2872,109.637746592367,0.112805
+Kenya,2021,Life,insurer,Kenindia Assurance,gross_premium,KES,11126.721,101.4862,109.637746592367,0.08994
+Kenya,2021,Life,insurer,Sanlam Allianz Life Insurance (Kenya),gross_premium,KES,8523.941,77.7464,109.637746592367,0.068901
+Kenya,2021,Life,insurer,CIC Life Assurance,gross_premium,KES,6996.919,63.8185,109.637746592367,0.056558
+Kenya,2021,Life,insurer,GA Life Assurance,gross_premium,KES,5127.574,46.7683,109.637746592367,0.041447
+Kenya,2021,Life,insurer,Liberty Life Assurance Kenya,gross_premium,KES,5064.63,46.1942,109.637746592367,0.040938
+Kenya,2021,Life,insurer,First Assurance Life (formerly Absa Life),gross_premium,KES,4933.861,45.0015,109.637746592367,0.039881
+Kenya,2021,Life,insurer,Old Mutual Life Assurance Kenya (OMLAK),gross_premium,KES,4615.076,42.0939,109.637746592367,0.037305
+Kenya,2021,Life,insurer,Pioneer Assurance,gross_premium,KES,3944.603,35.9785,109.637746592367,0.031885
+Kenya,2021,Life,insurer,Madison Life Assurance Kenya,gross_premium,KES,3421.663,31.2088,109.637746592367,0.027658
+Kenya,2021,Life,insurer,APA Life Assurance,gross_premium,KES,3175.502,28.9636,109.637746592367,0.025668
+Kenya,2021,Life,insurer,KUSCCO Mutual Assurance,gross_premium,KES,1418.284,12.9361,109.637746592367,0.011464
+Kenya,2021,Life,insurer,Kenya Orient Life Assurance,gross_premium,KES,1341.479,12.2356,109.637746592367,0.010843
+Kenya,2021,Life,insurer,Prudential Life Assurance Kenya,gross_premium,KES,1197.77,10.9248,109.637746592367,0.009682
+Kenya,2021,Life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,1012.736,9.2371,109.637746592367,0.008186
+Kenya,2021,Life,insurer,Geminia Life Insurance,gross_premium,KES,815.174,7.4352,109.637746592367,0.006589
+Kenya,2021,Life,insurer,Capex Life Assurance,gross_premium,KES,458.647,4.1833,109.637746592367,0.003707
+Kenya,2021,Life,insurer,Cannon Life Assurance,gross_premium,KES,392.238,3.5776,109.637746592367,0.003171
+Kenya,2021,Life,insurer,Corporate Insurance Company,gross_premium,KES,187.788,1.7128,109.637746592367,0.001518
+Kenya,2021,Life,insurer,The Monarch Insurance,gross_premium,KES,108.443,0.9891,109.637746592367,0.000877
+Kenya,2022,Non-life,class,Medical,gross_premium,KES,54892.226,465.7173,117.865989201682,
+Kenya,2022,Non-life,class,Motor private,gross_premium,KES,27708.405,235.084,117.865989201682,
+Kenya,2022,Non-life,class,Motor commercial,gross_premium,KES,20338.886,172.5594,117.865989201682,
+Kenya,2022,Non-life,class,Fire industrial,gross_premium,KES,17686.222,150.0537,117.865989201682,
+Kenya,2022,Non-life,class,Workmen's compensation,gross_premium,KES,13186.956,111.8809,117.865989201682,
+Kenya,2022,Non-life,class,Motor commercial PSV,gross_premium,KES,5832.368,49.483,117.865989201682,
+Kenya,2022,Non-life,class,Engineering,gross_premium,KES,5274.833,44.7528,117.865989201682,
+Kenya,2022,Non-life,class,Theft,gross_premium,KES,4231.13,35.8978,117.865989201682,
+Kenya,2022,Non-life,class,Marine,gross_premium,KES,4190.701,35.5548,117.865989201682,
+Kenya,2022,Non-life,class,Liability,gross_premium,KES,3842.17,32.5978,117.865989201682,
+Kenya,2022,Non-life,class,Miscellaneous,gross_premium,KES,3812.555,32.3465,117.865989201682,
+Kenya,2022,Non-life,class,Aviation,gross_premium,KES,3626.239,30.7658,117.865989201682,
+Kenya,2022,Non-life,class,Personal accident,gross_premium,KES,2490.419,21.1292,117.865989201682,
+Kenya,2022,Non-life,class,Fire domestic,gross_premium,KES,1811.139,15.3661,117.865989201682,
+Kenya,2022,Non-life,total,Total,gross_premium,KES,168924.249,1433.1891,117.865989201682,
+Kenya,2022,Non-life,insurer,Old Mutual General (formerly UAP),gross_premium,KES,14858.672,126.0641,117.865989201682,0.087961
+Kenya,2022,Non-life,insurer,APA Insurance,gross_premium,KES,14654.657,124.3332,117.865989201682,0.086753
+Kenya,2022,Non-life,insurer,GA Insurance,gross_premium,KES,13919.501,118.096,117.865989201682,0.082401
+Kenya,2022,Non-life,insurer,CIC General Insurance,gross_premium,KES,13860.381,117.5944,117.865989201682,0.082051
+Kenya,2022,Non-life,insurer,Britam General Insurance,gross_premium,KES,10850.662,92.0593,117.865989201682,0.064234
+Kenya,2022,Non-life,insurer,Jubilee Health Insurance,gross_premium,KES,9001.961,76.3745,117.865989201682,0.05329
+Kenya,2022,Non-life,insurer,Madison General Insurance,gross_premium,KES,7749.676,65.7499,117.865989201682,0.045877
+Kenya,2022,Non-life,insurer,SanlamAllianz General,gross_premium,KES,7303.411,61.9637,117.865989201682,0.043235
+Kenya,2022,Non-life,insurer,ICEA Lion General Insurance,gross_premium,KES,7301.806,61.9501,117.865989201682,0.043225
+Kenya,2022,Non-life,insurer,AAR Insurance Kenya,gross_premium,KES,7243.552,61.4558,117.865989201682,0.04288
+Kenya,2022,Non-life,insurer,Heritage Insurance,gross_premium,KES,7048.403,59.8001,117.865989201682,0.041725
+Kenya,2022,Non-life,insurer,Geminia Insurance,gross_premium,KES,5731.603,48.6281,117.865989201682,0.03393
+Kenya,2022,Non-life,insurer,Mayfair Insurance,gross_premium,KES,5520.094,46.8336,117.865989201682,0.032678
+Kenya,2022,Non-life,insurer,First Assurance,gross_premium,KES,5507.5,46.7268,117.865989201682,0.032603
+Kenya,2022,Non-life,insurer,Directline Assurance,gross_premium,KES,4268.9,36.2183,117.865989201682,0.025271
+Kenya,2022,Non-life,insurer,NCBA Insurance (formerly AIG Kenya),gross_premium,KES,3619.995,30.7128,117.865989201682,0.02143
+Kenya,2022,Non-life,insurer,MUA Insurance (formerly Phoenix of East Africa),gross_premium,KES,3590.644,30.4638,117.865989201682,0.021256
+Kenya,2022,Non-life,insurer,Fidelity Shield Insurance,gross_premium,KES,3094.822,26.2571,117.865989201682,0.018321
+Kenya,2022,Non-life,insurer,Occidental Insurance,gross_premium,KES,2819.533,23.9215,117.865989201682,0.016691
+Kenya,2022,Non-life,insurer,Kenindia Assurance,gross_premium,KES,2372.032,20.1248,117.865989201682,0.014042
+Kenya,2022,Non-life,insurer,Kenya Orient Insurance,gross_premium,KES,2176.188,18.4632,117.865989201682,0.012883
+Kenya,2022,Non-life,insurer,Trident Insurance,gross_premium,KES,2152.828,18.265,117.865989201682,0.012744
+Kenya,2022,Non-life,insurer,Intra Africa Assurance,gross_premium,KES,2135.782,18.1204,117.865989201682,0.012643
+Kenya,2022,Non-life,insurer,Pacis Insurance,gross_premium,KES,1965.148,16.6727,117.865989201682,0.011633
+Kenya,2022,Non-life,insurer,Tausi Assurance,gross_premium,KES,1645.871,13.9639,117.865989201682,0.009743
+Kenya,2022,Non-life,insurer,Pioneer General Insurance,gross_premium,KES,1635.759,13.8781,117.865989201682,0.009683
+Kenya,2022,Non-life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,1547.564,13.1299,117.865989201682,0.009161
+Kenya,2022,Non-life,insurer,Cannon General Insurance (formerly Metropolitan Cannon),gross_premium,KES,1342.135,11.387,117.865989201682,0.007945
+Kenya,2022,Non-life,insurer,Invesco Assurance (to 2024),gross_premium,KES,1224.797,10.3914,117.865989201682,0.007251
+Kenya,2022,Non-life,insurer,Africa Merchant Assurance (AMACO),gross_premium,KES,1035.998,8.7896,117.865989201682,0.006133
+Kenya,2022,Non-life,insurer,Takaful Insurance of Africa,gross_premium,KES,935.012,7.9328,117.865989201682,0.005535
+Kenya,2022,Non-life,insurer,Xplico Insurance (to 2023),gross_premium,KES,809.362,6.8668,117.865989201682,0.004791
+Kenya,2022,Life,class,Deposit administration,gross_premium,KES,50611.739,429.4007,117.865989201682,
+Kenya,2022,Life,class,Individual life,gross_premium,KES,35474.14,300.9701,117.865989201682,
+Kenya,2022,Life,class,Group life,gross_premium,KES,16800.496,142.539,117.865989201682,
+Kenya,2022,Life,class,Group credit,gross_premium,KES,15792.407,133.9861,117.865989201682,
+Kenya,2022,Life,class,Annuities,gross_premium,KES,10036.388,85.1508,117.865989201682,
+Kenya,2022,Life,class,Personal pensions,gross_premium,KES,8073.518,68.4974,117.865989201682,
+Kenya,2022,Life,class,Investments,gross_premium,KES,4056.113,34.4129,117.865989201682,
+Kenya,2022,Life,total,Total,gross_premium,KES,140844.801,1194.9571,117.865989201682,
+Kenya,2022,Life,insurer,Britam Life Assurance,gross_premium,KES,28384.667,240.8215,117.865989201682,0.201532
+Kenya,2022,Life,insurer,ICEA Lion Life Assurance,gross_premium,KES,20700.3,175.6257,117.865989201682,0.146972
+Kenya,2022,Life,insurer,Jubilee Life Insurance,gross_premium,KES,17844.769,151.3988,117.865989201682,0.126698
+Kenya,2022,Life,insurer,Kenindia Assurance,gross_premium,KES,8879.272,75.3336,117.865989201682,0.063043
+Kenya,2022,Life,insurer,CIC Life Assurance,gross_premium,KES,8800.988,74.6694,117.865989201682,0.062487
+Kenya,2022,Life,insurer,Sanlam Allianz Life Insurance (Kenya),gross_premium,KES,7804.74,66.2171,117.865989201682,0.055414
+Kenya,2022,Life,insurer,GA Life Assurance,gross_premium,KES,7478.342,63.4478,117.865989201682,0.053096
+Kenya,2022,Life,insurer,First Assurance Life (formerly Absa Life),gross_premium,KES,5705.249,48.4045,117.865989201682,0.040507
+Kenya,2022,Life,insurer,Old Mutual Life Assurance Kenya (OMLAK),gross_premium,KES,5203.406,44.1468,117.865989201682,0.036944
+Kenya,2022,Life,insurer,Liberty Life Assurance Kenya,gross_premium,KES,4956.049,42.0482,117.865989201682,0.035188
+Kenya,2022,Life,insurer,APA Life Assurance,gross_premium,KES,4827.634,40.9587,117.865989201682,0.034276
+Kenya,2022,Life,insurer,Equity Life Assurance (Kenya),gross_premium,KES,4183.274,35.4918,117.865989201682,0.029701
+Kenya,2022,Life,insurer,Pioneer Assurance,gross_premium,KES,3723.277,31.5891,117.865989201682,0.026435
+Kenya,2022,Life,insurer,Madison Life Assurance Kenya,gross_premium,KES,3441.124,29.1952,117.865989201682,0.024432
+Kenya,2022,Life,insurer,Prudential Life Assurance Kenya,gross_premium,KES,2001.709,16.9829,117.865989201682,0.014212
+Kenya,2022,Life,insurer,KUSCCO Mutual Assurance,gross_premium,KES,1687.282,14.3153,117.865989201682,0.01198
+Kenya,2022,Life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,1263.052,10.716,117.865989201682,0.008968
+Kenya,2022,Life,insurer,Kenya Orient Life Assurance,gross_premium,KES,1240.689,10.5263,117.865989201682,0.008809
+Kenya,2022,Life,insurer,Geminia Life Insurance,gross_premium,KES,1132.29,9.6066,117.865989201682,0.008039
+Kenya,2022,Life,insurer,Capex Life Assurance,gross_premium,KES,1031.42,8.7508,117.865989201682,0.007323
+Kenya,2022,Life,insurer,Cannon Life Assurance,gross_premium,KES,442.993,3.7584,117.865989201682,0.003145
+Kenya,2022,Life,insurer,The Monarch Insurance,gross_premium,KES,112.275,0.9526,117.865989201682,0.000797
+Kenya,2023,Non-life,class,Medical,gross_premium,KES,66308.431,474.1519,139.846383759616,
+Kenya,2023,Non-life,class,Motor private,gross_premium,KES,28930.736,206.8751,139.846383759616,
+Kenya,2023,Non-life,class,Motor commercial,gross_premium,KES,20662.503,147.7514,139.846383759616,
+Kenya,2023,Non-life,class,Fire industrial,gross_premium,KES,20429.692,146.0867,139.846383759616,
+Kenya,2023,Non-life,class,Workmen's compensation,gross_premium,KES,14733.217,105.3529,139.846383759616,
+Kenya,2023,Non-life,class,Miscellaneous,gross_premium,KES,5951.809,42.5596,139.846383759616,
+Kenya,2023,Non-life,class,Motor commercial PSV,gross_premium,KES,5529.339,39.5387,139.846383759616,
+Kenya,2023,Non-life,class,Theft,gross_premium,KES,4860.552,34.7564,139.846383759616,
+Kenya,2023,Non-life,class,Liability,gross_premium,KES,4769.584,34.1059,139.846383759616,
+Kenya,2023,Non-life,class,Engineering,gross_premium,KES,4635.883,33.1498,139.846383759616,
+Kenya,2023,Non-life,class,Aviation,gross_premium,KES,4626.008,33.0792,139.846383759616,
+Kenya,2023,Non-life,class,Marine,gross_premium,KES,4410.17,31.5358,139.846383759616,
+Kenya,2023,Non-life,class,Personal accident,gross_premium,KES,3456.669,24.7176,139.846383759616,
+Kenya,2023,Non-life,class,Fire domestic,gross_premium,KES,2034.134,14.5455,139.846383759616,
+Kenya,2023,Non-life,total,Total,gross_premium,KES,191338.727,1368.2065,139.846383759616,
+Kenya,2023,Non-life,insurer,APA Insurance,gross_premium,KES,17308.839,123.7704,139.846383759616,0.090462
+Kenya,2023,Non-life,insurer,Old Mutual General (formerly UAP),gross_premium,KES,16680.145,119.2748,139.846383759616,0.087176
+Kenya,2023,Non-life,insurer,CIC General Insurance,gross_premium,KES,16009.182,114.4769,139.846383759616,0.083669
+Kenya,2023,Non-life,insurer,Britam General Insurance,gross_premium,KES,15694.733,112.2284,139.846383759616,0.082026
+Kenya,2023,Non-life,insurer,GA Insurance,gross_premium,KES,15557.597,111.2478,139.846383759616,0.081309
+Kenya,2023,Non-life,insurer,Jubilee Health Insurance,gross_premium,KES,11811.95,84.4638,139.846383759616,0.061733
+Kenya,2023,Non-life,insurer,AAR Insurance Kenya,gross_premium,KES,9558.333,68.3488,139.846383759616,0.049955
+Kenya,2023,Non-life,insurer,ICEA Lion General Insurance,gross_premium,KES,8721.389,62.3641,139.846383759616,0.045581
+Kenya,2023,Non-life,insurer,Madison General Insurance,gross_premium,KES,8292.489,59.2971,139.846383759616,0.043339
+Kenya,2023,Non-life,insurer,Heritage Insurance,gross_premium,KES,7488.86,53.5506,139.846383759616,0.039139
+Kenya,2023,Non-life,insurer,SanlamAllianz General,gross_premium,KES,7467.456,53.3976,139.846383759616,0.039027
+Kenya,2023,Non-life,insurer,Mayfair Insurance,gross_premium,KES,7200.723,51.4902,139.846383759616,0.037633
+Kenya,2023,Non-life,insurer,Geminia Insurance,gross_premium,KES,6238.585,44.6103,139.846383759616,0.032605
+Kenya,2023,Non-life,insurer,First Assurance,gross_premium,KES,5672.533,40.5626,139.846383759616,0.029647
+Kenya,2023,Non-life,insurer,Directline Assurance,gross_premium,KES,4865.225,34.7898,139.846383759616,0.025427
+Kenya,2023,Non-life,insurer,Fidelity Shield Insurance,gross_premium,KES,3578.909,25.5917,139.846383759616,0.018705
+Kenya,2023,Non-life,insurer,NCBA Insurance (formerly AIG Kenya),gross_premium,KES,3360.77,24.0319,139.846383759616,0.017565
+Kenya,2023,Non-life,insurer,MUA Insurance (formerly Phoenix of East Africa),gross_premium,KES,2784.717,19.9127,139.846383759616,0.014554
+Kenya,2023,Non-life,insurer,Occidental Insurance,gross_premium,KES,2745.147,19.6297,139.846383759616,0.014347
+Kenya,2023,Non-life,insurer,Pacis Insurance,gross_premium,KES,2703.626,19.3328,139.846383759616,0.01413
+Kenya,2023,Non-life,insurer,Intra Africa Assurance,gross_premium,KES,2413.898,17.2611,139.846383759616,0.012616
+Kenya,2023,Non-life,insurer,Tausi Assurance,gross_premium,KES,2091.812,14.9579,139.846383759616,0.010933
+Kenya,2023,Non-life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,2070.131,14.8029,139.846383759616,0.010819
+Kenya,2023,Non-life,insurer,Kenindia Assurance,gross_premium,KES,1821.765,13.0269,139.846383759616,0.009521
+Kenya,2023,Non-life,insurer,Africa Merchant Assurance (AMACO),gross_premium,KES,1723.316,12.3229,139.846383759616,0.009007
+Kenya,2023,Non-life,insurer,Kenya Orient Insurance,gross_premium,KES,1637.579,11.7098,139.846383759616,0.008559
+Kenya,2023,Non-life,insurer,Pioneer General Insurance,gross_premium,KES,1595.57,11.4094,139.846383759616,0.008339
+Kenya,2023,Non-life,insurer,Cannon General Insurance (formerly Metropolitan Cannon),gross_premium,KES,1586.41,11.3439,139.846383759616,0.008291
+Kenya,2023,Non-life,insurer,Takaful Insurance of Africa,gross_premium,KES,878.159,6.2795,139.846383759616,0.00459
+Kenya,2023,Non-life,insurer,Invesco Assurance (to 2024),gross_premium,KES,735.893,5.2622,139.846383759616,0.003846
+Kenya,2023,Non-life,insurer,The Monarch Insurance,gross_premium,KES,384.254,2.7477,139.846383759616,0.002008
+Kenya,2023,Non-life,insurer,Corporate Insurance,gross_premium,KES,288.692,2.0644,139.846383759616,0.001509
+Kenya,2023,Non-life,insurer,Star Discover Insurance,gross_premium,KES,249.869,1.7867,139.846383759616,0.001306
+Kenya,2023,Non-life,insurer,Star Discover Micro Insurance,gross_premium,KES,120.171,0.8593,139.846383759616,0.000628
+Kenya,2023,Life,class,Deposit administration,gross_premium,KES,63000.344,450.4968,139.846383759616,
+Kenya,2023,Life,class,Individual life,gross_premium,KES,38514.357,275.4047,139.846383759616,
+Kenya,2023,Life,class,Group life,gross_premium,KES,21733.244,155.408,139.846383759616,
+Kenya,2023,Life,class,Group credit,gross_premium,KES,15846.653,113.3147,139.846383759616,
+Kenya,2023,Life,class,Personal pensions,gross_premium,KES,14736.6,105.3771,139.846383759616,
+Kenya,2023,Life,class,Annuities,gross_premium,KES,12349.525,88.3078,139.846383759616,
+Kenya,2023,Life,class,Investments,gross_premium,KES,3841.353,27.4684,139.846383759616,
+Kenya,2023,Life,total,Total,gross_premium,KES,170022.076,1215.7774,139.846383759616,
+Kenya,2023,Life,insurer,Britam Life Assurance,gross_premium,KES,36537.216,261.2668,139.846383759616,0.214897
+Kenya,2023,Life,insurer,ICEA Lion Life Assurance,gross_premium,KES,27477.976,196.4869,139.846383759616,0.161614
+Kenya,2023,Life,insurer,Jubilee Life Insurance,gross_premium,KES,17316.399,123.8244,139.846383759616,0.101848
+Kenya,2023,Life,insurer,Equity Life Assurance (Kenya),gross_premium,KES,14794.93,105.7942,139.846383759616,0.087018
+Kenya,2023,Life,insurer,Kenindia Assurance,gross_premium,KES,11238.685,80.3645,139.846383759616,0.066101
+Kenya,2023,Life,insurer,CIC Life Assurance,gross_premium,KES,9815.79,70.1898,139.846383759616,0.057732
+Kenya,2023,Life,insurer,First Assurance Life (formerly Absa Life),gross_premium,KES,7232.541,51.7178,139.846383759616,0.042539
+Kenya,2023,Life,insurer,GA Life Assurance,gross_premium,KES,6853.368,49.0064,139.846383759616,0.040309
+Kenya,2023,Life,insurer,Sanlam Allianz Life Insurance (Kenya),gross_premium,KES,6431.679,45.991,139.846383759616,0.037828
+Kenya,2023,Life,insurer,Old Mutual Life Assurance Kenya (OMLAK),gross_premium,KES,5805.206,41.5113,139.846383759616,0.034144
+Kenya,2023,Life,insurer,Liberty Life Assurance Kenya,gross_premium,KES,5547.482,39.6684,139.846383759616,0.032628
+Kenya,2023,Life,insurer,APA Life Assurance,gross_premium,KES,5034.714,36.0017,139.846383759616,0.029612
+Kenya,2023,Life,insurer,Madison Life Assurance Kenya,gross_premium,KES,3767.303,26.9389,139.846383759616,0.022158
+Kenya,2023,Life,insurer,Prudential Life Assurance Kenya,gross_premium,KES,2507.832,17.9328,139.846383759616,0.01475
+Kenya,2023,Life,insurer,Pioneer Assurance,gross_premium,KES,2454.183,17.5491,139.846383759616,0.014434
+Kenya,2023,Life,insurer,KUSCCO Mutual Assurance,gross_premium,KES,1497.622,10.7091,139.846383759616,0.008808
+Kenya,2023,Life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,1416.745,10.1307,139.846383759616,0.008333
+Kenya,2023,Life,insurer,Capex Life Assurance,gross_premium,KES,1387.284,9.9201,139.846383759616,0.008159
+Kenya,2023,Life,insurer,Kenya Orient Life Assurance,gross_premium,KES,1082.224,7.7387,139.846383759616,0.006365
+Kenya,2023,Life,insurer,Geminia Life Insurance,gross_premium,KES,909.59,6.5042,139.846383759616,0.00535
+Kenya,2023,Life,insurer,Star Discover Life Insurance,gross_premium,KES,385.012,2.7531,139.846383759616,0.002264
+Kenya,2023,Life,insurer,Cannon Life Assurance,gross_premium,KES,344.838,2.4658,139.846383759616,0.002028
+Kenya,2023,Life,insurer,Corporate Insurance Company,gross_premium,KES,94.865,0.6784,139.846383759616,0.000558
+Kenya,2023,Life,insurer,The Monarch Insurance,gross_premium,KES,88.592,0.6335,139.846383759616,0.000521
+Kenya,2024,Non-life,class,Medical,gross_premium,KES,76309.941,566.0031,134.822483279332,
+Kenya,2024,Non-life,class,Motor private,gross_premium,KES,28879.5093,214.204,134.822483279332,
+Kenya,2024,Non-life,class,Motor commercial,gross_premium,KES,21813.2434,161.7923,134.822483279332,
+Kenya,2024,Non-life,class,Fire industrial,gross_premium,KES,21553.3307,159.8645,134.822483279332,
+Kenya,2024,Non-life,class,Workmen's compensation,gross_premium,KES,13369.0712,99.1605,134.822483279332,
+Kenya,2024,Non-life,class,Miscellaneous,gross_premium,KES,6448.8368,47.8321,134.822483279332,
+Kenya,2024,Non-life,class,Motor commercial PSV,gross_premium,KES,5291.4758,39.2477,134.822483279332,
+Kenya,2024,Non-life,class,Theft,gross_premium,KES,5287.0534,39.2149,134.822483279332,
+Kenya,2024,Non-life,class,Engineering,gross_premium,KES,5247.5534,38.9219,134.822483279332,
+Kenya,2024,Non-life,class,Aviation,gross_premium,KES,4965.8384,36.8324,134.822483279332,
+Kenya,2024,Non-life,class,Liability,gross_premium,KES,4897.6323,36.3265,134.822483279332,
+Kenya,2024,Non-life,class,Marine,gross_premium,KES,4662.5796,34.5831,134.822483279332,
+Kenya,2024,Non-life,class,Personal accident,gross_premium,KES,3338.6091,24.763,134.822483279332,
+Kenya,2024,Non-life,class,Fire domestic,gross_premium,KES,2040.0011,15.131,134.822483279332,
+Kenya,2024,Non-life,total,Total,gross_premium,KES,204104.6754,1513.8771,134.822483279332,
+Kenya,2024,Non-life,insurer,Old Mutual General (formerly UAP),gross_premium,KES,18389.021,136.3943,134.822483279332,0.090096
+Kenya,2024,Non-life,insurer,APA Insurance,gross_premium,KES,18030.9986,133.7388,134.822483279332,0.088342
+Kenya,2024,Non-life,insurer,Britam General Insurance,gross_premium,KES,17633.3526,130.7894,134.822483279332,0.086394
+Kenya,2024,Non-life,insurer,GA Insurance,gross_premium,KES,17008.5873,126.1554,134.822483279332,0.083333
+Kenya,2024,Non-life,insurer,CIC General Insurance,gross_premium,KES,16930.5482,125.5766,134.822483279332,0.08295
+Kenya,2024,Non-life,insurer,Jubilee Health Insurance,gross_premium,KES,13937.9451,103.38,134.822483279332,0.068288
+Kenya,2024,Non-life,insurer,AAR Insurance Kenya,gross_premium,KES,10957.1391,81.2709,134.822483279332,0.053684
+Kenya,2024,Non-life,insurer,ICEA Lion General Insurance,gross_premium,KES,9143.199,67.8166,134.822483279332,0.044797
+Kenya,2024,Non-life,insurer,Madison General Insurance,gross_premium,KES,8531.0774,63.2764,134.822483279332,0.041798
+Kenya,2024,Non-life,insurer,Mayfair Insurance,gross_premium,KES,8502.3157,63.063,134.822483279332,0.041657
+Kenya,2024,Non-life,insurer,Heritage Insurance,gross_premium,KES,8328.9642,61.7773,134.822483279332,0.040807
+Kenya,2024,Non-life,insurer,First Assurance,gross_premium,KES,6145.2701,45.5805,134.822483279332,0.030108
+Kenya,2024,Non-life,insurer,Geminia Insurance,gross_premium,KES,6131.4279,45.4778,134.822483279332,0.030041
+Kenya,2024,Non-life,insurer,Fidelity Shield Insurance,gross_premium,KES,4085.1088,30.2999,134.822483279332,0.020015
+Kenya,2024,Non-life,insurer,NCBA Insurance (formerly AIG Kenya),gross_premium,KES,3551.0101,26.3384,134.822483279332,0.017398
+Kenya,2024,Non-life,insurer,Directline Assurance,gross_premium,KES,3421.1522,25.3752,134.822483279332,0.016762
+Kenya,2024,Non-life,insurer,Africa Merchant Assurance (AMACO),gross_premium,KES,3374.8961,25.0321,134.822483279332,0.016535
+Kenya,2024,Non-life,insurer,SanlamAllianz General,gross_premium,KES,3050.908,22.6291,134.822483279332,0.014948
+Kenya,2024,Non-life,insurer,Pacis Insurance,gross_premium,KES,3025.0447,22.4372,134.822483279332,0.014821
+Kenya,2024,Non-life,insurer,Intra Africa Assurance,gross_premium,KES,2752.2989,20.4142,134.822483279332,0.013485
+Kenya,2024,Non-life,insurer,Kenindia Assurance,gross_premium,KES,2392.3157,17.7442,134.822483279332,0.011721
+Kenya,2024,Non-life,insurer,Star Discover Insurance,gross_premium,KES,2279.7088,16.909,134.822483279332,0.011169
+Kenya,2024,Non-life,insurer,Tausi Assurance,gross_premium,KES,2223.3169,16.4907,134.822483279332,0.010893
+Kenya,2024,Non-life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,2174.2487,16.1268,134.822483279332,0.010653
+Kenya,2024,Non-life,insurer,MUA Insurance (formerly Phoenix of East Africa),gross_premium,KES,2122.5212,15.7431,134.822483279332,0.010399
+Kenya,2024,Non-life,insurer,Cannon General Insurance (formerly Metropolitan Cannon),gross_premium,KES,2100.1568,15.5772,134.822483279332,0.01029
+Kenya,2024,Non-life,insurer,Occidental Insurance,gross_premium,KES,2063.9669,15.3088,134.822483279332,0.010112
+Kenya,2024,Non-life,insurer,Pioneer General Insurance,gross_premium,KES,1917.2547,14.2206,134.822483279332,0.009393
+Kenya,2024,Non-life,insurer,Kenya Orient Insurance,gross_premium,KES,1468.5329,10.8923,134.822483279332,0.007195
+Kenya,2024,Non-life,insurer,The Monarch Insurance,gross_premium,KES,1100.0406,8.1592,134.822483279332,0.00539
+Kenya,2024,Non-life,insurer,Takaful Insurance of Africa,gross_premium,KES,958.9249,7.1125,134.822483279332,0.004698
+Kenya,2024,Non-life,insurer,Corporate Insurance,gross_premium,KES,139.9778,1.0382,134.822483279332,0.000686
+Kenya,2024,Non-life,insurer,Turaco Micro Insurance,gross_premium,KES,130.6744,0.9692,134.822483279332,0.00064
+Kenya,2024,Non-life,insurer,Star Discover Micro Insurance,gross_premium,KES,102.7701,0.7623,134.822483279332,0.000504
+Kenya,2024,Life,class,Deposit administration,gross_premium,KES,67585.2336,501.2905,134.822483279332,
+Kenya,2024,Life,class,Individual life,gross_premium,KES,42487.2074,315.1344,134.822483279332,
+Kenya,2024,Life,class,Group life,gross_premium,KES,24669.4689,182.9774,134.822483279332,
+Kenya,2024,Life,class,Personal pensions,gross_premium,KES,21730.1134,161.1757,134.822483279332,
+Kenya,2024,Life,class,Group credit,gross_premium,KES,14559.5934,107.9908,134.822483279332,
+Kenya,2024,Life,class,Annuities,gross_premium,KES,12356.8958,91.6531,134.822483279332,
+Kenya,2024,Life,class,Investments,gross_premium,KES,7808.2608,57.9151,134.822483279332,
+Kenya,2024,Life,total,Total,gross_premium,KES,191196.7732,1418.1372,134.822483279332,
+Kenya,2024,Life,insurer,Britam Life Assurance,gross_premium,KES,42026.5592,311.7177,134.822483279332,0.219808
+Kenya,2024,Life,insurer,ICEA Lion Life Assurance,gross_premium,KES,28325.4537,210.0944,134.822483279332,0.148148
+Kenya,2024,Life,insurer,Jubilee Life Insurance,gross_premium,KES,27161.2499,201.4594,134.822483279332,0.142059
+Kenya,2024,Life,insurer,Kenindia Assurance,gross_premium,KES,14081.8346,104.4472,134.822483279332,0.073651
+Kenya,2024,Life,insurer,CIC Life Assurance,gross_premium,KES,12685.3748,94.0895,134.822483279332,0.066347
+Kenya,2024,Life,insurer,Pioneer Assurance,gross_premium,KES,8610.3026,63.864,134.822483279332,0.045034
+Kenya,2024,Life,insurer,First Assurance Life (formerly Absa Life),gross_premium,KES,8464.1792,62.7802,134.822483279332,0.044269
+Kenya,2024,Life,insurer,GA Life Assurance,gross_premium,KES,7633.7605,56.6208,134.822483279332,0.039926
+Kenya,2024,Life,insurer,Old Mutual Life Assurance Kenya (OMLAK),gross_premium,KES,6234.9487,46.2456,134.822483279332,0.03261
+Kenya,2024,Life,insurer,Sanlam Allianz Life Insurance (Kenya),gross_premium,KES,5912.8672,43.8567,134.822483279332,0.030926
+Kenya,2024,Life,insurer,APA Life Assurance,gross_premium,KES,5891.4294,43.6977,134.822483279332,0.030813
+Kenya,2024,Life,insurer,Liberty Life Assurance Kenya,gross_premium,KES,5587.7053,41.4449,134.822483279332,0.029225
+Kenya,2024,Life,insurer,Madison Life Assurance Kenya,gross_premium,KES,4483.158,33.2523,134.822483279332,0.023448
+Kenya,2024,Life,insurer,Equity Life Assurance (Kenya),gross_premium,KES,4466.9234,33.1319,134.822483279332,0.023363
+Kenya,2024,Life,insurer,Prudential Life Assurance Kenya,gross_premium,KES,3105.9487,23.0373,134.822483279332,0.016245
+Kenya,2024,Life,insurer,Capex Life Assurance,gross_premium,KES,1610.5611,11.9458,134.822483279332,0.008424
+Kenya,2024,Life,insurer,Kenya Orient Life Assurance,gross_premium,KES,1261.5224,9.3569,134.822483279332,0.006598
+Kenya,2024,Life,insurer,Geminia Life Insurance,gross_premium,KES,1240.6363,9.202,134.822483279332,0.006489
+Kenya,2024,Life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,1155.2157,8.5684,134.822483279332,0.006042
+Kenya,2024,Life,insurer,KUSCCO Mutual Assurance,gross_premium,KES,443.4819,3.2894,134.822483279332,0.00232
+Kenya,2024,Life,insurer,Cannon Life Assurance,gross_premium,KES,420.7578,3.1208,134.822483279332,0.002201
+Kenya,2024,Life,insurer,Star Discover Life Insurance,gross_premium,KES,347.6204,2.5784,134.822483279332,0.001818
+Kenya,2024,Life,insurer,The Monarch Insurance,gross_premium,KES,45.2825,0.3359,134.822483279332,0.000237
+Kenya,2025,Non-life,class,Medical,gross_premium,KES,93285.9333,721.4546,129.302572099377,
+Kenya,2025,Non-life,class,Motor private,gross_premium,KES,31764.9484,245.6637,129.302572099377,
+Kenya,2025,Non-life,class,Motor commercial,gross_premium,KES,24022.2157,185.783,129.302572099377,
+Kenya,2025,Non-life,class,Fire industrial,gross_premium,KES,23216.6426,179.5528,129.302572099377,
+Kenya,2025,Non-life,class,Workmen's compensation,gross_premium,KES,11423.5438,88.3474,129.302572099377,
+Kenya,2025,Non-life,class,Engineering,gross_premium,KES,6469.115,50.0308,129.302572099377,
+Kenya,2025,Non-life,class,Miscellaneous,gross_premium,KES,5915.4691,45.749,129.302572099377,
+Kenya,2025,Non-life,class,Motor commercial PSV,gross_premium,KES,5731.7764,44.3284,129.302572099377,
+Kenya,2025,Non-life,class,Theft,gross_premium,KES,5609.9063,43.3859,129.302572099377,
+Kenya,2025,Non-life,class,Liability,gross_premium,KES,5475.7951,42.3487,129.302572099377,
+Kenya,2025,Non-life,class,Marine,gross_premium,KES,4801.2955,37.1323,129.302572099377,
+Kenya,2025,Non-life,class,Aviation,gross_premium,KES,4674.7838,36.1538,129.302572099377,
+Kenya,2025,Non-life,class,Personal accident,gross_premium,KES,2678.9115,20.7182,129.302572099377,
+Kenya,2025,Non-life,class,Fire domestic,gross_premium,KES,2097.2898,16.22,129.302572099377,
+Kenya,2025,Non-life,total,Total,gross_premium,KES,227167.6263,1756.8686,129.302572099377,
+Kenya,2025,Non-life,insurer,CIC General Insurance,gross_premium,KES,20641.4986,159.6372,129.302572099377,0.090865
+Kenya,2025,Non-life,insurer,APA Insurance,gross_premium,KES,19381.2339,149.8906,129.302572099377,0.085317
+Kenya,2025,Non-life,insurer,Old Mutual General (formerly UAP),gross_premium,KES,18363.2911,142.018,129.302572099377,0.080836
+Kenya,2025,Non-life,insurer,GA Insurance,gross_premium,KES,17109.6125,132.3223,129.302572099377,0.075317
+Kenya,2025,Non-life,insurer,Jubilee Health Insurance,gross_premium,KES,17047.5046,131.842,129.302572099377,0.075044
+Kenya,2025,Non-life,insurer,Britam General Insurance,gross_premium,KES,14944.7633,115.5798,129.302572099377,0.065787
+Kenya,2025,Non-life,insurer,AAR Insurance Kenya,gross_premium,KES,12772.0948,98.7768,129.302572099377,0.056223
+Kenya,2025,Non-life,insurer,Madison General Insurance,gross_premium,KES,9439.4647,73.0029,129.302572099377,0.041553
+Kenya,2025,Non-life,insurer,ICEA Lion General Insurance,gross_premium,KES,9043.8752,69.9435,129.302572099377,0.039811
+Kenya,2025,Non-life,insurer,Mayfair Insurance,gross_premium,KES,9011.4186,69.6925,129.302572099377,0.039669
+Kenya,2025,Non-life,insurer,Heritage Insurance,gross_premium,KES,8693.2563,67.2319,129.302572099377,0.038268
+Kenya,2025,Non-life,insurer,SanlamAllianz General,gross_premium,KES,7726.8888,59.7582,129.302572099377,0.034014
+Kenya,2025,Non-life,insurer,First Assurance,gross_premium,KES,7258.1666,56.1332,129.302572099377,0.031951
+Kenya,2025,Non-life,insurer,Bupa Global Insurance,gross_premium,KES,5329.0535,41.2138,129.302572099377,0.023459
+Kenya,2025,Non-life,insurer,Geminia Insurance,gross_premium,KES,5023.943,38.8542,129.302572099377,0.022116
+Kenya,2025,Non-life,insurer,Fidelity Shield Insurance,gross_premium,KES,5013.8138,38.7758,129.302572099377,0.022071
+Kenya,2025,Non-life,insurer,Africa Merchant Assurance (AMACO),gross_premium,KES,3850.8847,29.782,129.302572099377,0.016952
+Kenya,2025,Non-life,insurer,NCBA Insurance (formerly AIG Kenya),gross_premium,KES,3632.5396,28.0933,129.302572099377,0.015991
+Kenya,2025,Non-life,insurer,Pacis Insurance,gross_premium,KES,3536.7863,27.3528,129.302572099377,0.015569
+Kenya,2025,Non-life,insurer,Intra Africa Assurance,gross_premium,KES,3488.4866,26.9793,129.302572099377,0.015356
+Kenya,2025,Non-life,insurer,Pioneer General Insurance,gross_premium,KES,3015.5003,23.3213,129.302572099377,0.013274
+Kenya,2025,Non-life,insurer,Directline Assurance,gross_premium,KES,2734.0585,21.1447,129.302572099377,0.012035
+Kenya,2025,Non-life,insurer,Kenindia Assurance,gross_premium,KES,2673.4561,20.676,129.302572099377,0.011769
+Kenya,2025,Non-life,insurer,Cannon General Insurance (formerly Metropolitan Cannon),gross_premium,KES,2417.0072,18.6926,129.302572099377,0.01064
+Kenya,2025,Non-life,insurer,Tausi Assurance,gross_premium,KES,2192.4444,16.9559,129.302572099377,0.009651
+Kenya,2025,Non-life,insurer,Star Discover Insurance,gross_premium,KES,2164.2471,16.7379,129.302572099377,0.009527
+Kenya,2025,Non-life,insurer,MUA Insurance (formerly Phoenix of East Africa),gross_premium,KES,2156.7912,16.6802,129.302572099377,0.009494
+Kenya,2025,Non-life,insurer,Equity General Insurance,gross_premium,KES,1789.0495,13.8361,129.302572099377,0.007875
+Kenya,2025,Non-life,insurer,Occidental Insurance,gross_premium,KES,1737.3314,13.4362,129.302572099377,0.007648
+Kenya,2025,Non-life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,1666.3385,12.8871,129.302572099377,0.007335
+Kenya,2025,Non-life,insurer,Definite Assurance,gross_premium,KES,1148.7238,8.884,129.302572099377,0.005057
+Kenya,2025,Non-life,insurer,Kenya Orient Insurance,gross_premium,KES,1113.6696,8.6129,129.302572099377,0.004902
+Kenya,2025,Non-life,insurer,Takaful Insurance of Africa,gross_premium,KES,1031.2663,7.9756,129.302572099377,0.00454
+Kenya,2025,Non-life,insurer,Equity Health Insurance,gross_premium,KES,19.1659,0.1482,129.302572099377,8.4e-05
+Kenya,2025,Life,class,Deposit administration,gross_premium,KES,79746.5011,616.7433,129.302572099377,
+Kenya,2025,Life,class,Individual life,gross_premium,KES,46301.2785,358.0847,129.302572099377,
+Kenya,2025,Life,class,Investments,gross_premium,KES,30297.1312,234.3119,129.302572099377,
+Kenya,2025,Life,class,Personal pensions,gross_premium,KES,24976.1021,193.1601,129.302572099377,
+Kenya,2025,Life,class,Group life,gross_premium,KES,21540.2538,166.588,129.302572099377,
+Kenya,2025,Life,class,Group credit,gross_premium,KES,18029.8106,139.4389,129.302572099377,
+Kenya,2025,Life,class,Annuities,gross_premium,KES,14498.7721,112.1306,129.302572099377,
+Kenya,2025,Life,total,Total,gross_premium,KES,235389.8494,1820.4576,129.302572099377,
+Kenya,2025,Life,insurer,Britam Life Assurance,gross_premium,KES,53136.6609,410.9482,129.302572099377,0.225739
+Kenya,2025,Life,insurer,ICEA Lion Life Assurance,gross_premium,KES,32814.9628,253.7843,129.302572099377,0.139407
+Kenya,2025,Life,insurer,Jubilee Life Insurance,gross_premium,KES,30654.9858,237.0795,129.302572099377,0.130231
+Kenya,2025,Life,insurer,Kenindia Assurance,gross_premium,KES,18169.9028,140.5224,129.302572099377,0.077191
+Kenya,2025,Life,insurer,APA Life Assurance,gross_premium,KES,14523.0002,112.318,129.302572099377,0.061698
+Kenya,2025,Life,insurer,CIC Life Assurance,gross_premium,KES,13269.6854,102.6251,129.302572099377,0.056373
+Kenya,2025,Life,insurer,GA Life Assurance,gross_premium,KES,13015.3635,100.6582,129.302572099377,0.055293
+Kenya,2025,Life,insurer,First Assurance Life (formerly Absa Life),gross_premium,KES,10027.9587,77.5542,129.302572099377,0.042601
+Kenya,2025,Life,insurer,Pioneer Assurance,gross_premium,KES,9035.8649,69.8816,129.302572099377,0.038387
+Kenya,2025,Life,insurer,Old Mutual Life Assurance Kenya (OMLAK),gross_premium,KES,6631.1349,51.2839,129.302572099377,0.028171
+Kenya,2025,Life,insurer,Liberty Life Assurance Kenya,gross_premium,KES,6280.0563,48.5687,129.302572099377,0.026679
+Kenya,2025,Life,insurer,Equity Life Assurance (Kenya),gross_premium,KES,6099.6706,47.1736,129.302572099377,0.025913
+Kenya,2025,Life,insurer,Sanlam Allianz Life Insurance (Kenya),gross_premium,KES,6058.5921,46.8559,129.302572099377,0.025739
+Kenya,2025,Life,insurer,Madison Life Assurance Kenya,gross_premium,KES,5814.5068,44.9682,129.302572099377,0.024702
+Kenya,2025,Life,insurer,Prudential Life Assurance Kenya,gross_premium,KES,3418.7945,26.4403,129.302572099377,0.014524
+Kenya,2025,Life,insurer,Geminia Life Insurance,gross_premium,KES,2149.0387,16.6202,129.302572099377,0.00913
+Kenya,2025,Life,insurer,Kenya Orient Life Assurance,gross_premium,KES,1402.6487,10.8478,129.302572099377,0.005959
+Kenya,2025,Life,insurer,Capex Life Assurance,gross_premium,KES,1357.6993,10.5002,129.302572099377,0.005768
+Kenya,2025,Life,insurer,The Kenyan Alliance Insurance,gross_premium,KES,914.5684,7.0731,129.302572099377,0.003885
+Kenya,2025,Life,insurer,Cannon Life Assurance,gross_premium,KES,540.547,4.1805,129.302572099377,0.002296
+Kenya,2025,Life,insurer,Star Discover Life Insurance,gross_premium,KES,40.1898,0.3108,129.302572099377,0.000171
+Kenya,2025,Life,insurer,Corporate Insurance Company,gross_premium,KES,34.0176,0.2631,129.302572099377,0.000145

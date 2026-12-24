@@ -11,7 +11,7 @@ python -m kli.views
 python -m kli.dashboard
 # Claims settlement and the register of insurers are separate IRA series: a problem in either is
 # reported in validation/ and does not stop the accounts from being refreshed.
-python -m kli.general && python -m kli.generalsite || echo "::warning::non-life step failed; see the log"
+python -m kli.general && python -m kli.generalsite && python tools/country_profile.py || echo "::warning::non-life step failed; see the log"
 python -m kli.claims || echo "::warning::claims settlement step failed; see the log"
 python -m kli.registry || echo "::warning::registry step failed; see the log"
 python -m kli.sitedata || echo "::warning::site data for claims/registry failed"

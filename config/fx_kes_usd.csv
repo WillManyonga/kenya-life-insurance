@@ -8,5 +8,5 @@ year,kes_per_usd,source
 2021,109.6377,Penn World Table 11.0 via FRED XRNCUSKEA618NRUG (annual average)
 2022,117.8660,Penn World Table 11.0 via FRED XRNCUSKEA618NRUG (annual average)
 2023,139.8464,Penn World Table 11.0 via FRED XRNCUSKEA618NRUG (annual average)
-2024,,TO FILL: CBK annual average KES/USD (centralbank.go.ke)
-2025,,TO FILL: CBK annual average KES/USD (centralbank.go.ke)
+2024,134.8225,"World Bank PA.NUS.FCRF, period average"
+2025,129.3026,"World Bank PA.NUS.FCRF, period average"
